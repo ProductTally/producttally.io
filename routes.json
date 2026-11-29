@@ -18,7 +18,7 @@
       "lang": "en",
       "route": "products",
       "url": "/products/",
-      "lastmod": "2026-11-28"
+      "lastmod": "2026-11-29"
     },
     {
       "lang": "en",
@@ -363,24 +363,36 @@
       "lang": "en",
       "route": "blog",
       "url": "/blog/",
-      "lastmod": "2026-11-28"
-    },
-    {
-      "lang": "en",
-      "route": "blog/ai-search-visibility",
-      "url": "/blog/ai-search-visibility/",
-      "lastmod": "2026-11-28"
+      "lastmod": "2026-11-29"
     },
     {
       "lang": "en",
       "route": "blog/google-shopping",
       "url": "/blog/google-shopping/",
-      "lastmod": "2026-11-28"
+      "lastmod": "2026-11-29"
     },
     {
       "lang": "en",
       "route": "blog/ecommerce",
       "url": "/blog/ecommerce/",
+      "lastmod": "2026-11-29"
+    },
+    {
+      "lang": "en",
+      "route": "blog/youtube-search-discovery",
+      "url": "/blog/youtube-search-discovery/",
+      "lastmod": "2026-11-29"
+    },
+    {
+      "lang": "en",
+      "route": "blog/search-troubleshooting",
+      "url": "/blog/search-troubleshooting/",
+      "lastmod": "2026-11-29"
+    },
+    {
+      "lang": "en",
+      "route": "blog/ai-search-visibility",
+      "url": "/blog/ai-search-visibility/",
       "lastmod": "2026-11-28"
     },
     {
@@ -391,20 +403,8 @@
     },
     {
       "lang": "en",
-      "route": "blog/search-troubleshooting",
-      "url": "/blog/search-troubleshooting/",
-      "lastmod": "2026-11-27"
-    },
-    {
-      "lang": "en",
       "route": "blog/ai-image-creation",
       "url": "/blog/ai-image-creation/",
-      "lastmod": "2026-11-24"
-    },
-    {
-      "lang": "en",
-      "route": "blog/youtube-search-discovery",
-      "url": "/blog/youtube-search-discovery/",
       "lastmod": "2026-11-24"
     },
     {
@@ -472,6 +472,78 @@
       "route": "blog/ai-search-measurement",
       "url": "/blog/ai-search-measurement/",
       "lastmod": "2026-11-17"
+    },
+    {
+      "lang": "en",
+      "route": "blog/google-shopping/merchant-center-identifiers-for-custom-goods",
+      "url": "/blog/google-shopping/merchant-center-identifiers-for-custom-goods/",
+      "lastmod": "2026-11-29"
+    },
+    {
+      "lang": "en",
+      "route": "blog/ecommerce/shopify-draft-order-invoice-reserve-stock",
+      "url": "/blog/ecommerce/shopify-draft-order-invoice-reserve-stock/",
+      "lastmod": "2026-11-29"
+    },
+    {
+      "lang": "en",
+      "route": "blog/youtube-search-discovery/youtube-manual-chapters-product-demo",
+      "url": "/blog/youtube-search-discovery/youtube-manual-chapters-product-demo/",
+      "lastmod": "2026-11-29"
+    },
+    {
+      "lang": "en",
+      "route": "blog/search-troubleshooting/google-url-inspection-live-vs-indexed-after-fix",
+      "url": "/blog/search-troubleshooting/google-url-inspection-live-vs-indexed-after-fix/",
+      "lastmod": "2026-11-29"
+    },
+    {
+      "lang": "en",
+      "route": "blog/payhip/payhip-personalized-order-checkout-brief",
+      "url": "/blog/payhip/payhip-personalized-order-checkout-brief/",
+      "lastmod": "2026-11-29"
+    },
+    {
+      "lang": "en",
+      "route": "blog/flowlu/flowlu-recurring-invoice-review-variable-work",
+      "url": "/blog/flowlu/flowlu-recurring-invoice-review-variable-work/",
+      "lastmod": "2026-11-29"
+    },
+    {
+      "lang": "en",
+      "route": "blog/helpcrunch/helpcrunch-saved-replies-order-status",
+      "url": "/blog/helpcrunch/helpcrunch-saved-replies-order-status/",
+      "lastmod": "2026-11-29"
+    },
+    {
+      "lang": "en",
+      "route": "blog/oh-dear/oh-dear-cron-backup-grace-time",
+      "url": "/blog/oh-dear/oh-dear-cron-backup-grace-time/",
+      "lastmod": "2026-11-29"
+    },
+    {
+      "lang": "en",
+      "route": "blog/nifty/nifty-client-request-form-task-routing",
+      "url": "/blog/nifty/nifty-client-request-form-task-routing/",
+      "lastmod": "2026-11-29"
+    },
+    {
+      "lang": "en",
+      "route": "blog/castos/castos-rss-transcript-apple-podcasts",
+      "url": "/blog/castos/castos-rss-transcript-apple-podcasts/",
+      "lastmod": "2026-11-29"
+    },
+    {
+      "lang": "en",
+      "route": "blog/anydo/anydo-weekly-recurring-content-reminder",
+      "url": "/blog/anydo/anydo-weekly-recurring-content-reminder/",
+      "lastmod": "2026-11-29"
+    },
+    {
+      "lang": "en",
+      "route": "blog/pdf2go/pdf2go-split-one-page-from-monthly-packet",
+      "url": "/blog/pdf2go/pdf2go-split-one-page-from-monthly-packet/",
+      "lastmod": "2026-11-29"
     },
     {
       "lang": "en",
@@ -1731,7 +1803,7 @@
       "lang": "zh",
       "route": "products",
       "url": "/zh/products/",
-      "lastmod": "2026-11-28"
+      "lastmod": "2026-11-29"
     },
     {
       "lang": "zh",
@@ -2076,24 +2148,36 @@
       "lang": "zh",
       "route": "blog",
       "url": "/zh/blog/",
-      "lastmod": "2026-11-28"
-    },
-    {
-      "lang": "zh",
-      "route": "blog/ai-search-visibility",
-      "url": "/zh/blog/ai-search-visibility/",
-      "lastmod": "2026-11-28"
+      "lastmod": "2026-11-29"
     },
     {
       "lang": "zh",
       "route": "blog/google-shopping",
       "url": "/zh/blog/google-shopping/",
-      "lastmod": "2026-11-28"
+      "lastmod": "2026-11-29"
     },
     {
       "lang": "zh",
       "route": "blog/ecommerce",
       "url": "/zh/blog/ecommerce/",
+      "lastmod": "2026-11-29"
+    },
+    {
+      "lang": "zh",
+      "route": "blog/youtube-search-discovery",
+      "url": "/zh/blog/youtube-search-discovery/",
+      "lastmod": "2026-11-29"
+    },
+    {
+      "lang": "zh",
+      "route": "blog/search-troubleshooting",
+      "url": "/zh/blog/search-troubleshooting/",
+      "lastmod": "2026-11-29"
+    },
+    {
+      "lang": "zh",
+      "route": "blog/ai-search-visibility",
+      "url": "/zh/blog/ai-search-visibility/",
       "lastmod": "2026-11-28"
     },
     {
@@ -2104,20 +2188,8 @@
     },
     {
       "lang": "zh",
-      "route": "blog/search-troubleshooting",
-      "url": "/zh/blog/search-troubleshooting/",
-      "lastmod": "2026-11-27"
-    },
-    {
-      "lang": "zh",
       "route": "blog/ai-image-creation",
       "url": "/zh/blog/ai-image-creation/",
-      "lastmod": "2026-11-24"
-    },
-    {
-      "lang": "zh",
-      "route": "blog/youtube-search-discovery",
-      "url": "/zh/blog/youtube-search-discovery/",
       "lastmod": "2026-11-24"
     },
     {
@@ -2185,6 +2257,78 @@
       "route": "blog/ai-search-measurement",
       "url": "/zh/blog/ai-search-measurement/",
       "lastmod": "2026-11-17"
+    },
+    {
+      "lang": "zh",
+      "route": "blog/google-shopping/merchant-center-identifiers-for-custom-goods",
+      "url": "/zh/blog/google-shopping/merchant-center-identifiers-for-custom-goods/",
+      "lastmod": "2026-11-29"
+    },
+    {
+      "lang": "zh",
+      "route": "blog/ecommerce/shopify-draft-order-invoice-reserve-stock",
+      "url": "/zh/blog/ecommerce/shopify-draft-order-invoice-reserve-stock/",
+      "lastmod": "2026-11-29"
+    },
+    {
+      "lang": "zh",
+      "route": "blog/youtube-search-discovery/youtube-manual-chapters-product-demo",
+      "url": "/zh/blog/youtube-search-discovery/youtube-manual-chapters-product-demo/",
+      "lastmod": "2026-11-29"
+    },
+    {
+      "lang": "zh",
+      "route": "blog/search-troubleshooting/google-url-inspection-live-vs-indexed-after-fix",
+      "url": "/zh/blog/search-troubleshooting/google-url-inspection-live-vs-indexed-after-fix/",
+      "lastmod": "2026-11-29"
+    },
+    {
+      "lang": "zh",
+      "route": "blog/payhip/payhip-personalized-order-checkout-brief",
+      "url": "/zh/blog/payhip/payhip-personalized-order-checkout-brief/",
+      "lastmod": "2026-11-29"
+    },
+    {
+      "lang": "zh",
+      "route": "blog/flowlu/flowlu-recurring-invoice-review-variable-work",
+      "url": "/zh/blog/flowlu/flowlu-recurring-invoice-review-variable-work/",
+      "lastmod": "2026-11-29"
+    },
+    {
+      "lang": "zh",
+      "route": "blog/helpcrunch/helpcrunch-saved-replies-order-status",
+      "url": "/zh/blog/helpcrunch/helpcrunch-saved-replies-order-status/",
+      "lastmod": "2026-11-29"
+    },
+    {
+      "lang": "zh",
+      "route": "blog/oh-dear/oh-dear-cron-backup-grace-time",
+      "url": "/zh/blog/oh-dear/oh-dear-cron-backup-grace-time/",
+      "lastmod": "2026-11-29"
+    },
+    {
+      "lang": "zh",
+      "route": "blog/nifty/nifty-client-request-form-task-routing",
+      "url": "/zh/blog/nifty/nifty-client-request-form-task-routing/",
+      "lastmod": "2026-11-29"
+    },
+    {
+      "lang": "zh",
+      "route": "blog/castos/castos-rss-transcript-apple-podcasts",
+      "url": "/zh/blog/castos/castos-rss-transcript-apple-podcasts/",
+      "lastmod": "2026-11-29"
+    },
+    {
+      "lang": "zh",
+      "route": "blog/anydo/anydo-weekly-recurring-content-reminder",
+      "url": "/zh/blog/anydo/anydo-weekly-recurring-content-reminder/",
+      "lastmod": "2026-11-29"
+    },
+    {
+      "lang": "zh",
+      "route": "blog/pdf2go/pdf2go-split-one-page-from-monthly-packet",
+      "url": "/zh/blog/pdf2go/pdf2go-split-one-page-from-monthly-packet/",
+      "lastmod": "2026-11-29"
     },
     {
       "lang": "zh",
@@ -3444,7 +3588,7 @@
       "lang": "es",
       "route": "products",
       "url": "/es/products/",
-      "lastmod": "2026-11-28"
+      "lastmod": "2026-11-29"
     },
     {
       "lang": "es",
@@ -3789,24 +3933,36 @@
       "lang": "es",
       "route": "blog",
       "url": "/es/blog/",
-      "lastmod": "2026-11-28"
-    },
-    {
-      "lang": "es",
-      "route": "blog/ai-search-visibility",
-      "url": "/es/blog/ai-search-visibility/",
-      "lastmod": "2026-11-28"
+      "lastmod": "2026-11-29"
     },
     {
       "lang": "es",
       "route": "blog/google-shopping",
       "url": "/es/blog/google-shopping/",
-      "lastmod": "2026-11-28"
+      "lastmod": "2026-11-29"
     },
     {
       "lang": "es",
       "route": "blog/ecommerce",
       "url": "/es/blog/ecommerce/",
+      "lastmod": "2026-11-29"
+    },
+    {
+      "lang": "es",
+      "route": "blog/youtube-search-discovery",
+      "url": "/es/blog/youtube-search-discovery/",
+      "lastmod": "2026-11-29"
+    },
+    {
+      "lang": "es",
+      "route": "blog/search-troubleshooting",
+      "url": "/es/blog/search-troubleshooting/",
+      "lastmod": "2026-11-29"
+    },
+    {
+      "lang": "es",
+      "route": "blog/ai-search-visibility",
+      "url": "/es/blog/ai-search-visibility/",
       "lastmod": "2026-11-28"
     },
     {
@@ -3817,20 +3973,8 @@
     },
     {
       "lang": "es",
-      "route": "blog/search-troubleshooting",
-      "url": "/es/blog/search-troubleshooting/",
-      "lastmod": "2026-11-27"
-    },
-    {
-      "lang": "es",
       "route": "blog/ai-image-creation",
       "url": "/es/blog/ai-image-creation/",
-      "lastmod": "2026-11-24"
-    },
-    {
-      "lang": "es",
-      "route": "blog/youtube-search-discovery",
-      "url": "/es/blog/youtube-search-discovery/",
       "lastmod": "2026-11-24"
     },
     {
@@ -3898,6 +4042,78 @@
       "route": "blog/ai-search-measurement",
       "url": "/es/blog/ai-search-measurement/",
       "lastmod": "2026-11-17"
+    },
+    {
+      "lang": "es",
+      "route": "blog/google-shopping/merchant-center-identifiers-for-custom-goods",
+      "url": "/es/blog/google-shopping/merchant-center-identifiers-for-custom-goods/",
+      "lastmod": "2026-11-29"
+    },
+    {
+      "lang": "es",
+      "route": "blog/ecommerce/shopify-draft-order-invoice-reserve-stock",
+      "url": "/es/blog/ecommerce/shopify-draft-order-invoice-reserve-stock/",
+      "lastmod": "2026-11-29"
+    },
+    {
+      "lang": "es",
+      "route": "blog/youtube-search-discovery/youtube-manual-chapters-product-demo",
+      "url": "/es/blog/youtube-search-discovery/youtube-manual-chapters-product-demo/",
+      "lastmod": "2026-11-29"
+    },
+    {
+      "lang": "es",
+      "route": "blog/search-troubleshooting/google-url-inspection-live-vs-indexed-after-fix",
+      "url": "/es/blog/search-troubleshooting/google-url-inspection-live-vs-indexed-after-fix/",
+      "lastmod": "2026-11-29"
+    },
+    {
+      "lang": "es",
+      "route": "blog/payhip/payhip-personalized-order-checkout-brief",
+      "url": "/es/blog/payhip/payhip-personalized-order-checkout-brief/",
+      "lastmod": "2026-11-29"
+    },
+    {
+      "lang": "es",
+      "route": "blog/flowlu/flowlu-recurring-invoice-review-variable-work",
+      "url": "/es/blog/flowlu/flowlu-recurring-invoice-review-variable-work/",
+      "lastmod": "2026-11-29"
+    },
+    {
+      "lang": "es",
+      "route": "blog/helpcrunch/helpcrunch-saved-replies-order-status",
+      "url": "/es/blog/helpcrunch/helpcrunch-saved-replies-order-status/",
+      "lastmod": "2026-11-29"
+    },
+    {
+      "lang": "es",
+      "route": "blog/oh-dear/oh-dear-cron-backup-grace-time",
+      "url": "/es/blog/oh-dear/oh-dear-cron-backup-grace-time/",
+      "lastmod": "2026-11-29"
+    },
+    {
+      "lang": "es",
+      "route": "blog/nifty/nifty-client-request-form-task-routing",
+      "url": "/es/blog/nifty/nifty-client-request-form-task-routing/",
+      "lastmod": "2026-11-29"
+    },
+    {
+      "lang": "es",
+      "route": "blog/castos/castos-rss-transcript-apple-podcasts",
+      "url": "/es/blog/castos/castos-rss-transcript-apple-podcasts/",
+      "lastmod": "2026-11-29"
+    },
+    {
+      "lang": "es",
+      "route": "blog/anydo/anydo-weekly-recurring-content-reminder",
+      "url": "/es/blog/anydo/anydo-weekly-recurring-content-reminder/",
+      "lastmod": "2026-11-29"
+    },
+    {
+      "lang": "es",
+      "route": "blog/pdf2go/pdf2go-split-one-page-from-monthly-packet",
+      "url": "/es/blog/pdf2go/pdf2go-split-one-page-from-monthly-packet/",
+      "lastmod": "2026-11-29"
     },
     {
       "lang": "es",
@@ -5157,7 +5373,7 @@
       "lang": "ja",
       "route": "products",
       "url": "/ja/products/",
-      "lastmod": "2026-11-28"
+      "lastmod": "2026-11-29"
     },
     {
       "lang": "ja",
@@ -5502,24 +5718,36 @@
       "lang": "ja",
       "route": "blog",
       "url": "/ja/blog/",
-      "lastmod": "2026-11-28"
-    },
-    {
-      "lang": "ja",
-      "route": "blog/ai-search-visibility",
-      "url": "/ja/blog/ai-search-visibility/",
-      "lastmod": "2026-11-28"
+      "lastmod": "2026-11-29"
     },
     {
       "lang": "ja",
       "route": "blog/google-shopping",
       "url": "/ja/blog/google-shopping/",
-      "lastmod": "2026-11-28"
+      "lastmod": "2026-11-29"
     },
     {
       "lang": "ja",
       "route": "blog/ecommerce",
       "url": "/ja/blog/ecommerce/",
+      "lastmod": "2026-11-29"
+    },
+    {
+      "lang": "ja",
+      "route": "blog/youtube-search-discovery",
+      "url": "/ja/blog/youtube-search-discovery/",
+      "lastmod": "2026-11-29"
+    },
+    {
+      "lang": "ja",
+      "route": "blog/search-troubleshooting",
+      "url": "/ja/blog/search-troubleshooting/",
+      "lastmod": "2026-11-29"
+    },
+    {
+      "lang": "ja",
+      "route": "blog/ai-search-visibility",
+      "url": "/ja/blog/ai-search-visibility/",
       "lastmod": "2026-11-28"
     },
     {
@@ -5530,20 +5758,8 @@
     },
     {
       "lang": "ja",
-      "route": "blog/search-troubleshooting",
-      "url": "/ja/blog/search-troubleshooting/",
-      "lastmod": "2026-11-27"
-    },
-    {
-      "lang": "ja",
       "route": "blog/ai-image-creation",
       "url": "/ja/blog/ai-image-creation/",
-      "lastmod": "2026-11-24"
-    },
-    {
-      "lang": "ja",
-      "route": "blog/youtube-search-discovery",
-      "url": "/ja/blog/youtube-search-discovery/",
       "lastmod": "2026-11-24"
     },
     {
@@ -5611,6 +5827,78 @@
       "route": "blog/ai-search-measurement",
       "url": "/ja/blog/ai-search-measurement/",
       "lastmod": "2026-11-17"
+    },
+    {
+      "lang": "ja",
+      "route": "blog/google-shopping/merchant-center-identifiers-for-custom-goods",
+      "url": "/ja/blog/google-shopping/merchant-center-identifiers-for-custom-goods/",
+      "lastmod": "2026-11-29"
+    },
+    {
+      "lang": "ja",
+      "route": "blog/ecommerce/shopify-draft-order-invoice-reserve-stock",
+      "url": "/ja/blog/ecommerce/shopify-draft-order-invoice-reserve-stock/",
+      "lastmod": "2026-11-29"
+    },
+    {
+      "lang": "ja",
+      "route": "blog/youtube-search-discovery/youtube-manual-chapters-product-demo",
+      "url": "/ja/blog/youtube-search-discovery/youtube-manual-chapters-product-demo/",
+      "lastmod": "2026-11-29"
+    },
+    {
+      "lang": "ja",
+      "route": "blog/search-troubleshooting/google-url-inspection-live-vs-indexed-after-fix",
+      "url": "/ja/blog/search-troubleshooting/google-url-inspection-live-vs-indexed-after-fix/",
+      "lastmod": "2026-11-29"
+    },
+    {
+      "lang": "ja",
+      "route": "blog/payhip/payhip-personalized-order-checkout-brief",
+      "url": "/ja/blog/payhip/payhip-personalized-order-checkout-brief/",
+      "lastmod": "2026-11-29"
+    },
+    {
+      "lang": "ja",
+      "route": "blog/flowlu/flowlu-recurring-invoice-review-variable-work",
+      "url": "/ja/blog/flowlu/flowlu-recurring-invoice-review-variable-work/",
+      "lastmod": "2026-11-29"
+    },
+    {
+      "lang": "ja",
+      "route": "blog/helpcrunch/helpcrunch-saved-replies-order-status",
+      "url": "/ja/blog/helpcrunch/helpcrunch-saved-replies-order-status/",
+      "lastmod": "2026-11-29"
+    },
+    {
+      "lang": "ja",
+      "route": "blog/oh-dear/oh-dear-cron-backup-grace-time",
+      "url": "/ja/blog/oh-dear/oh-dear-cron-backup-grace-time/",
+      "lastmod": "2026-11-29"
+    },
+    {
+      "lang": "ja",
+      "route": "blog/nifty/nifty-client-request-form-task-routing",
+      "url": "/ja/blog/nifty/nifty-client-request-form-task-routing/",
+      "lastmod": "2026-11-29"
+    },
+    {
+      "lang": "ja",
+      "route": "blog/castos/castos-rss-transcript-apple-podcasts",
+      "url": "/ja/blog/castos/castos-rss-transcript-apple-podcasts/",
+      "lastmod": "2026-11-29"
+    },
+    {
+      "lang": "ja",
+      "route": "blog/anydo/anydo-weekly-recurring-content-reminder",
+      "url": "/ja/blog/anydo/anydo-weekly-recurring-content-reminder/",
+      "lastmod": "2026-11-29"
+    },
+    {
+      "lang": "ja",
+      "route": "blog/pdf2go/pdf2go-split-one-page-from-monthly-packet",
+      "url": "/ja/blog/pdf2go/pdf2go-split-one-page-from-monthly-packet/",
+      "lastmod": "2026-11-29"
     },
     {
       "lang": "ja",
