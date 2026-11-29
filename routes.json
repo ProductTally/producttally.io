@@ -355,6 +355,12 @@
     },
     {
       "lang": "en",
+      "route": "products/jotform",
+      "url": "/products/jotform/",
+      "lastmod": "2026-11-29"
+    },
+    {
+      "lang": "en",
       "route": "products/sembly-ai",
       "url": "/products/sembly-ai/",
       "lastmod": "2026-11-23"
@@ -2160,6 +2166,12 @@
       "lang": "zh",
       "route": "products/deevid-ai",
       "url": "/zh/products/deevid-ai/",
+      "lastmod": "2026-11-29"
+    },
+    {
+      "lang": "zh",
+      "route": "products/jotform",
+      "url": "/zh/products/jotform/",
       "lastmod": "2026-11-29"
     },
     {
@@ -3973,6 +3985,12 @@
     },
     {
       "lang": "es",
+      "route": "products/jotform",
+      "url": "/es/products/jotform/",
+      "lastmod": "2026-11-29"
+    },
+    {
+      "lang": "es",
       "route": "products/sembly-ai",
       "url": "/es/products/sembly-ai/",
       "lastmod": "2026-11-23"
@@ -5778,6 +5796,12 @@
       "lang": "ja",
       "route": "products/deevid-ai",
       "url": "/ja/products/deevid-ai/",
+      "lastmod": "2026-11-29"
+    },
+    {
+      "lang": "ja",
+      "route": "products/jotform",
+      "url": "/ja/products/jotform/",
       "lastmod": "2026-11-29"
     },
     {
