@@ -36,7 +36,7 @@
       "lang": "en",
       "route": "news",
       "url": "/news/",
-      "lastmod": "2026-11-28"
+      "lastmod": "2026-11-29"
     },
     {
       "lang": "en",
@@ -1669,6 +1669,18 @@
     },
     {
       "lang": "en",
+      "route": "news/next-ai-drawio-052-swimlane-layout",
+      "url": "/news/next-ai-drawio-052-swimlane-layout/",
+      "lastmod": "2026-11-29"
+    },
+    {
+      "lang": "en",
+      "route": "news/super-productivity-202-recurring-tasks",
+      "url": "/news/super-productivity-202-recurring-tasks/",
+      "lastmod": "2026-11-29"
+    },
+    {
+      "lang": "en",
       "route": "news/meshy-7-5-add-low-poly",
       "url": "/news/meshy-7-5-add-low-poly/",
       "lastmod": "2026-11-28"
@@ -1690,6 +1702,12 @@
       "route": "news/cloudflare-search-for-agents",
       "url": "/news/cloudflare-search-for-agents/",
       "lastmod": "2026-11-27"
+    },
+    {
+      "lang": "en",
+      "route": "news/luma-brand-kit-character-library",
+      "url": "/news/luma-brand-kit-character-library/",
+      "lastmod": "2026-11-29"
     },
     {
       "lang": "en",
@@ -1821,7 +1839,7 @@
       "lang": "zh",
       "route": "news",
       "url": "/zh/news/",
-      "lastmod": "2026-11-28"
+      "lastmod": "2026-11-29"
     },
     {
       "lang": "zh",
@@ -3454,6 +3472,18 @@
     },
     {
       "lang": "zh",
+      "route": "news/next-ai-drawio-052-swimlane-layout",
+      "url": "/zh/news/next-ai-drawio-052-swimlane-layout/",
+      "lastmod": "2026-11-29"
+    },
+    {
+      "lang": "zh",
+      "route": "news/super-productivity-202-recurring-tasks",
+      "url": "/zh/news/super-productivity-202-recurring-tasks/",
+      "lastmod": "2026-11-29"
+    },
+    {
+      "lang": "zh",
       "route": "news/meshy-7-5-add-low-poly",
       "url": "/zh/news/meshy-7-5-add-low-poly/",
       "lastmod": "2026-11-28"
@@ -3475,6 +3505,12 @@
       "route": "news/cloudflare-search-for-agents",
       "url": "/zh/news/cloudflare-search-for-agents/",
       "lastmod": "2026-11-27"
+    },
+    {
+      "lang": "zh",
+      "route": "news/luma-brand-kit-character-library",
+      "url": "/zh/news/luma-brand-kit-character-library/",
+      "lastmod": "2026-11-29"
     },
     {
       "lang": "zh",
@@ -3606,7 +3642,7 @@
       "lang": "es",
       "route": "news",
       "url": "/es/news/",
-      "lastmod": "2026-11-28"
+      "lastmod": "2026-11-29"
     },
     {
       "lang": "es",
@@ -5239,6 +5275,18 @@
     },
     {
       "lang": "es",
+      "route": "news/next-ai-drawio-052-swimlane-layout",
+      "url": "/es/news/next-ai-drawio-052-swimlane-layout/",
+      "lastmod": "2026-11-29"
+    },
+    {
+      "lang": "es",
+      "route": "news/super-productivity-202-recurring-tasks",
+      "url": "/es/news/super-productivity-202-recurring-tasks/",
+      "lastmod": "2026-11-29"
+    },
+    {
+      "lang": "es",
       "route": "news/meshy-7-5-add-low-poly",
       "url": "/es/news/meshy-7-5-add-low-poly/",
       "lastmod": "2026-11-28"
@@ -5260,6 +5308,12 @@
       "route": "news/cloudflare-search-for-agents",
       "url": "/es/news/cloudflare-search-for-agents/",
       "lastmod": "2026-11-27"
+    },
+    {
+      "lang": "es",
+      "route": "news/luma-brand-kit-character-library",
+      "url": "/es/news/luma-brand-kit-character-library/",
+      "lastmod": "2026-11-29"
     },
     {
       "lang": "es",
@@ -5391,7 +5445,7 @@
       "lang": "ja",
       "route": "news",
       "url": "/ja/news/",
-      "lastmod": "2026-11-28"
+      "lastmod": "2026-11-29"
     },
     {
       "lang": "ja",
@@ -7024,6 +7078,18 @@
     },
     {
       "lang": "ja",
+      "route": "news/next-ai-drawio-052-swimlane-layout",
+      "url": "/ja/news/next-ai-drawio-052-swimlane-layout/",
+      "lastmod": "2026-11-29"
+    },
+    {
+      "lang": "ja",
+      "route": "news/super-productivity-202-recurring-tasks",
+      "url": "/ja/news/super-productivity-202-recurring-tasks/",
+      "lastmod": "2026-11-29"
+    },
+    {
+      "lang": "ja",
       "route": "news/meshy-7-5-add-low-poly",
       "url": "/ja/news/meshy-7-5-add-low-poly/",
       "lastmod": "2026-11-28"
@@ -7045,6 +7111,12 @@
       "route": "news/cloudflare-search-for-agents",
       "url": "/ja/news/cloudflare-search-for-agents/",
       "lastmod": "2026-11-27"
+    },
+    {
+      "lang": "ja",
+      "route": "news/luma-brand-kit-character-library",
+      "url": "/ja/news/luma-brand-kit-character-library/",
+      "lastmod": "2026-11-29"
     },
     {
       "lang": "ja",
