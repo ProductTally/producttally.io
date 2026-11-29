@@ -349,6 +349,12 @@
     },
     {
       "lang": "en",
+      "route": "products/deevid-ai",
+      "url": "/products/deevid-ai/",
+      "lastmod": "2026-11-29"
+    },
+    {
+      "lang": "en",
       "route": "products/sembly-ai",
       "url": "/products/sembly-ai/",
       "lastmod": "2026-11-23"
@@ -2149,6 +2155,12 @@
       "route": "products/paperpal",
       "url": "/zh/products/paperpal/",
       "lastmod": "2026-11-24"
+    },
+    {
+      "lang": "zh",
+      "route": "products/deevid-ai",
+      "url": "/zh/products/deevid-ai/",
+      "lastmod": "2026-11-29"
     },
     {
       "lang": "zh",
@@ -3955,6 +3967,12 @@
     },
     {
       "lang": "es",
+      "route": "products/deevid-ai",
+      "url": "/es/products/deevid-ai/",
+      "lastmod": "2026-11-29"
+    },
+    {
+      "lang": "es",
       "route": "products/sembly-ai",
       "url": "/es/products/sembly-ai/",
       "lastmod": "2026-11-23"
@@ -5755,6 +5773,12 @@
       "route": "products/paperpal",
       "url": "/ja/products/paperpal/",
       "lastmod": "2026-11-24"
+    },
+    {
+      "lang": "ja",
+      "route": "products/deevid-ai",
+      "url": "/ja/products/deevid-ai/",
+      "lastmod": "2026-11-29"
     },
     {
       "lang": "ja",
