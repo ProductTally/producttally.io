@@ -36,7 +36,7 @@
       "lang": "en",
       "route": "news",
       "url": "/news/",
-      "lastmod": "2026-11-29"
+      "lastmod": "2026-11-30"
     },
     {
       "lang": "en",
@@ -1753,6 +1753,12 @@
     },
     {
       "lang": "en",
+      "route": "news/viralance-reframe-60-second-video",
+      "url": "/news/viralance-reframe-60-second-video/",
+      "lastmod": "2026-11-30"
+    },
+    {
+      "lang": "en",
       "route": "news/next-ai-drawio-052-swimlane-layout",
       "url": "/news/next-ai-drawio-052-swimlane-layout/",
       "lastmod": "2026-11-29"
@@ -1762,6 +1768,12 @@
       "route": "news/super-productivity-202-recurring-tasks",
       "url": "/news/super-productivity-202-recurring-tasks/",
       "lastmod": "2026-11-29"
+    },
+    {
+      "lang": "en",
+      "route": "news/superrelay-multi-product-inbox",
+      "url": "/news/superrelay-multi-product-inbox/",
+      "lastmod": "2026-11-30"
     },
     {
       "lang": "en",
@@ -1828,6 +1840,12 @@
       "route": "news/shopify-chatgpt-agentic-checkout",
       "url": "/news/shopify-chatgpt-agentic-checkout/",
       "lastmod": "2026-11-27"
+    },
+    {
+      "lang": "en",
+      "route": "news/kagi-mail-public-beta-custom-domain",
+      "url": "/news/kagi-mail-public-beta-custom-domain/",
+      "lastmod": "2026-11-30"
     },
     {
       "lang": "en",
@@ -1923,7 +1941,7 @@
       "lang": "zh",
       "route": "news",
       "url": "/zh/news/",
-      "lastmod": "2026-11-29"
+      "lastmod": "2026-11-30"
     },
     {
       "lang": "zh",
@@ -3640,6 +3658,12 @@
     },
     {
       "lang": "zh",
+      "route": "news/viralance-reframe-60-second-video",
+      "url": "/zh/news/viralance-reframe-60-second-video/",
+      "lastmod": "2026-11-30"
+    },
+    {
+      "lang": "zh",
       "route": "news/next-ai-drawio-052-swimlane-layout",
       "url": "/zh/news/next-ai-drawio-052-swimlane-layout/",
       "lastmod": "2026-11-29"
@@ -3649,6 +3673,12 @@
       "route": "news/super-productivity-202-recurring-tasks",
       "url": "/zh/news/super-productivity-202-recurring-tasks/",
       "lastmod": "2026-11-29"
+    },
+    {
+      "lang": "zh",
+      "route": "news/superrelay-multi-product-inbox",
+      "url": "/zh/news/superrelay-multi-product-inbox/",
+      "lastmod": "2026-11-30"
     },
     {
       "lang": "zh",
@@ -3715,6 +3745,12 @@
       "route": "news/shopify-chatgpt-agentic-checkout",
       "url": "/zh/news/shopify-chatgpt-agentic-checkout/",
       "lastmod": "2026-11-27"
+    },
+    {
+      "lang": "zh",
+      "route": "news/kagi-mail-public-beta-custom-domain",
+      "url": "/zh/news/kagi-mail-public-beta-custom-domain/",
+      "lastmod": "2026-11-30"
     },
     {
       "lang": "zh",
@@ -3810,7 +3846,7 @@
       "lang": "es",
       "route": "news",
       "url": "/es/news/",
-      "lastmod": "2026-11-29"
+      "lastmod": "2026-11-30"
     },
     {
       "lang": "es",
@@ -5527,6 +5563,12 @@
     },
     {
       "lang": "es",
+      "route": "news/viralance-reframe-60-second-video",
+      "url": "/es/news/viralance-reframe-60-second-video/",
+      "lastmod": "2026-11-30"
+    },
+    {
+      "lang": "es",
       "route": "news/next-ai-drawio-052-swimlane-layout",
       "url": "/es/news/next-ai-drawio-052-swimlane-layout/",
       "lastmod": "2026-11-29"
@@ -5536,6 +5578,12 @@
       "route": "news/super-productivity-202-recurring-tasks",
       "url": "/es/news/super-productivity-202-recurring-tasks/",
       "lastmod": "2026-11-29"
+    },
+    {
+      "lang": "es",
+      "route": "news/superrelay-multi-product-inbox",
+      "url": "/es/news/superrelay-multi-product-inbox/",
+      "lastmod": "2026-11-30"
     },
     {
       "lang": "es",
@@ -5602,6 +5650,12 @@
       "route": "news/shopify-chatgpt-agentic-checkout",
       "url": "/es/news/shopify-chatgpt-agentic-checkout/",
       "lastmod": "2026-11-27"
+    },
+    {
+      "lang": "es",
+      "route": "news/kagi-mail-public-beta-custom-domain",
+      "url": "/es/news/kagi-mail-public-beta-custom-domain/",
+      "lastmod": "2026-11-30"
     },
     {
       "lang": "es",
@@ -5697,7 +5751,7 @@
       "lang": "ja",
       "route": "news",
       "url": "/ja/news/",
-      "lastmod": "2026-11-29"
+      "lastmod": "2026-11-30"
     },
     {
       "lang": "ja",
@@ -7414,6 +7468,12 @@
     },
     {
       "lang": "ja",
+      "route": "news/viralance-reframe-60-second-video",
+      "url": "/ja/news/viralance-reframe-60-second-video/",
+      "lastmod": "2026-11-30"
+    },
+    {
+      "lang": "ja",
       "route": "news/next-ai-drawio-052-swimlane-layout",
       "url": "/ja/news/next-ai-drawio-052-swimlane-layout/",
       "lastmod": "2026-11-29"
@@ -7423,6 +7483,12 @@
       "route": "news/super-productivity-202-recurring-tasks",
       "url": "/ja/news/super-productivity-202-recurring-tasks/",
       "lastmod": "2026-11-29"
+    },
+    {
+      "lang": "ja",
+      "route": "news/superrelay-multi-product-inbox",
+      "url": "/ja/news/superrelay-multi-product-inbox/",
+      "lastmod": "2026-11-30"
     },
     {
       "lang": "ja",
@@ -7489,6 +7555,12 @@
       "route": "news/shopify-chatgpt-agentic-checkout",
       "url": "/ja/news/shopify-chatgpt-agentic-checkout/",
       "lastmod": "2026-11-27"
+    },
+    {
+      "lang": "ja",
+      "route": "news/kagi-mail-public-beta-custom-domain",
+      "url": "/ja/news/kagi-mail-public-beta-custom-domain/",
+      "lastmod": "2026-11-30"
     },
     {
       "lang": "ja",
