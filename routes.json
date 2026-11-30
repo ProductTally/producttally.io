@@ -18,7 +18,7 @@
       "lang": "en",
       "route": "products",
       "url": "/products/",
-      "lastmod": "2026-11-29"
+      "lastmod": "2026-11-30"
     },
     {
       "lang": "en",
@@ -375,31 +375,31 @@
       "lang": "en",
       "route": "blog",
       "url": "/blog/",
-      "lastmod": "2026-11-29"
-    },
-    {
-      "lang": "en",
-      "route": "blog/google-shopping",
-      "url": "/blog/google-shopping/",
-      "lastmod": "2026-11-29"
+      "lastmod": "2026-11-30"
     },
     {
       "lang": "en",
       "route": "blog/ecommerce",
       "url": "/blog/ecommerce/",
-      "lastmod": "2026-11-29"
+      "lastmod": "2026-11-30"
+    },
+    {
+      "lang": "en",
+      "route": "blog/google-shopping",
+      "url": "/blog/google-shopping/",
+      "lastmod": "2026-11-30"
     },
     {
       "lang": "en",
       "route": "blog/youtube-search-discovery",
       "url": "/blog/youtube-search-discovery/",
-      "lastmod": "2026-11-29"
+      "lastmod": "2026-11-30"
     },
     {
       "lang": "en",
       "route": "blog/search-troubleshooting",
       "url": "/blog/search-troubleshooting/",
-      "lastmod": "2026-11-29"
+      "lastmod": "2026-11-30"
     },
     {
       "lang": "en",
@@ -484,6 +484,78 @@
       "route": "blog/ai-search-measurement",
       "url": "/blog/ai-search-measurement/",
       "lastmod": "2026-11-17"
+    },
+    {
+      "lang": "en",
+      "route": "blog/ecommerce/shopify-test-checkout-before-store-launch",
+      "url": "/blog/ecommerce/shopify-test-checkout-before-store-launch/",
+      "lastmod": "2026-11-30"
+    },
+    {
+      "lang": "en",
+      "route": "blog/google-shopping/merchant-center-shipping-label-oversized-items",
+      "url": "/blog/google-shopping/merchant-center-shipping-label-oversized-items/",
+      "lastmod": "2026-11-30"
+    },
+    {
+      "lang": "en",
+      "route": "blog/youtube-search-discovery/youtube-end-screen-next-demo",
+      "url": "/blog/youtube-search-discovery/youtube-end-screen-next-demo/",
+      "lastmod": "2026-11-30"
+    },
+    {
+      "lang": "en",
+      "route": "blog/search-troubleshooting/search-console-crawl-stats-host-status",
+      "url": "/blog/search-troubleshooting/search-console-crawl-stats-host-status/",
+      "lastmod": "2026-11-30"
+    },
+    {
+      "lang": "en",
+      "route": "blog/payhip/payhip-preview-file-for-paid-workbook",
+      "url": "/blog/payhip/payhip-preview-file-for-paid-workbook/",
+      "lastmod": "2026-11-30"
+    },
+    {
+      "lang": "en",
+      "route": "blog/oh-dear/oh-dear-dns-monitoring-mail-migration",
+      "url": "/blog/oh-dear/oh-dear-dns-monitoring-mail-migration/",
+      "lastmod": "2026-11-30"
+    },
+    {
+      "lang": "en",
+      "route": "blog/nifty/nifty-custom-fields-budget-per-deliverable",
+      "url": "/blog/nifty/nifty-custom-fields-budget-per-deliverable/",
+      "lastmod": "2026-11-30"
+    },
+    {
+      "lang": "en",
+      "route": "blog/helpcrunch/helpcrunch-chat-rating-one-widget",
+      "url": "/blog/helpcrunch/helpcrunch-chat-rating-one-widget/",
+      "lastmod": "2026-11-30"
+    },
+    {
+      "lang": "en",
+      "route": "blog/castos/castos-missing-spotify-analytics-distribution-link",
+      "url": "/blog/castos/castos-missing-spotify-analytics-distribution-link/",
+      "lastmod": "2026-11-30"
+    },
+    {
+      "lang": "en",
+      "route": "blog/flowlu/flowlu-approved-estimate-to-staged-invoices",
+      "url": "/blog/flowlu/flowlu-approved-estimate-to-staged-invoices/",
+      "lastmod": "2026-11-30"
+    },
+    {
+      "lang": "en",
+      "route": "blog/seopress/seopress-woocommerce-breadcrumb-shop-step",
+      "url": "/blog/seopress/seopress-woocommerce-breadcrumb-shop-step/",
+      "lastmod": "2026-11-30"
+    },
+    {
+      "lang": "en",
+      "route": "blog/pdf2go/pdf2go-rotate-one-sideways-scan-page",
+      "url": "/blog/pdf2go/pdf2go-rotate-one-sideways-scan-page/",
+      "lastmod": "2026-11-30"
     },
     {
       "lang": "en",
@@ -1833,7 +1905,7 @@
       "lang": "zh",
       "route": "products",
       "url": "/zh/products/",
-      "lastmod": "2026-11-29"
+      "lastmod": "2026-11-30"
     },
     {
       "lang": "zh",
@@ -2190,31 +2262,31 @@
       "lang": "zh",
       "route": "blog",
       "url": "/zh/blog/",
-      "lastmod": "2026-11-29"
-    },
-    {
-      "lang": "zh",
-      "route": "blog/google-shopping",
-      "url": "/zh/blog/google-shopping/",
-      "lastmod": "2026-11-29"
+      "lastmod": "2026-11-30"
     },
     {
       "lang": "zh",
       "route": "blog/ecommerce",
       "url": "/zh/blog/ecommerce/",
-      "lastmod": "2026-11-29"
+      "lastmod": "2026-11-30"
+    },
+    {
+      "lang": "zh",
+      "route": "blog/google-shopping",
+      "url": "/zh/blog/google-shopping/",
+      "lastmod": "2026-11-30"
     },
     {
       "lang": "zh",
       "route": "blog/youtube-search-discovery",
       "url": "/zh/blog/youtube-search-discovery/",
-      "lastmod": "2026-11-29"
+      "lastmod": "2026-11-30"
     },
     {
       "lang": "zh",
       "route": "blog/search-troubleshooting",
       "url": "/zh/blog/search-troubleshooting/",
-      "lastmod": "2026-11-29"
+      "lastmod": "2026-11-30"
     },
     {
       "lang": "zh",
@@ -2299,6 +2371,78 @@
       "route": "blog/ai-search-measurement",
       "url": "/zh/blog/ai-search-measurement/",
       "lastmod": "2026-11-17"
+    },
+    {
+      "lang": "zh",
+      "route": "blog/ecommerce/shopify-test-checkout-before-store-launch",
+      "url": "/zh/blog/ecommerce/shopify-test-checkout-before-store-launch/",
+      "lastmod": "2026-11-30"
+    },
+    {
+      "lang": "zh",
+      "route": "blog/google-shopping/merchant-center-shipping-label-oversized-items",
+      "url": "/zh/blog/google-shopping/merchant-center-shipping-label-oversized-items/",
+      "lastmod": "2026-11-30"
+    },
+    {
+      "lang": "zh",
+      "route": "blog/youtube-search-discovery/youtube-end-screen-next-demo",
+      "url": "/zh/blog/youtube-search-discovery/youtube-end-screen-next-demo/",
+      "lastmod": "2026-11-30"
+    },
+    {
+      "lang": "zh",
+      "route": "blog/search-troubleshooting/search-console-crawl-stats-host-status",
+      "url": "/zh/blog/search-troubleshooting/search-console-crawl-stats-host-status/",
+      "lastmod": "2026-11-30"
+    },
+    {
+      "lang": "zh",
+      "route": "blog/payhip/payhip-preview-file-for-paid-workbook",
+      "url": "/zh/blog/payhip/payhip-preview-file-for-paid-workbook/",
+      "lastmod": "2026-11-30"
+    },
+    {
+      "lang": "zh",
+      "route": "blog/oh-dear/oh-dear-dns-monitoring-mail-migration",
+      "url": "/zh/blog/oh-dear/oh-dear-dns-monitoring-mail-migration/",
+      "lastmod": "2026-11-30"
+    },
+    {
+      "lang": "zh",
+      "route": "blog/nifty/nifty-custom-fields-budget-per-deliverable",
+      "url": "/zh/blog/nifty/nifty-custom-fields-budget-per-deliverable/",
+      "lastmod": "2026-11-30"
+    },
+    {
+      "lang": "zh",
+      "route": "blog/helpcrunch/helpcrunch-chat-rating-one-widget",
+      "url": "/zh/blog/helpcrunch/helpcrunch-chat-rating-one-widget/",
+      "lastmod": "2026-11-30"
+    },
+    {
+      "lang": "zh",
+      "route": "blog/castos/castos-missing-spotify-analytics-distribution-link",
+      "url": "/zh/blog/castos/castos-missing-spotify-analytics-distribution-link/",
+      "lastmod": "2026-11-30"
+    },
+    {
+      "lang": "zh",
+      "route": "blog/flowlu/flowlu-approved-estimate-to-staged-invoices",
+      "url": "/zh/blog/flowlu/flowlu-approved-estimate-to-staged-invoices/",
+      "lastmod": "2026-11-30"
+    },
+    {
+      "lang": "zh",
+      "route": "blog/seopress/seopress-woocommerce-breadcrumb-shop-step",
+      "url": "/zh/blog/seopress/seopress-woocommerce-breadcrumb-shop-step/",
+      "lastmod": "2026-11-30"
+    },
+    {
+      "lang": "zh",
+      "route": "blog/pdf2go/pdf2go-rotate-one-sideways-scan-page",
+      "url": "/zh/blog/pdf2go/pdf2go-rotate-one-sideways-scan-page/",
+      "lastmod": "2026-11-30"
     },
     {
       "lang": "zh",
@@ -3648,7 +3792,7 @@
       "lang": "es",
       "route": "products",
       "url": "/es/products/",
-      "lastmod": "2026-11-29"
+      "lastmod": "2026-11-30"
     },
     {
       "lang": "es",
@@ -4005,31 +4149,31 @@
       "lang": "es",
       "route": "blog",
       "url": "/es/blog/",
-      "lastmod": "2026-11-29"
-    },
-    {
-      "lang": "es",
-      "route": "blog/google-shopping",
-      "url": "/es/blog/google-shopping/",
-      "lastmod": "2026-11-29"
+      "lastmod": "2026-11-30"
     },
     {
       "lang": "es",
       "route": "blog/ecommerce",
       "url": "/es/blog/ecommerce/",
-      "lastmod": "2026-11-29"
+      "lastmod": "2026-11-30"
+    },
+    {
+      "lang": "es",
+      "route": "blog/google-shopping",
+      "url": "/es/blog/google-shopping/",
+      "lastmod": "2026-11-30"
     },
     {
       "lang": "es",
       "route": "blog/youtube-search-discovery",
       "url": "/es/blog/youtube-search-discovery/",
-      "lastmod": "2026-11-29"
+      "lastmod": "2026-11-30"
     },
     {
       "lang": "es",
       "route": "blog/search-troubleshooting",
       "url": "/es/blog/search-troubleshooting/",
-      "lastmod": "2026-11-29"
+      "lastmod": "2026-11-30"
     },
     {
       "lang": "es",
@@ -4114,6 +4258,78 @@
       "route": "blog/ai-search-measurement",
       "url": "/es/blog/ai-search-measurement/",
       "lastmod": "2026-11-17"
+    },
+    {
+      "lang": "es",
+      "route": "blog/ecommerce/shopify-test-checkout-before-store-launch",
+      "url": "/es/blog/ecommerce/shopify-test-checkout-before-store-launch/",
+      "lastmod": "2026-11-30"
+    },
+    {
+      "lang": "es",
+      "route": "blog/google-shopping/merchant-center-shipping-label-oversized-items",
+      "url": "/es/blog/google-shopping/merchant-center-shipping-label-oversized-items/",
+      "lastmod": "2026-11-30"
+    },
+    {
+      "lang": "es",
+      "route": "blog/youtube-search-discovery/youtube-end-screen-next-demo",
+      "url": "/es/blog/youtube-search-discovery/youtube-end-screen-next-demo/",
+      "lastmod": "2026-11-30"
+    },
+    {
+      "lang": "es",
+      "route": "blog/search-troubleshooting/search-console-crawl-stats-host-status",
+      "url": "/es/blog/search-troubleshooting/search-console-crawl-stats-host-status/",
+      "lastmod": "2026-11-30"
+    },
+    {
+      "lang": "es",
+      "route": "blog/payhip/payhip-preview-file-for-paid-workbook",
+      "url": "/es/blog/payhip/payhip-preview-file-for-paid-workbook/",
+      "lastmod": "2026-11-30"
+    },
+    {
+      "lang": "es",
+      "route": "blog/oh-dear/oh-dear-dns-monitoring-mail-migration",
+      "url": "/es/blog/oh-dear/oh-dear-dns-monitoring-mail-migration/",
+      "lastmod": "2026-11-30"
+    },
+    {
+      "lang": "es",
+      "route": "blog/nifty/nifty-custom-fields-budget-per-deliverable",
+      "url": "/es/blog/nifty/nifty-custom-fields-budget-per-deliverable/",
+      "lastmod": "2026-11-30"
+    },
+    {
+      "lang": "es",
+      "route": "blog/helpcrunch/helpcrunch-chat-rating-one-widget",
+      "url": "/es/blog/helpcrunch/helpcrunch-chat-rating-one-widget/",
+      "lastmod": "2026-11-30"
+    },
+    {
+      "lang": "es",
+      "route": "blog/castos/castos-missing-spotify-analytics-distribution-link",
+      "url": "/es/blog/castos/castos-missing-spotify-analytics-distribution-link/",
+      "lastmod": "2026-11-30"
+    },
+    {
+      "lang": "es",
+      "route": "blog/flowlu/flowlu-approved-estimate-to-staged-invoices",
+      "url": "/es/blog/flowlu/flowlu-approved-estimate-to-staged-invoices/",
+      "lastmod": "2026-11-30"
+    },
+    {
+      "lang": "es",
+      "route": "blog/seopress/seopress-woocommerce-breadcrumb-shop-step",
+      "url": "/es/blog/seopress/seopress-woocommerce-breadcrumb-shop-step/",
+      "lastmod": "2026-11-30"
+    },
+    {
+      "lang": "es",
+      "route": "blog/pdf2go/pdf2go-rotate-one-sideways-scan-page",
+      "url": "/es/blog/pdf2go/pdf2go-rotate-one-sideways-scan-page/",
+      "lastmod": "2026-11-30"
     },
     {
       "lang": "es",
@@ -5463,7 +5679,7 @@
       "lang": "ja",
       "route": "products",
       "url": "/ja/products/",
-      "lastmod": "2026-11-29"
+      "lastmod": "2026-11-30"
     },
     {
       "lang": "ja",
@@ -5820,31 +6036,31 @@
       "lang": "ja",
       "route": "blog",
       "url": "/ja/blog/",
-      "lastmod": "2026-11-29"
-    },
-    {
-      "lang": "ja",
-      "route": "blog/google-shopping",
-      "url": "/ja/blog/google-shopping/",
-      "lastmod": "2026-11-29"
+      "lastmod": "2026-11-30"
     },
     {
       "lang": "ja",
       "route": "blog/ecommerce",
       "url": "/ja/blog/ecommerce/",
-      "lastmod": "2026-11-29"
+      "lastmod": "2026-11-30"
+    },
+    {
+      "lang": "ja",
+      "route": "blog/google-shopping",
+      "url": "/ja/blog/google-shopping/",
+      "lastmod": "2026-11-30"
     },
     {
       "lang": "ja",
       "route": "blog/youtube-search-discovery",
       "url": "/ja/blog/youtube-search-discovery/",
-      "lastmod": "2026-11-29"
+      "lastmod": "2026-11-30"
     },
     {
       "lang": "ja",
       "route": "blog/search-troubleshooting",
       "url": "/ja/blog/search-troubleshooting/",
-      "lastmod": "2026-11-29"
+      "lastmod": "2026-11-30"
     },
     {
       "lang": "ja",
@@ -5929,6 +6145,78 @@
       "route": "blog/ai-search-measurement",
       "url": "/ja/blog/ai-search-measurement/",
       "lastmod": "2026-11-17"
+    },
+    {
+      "lang": "ja",
+      "route": "blog/ecommerce/shopify-test-checkout-before-store-launch",
+      "url": "/ja/blog/ecommerce/shopify-test-checkout-before-store-launch/",
+      "lastmod": "2026-11-30"
+    },
+    {
+      "lang": "ja",
+      "route": "blog/google-shopping/merchant-center-shipping-label-oversized-items",
+      "url": "/ja/blog/google-shopping/merchant-center-shipping-label-oversized-items/",
+      "lastmod": "2026-11-30"
+    },
+    {
+      "lang": "ja",
+      "route": "blog/youtube-search-discovery/youtube-end-screen-next-demo",
+      "url": "/ja/blog/youtube-search-discovery/youtube-end-screen-next-demo/",
+      "lastmod": "2026-11-30"
+    },
+    {
+      "lang": "ja",
+      "route": "blog/search-troubleshooting/search-console-crawl-stats-host-status",
+      "url": "/ja/blog/search-troubleshooting/search-console-crawl-stats-host-status/",
+      "lastmod": "2026-11-30"
+    },
+    {
+      "lang": "ja",
+      "route": "blog/payhip/payhip-preview-file-for-paid-workbook",
+      "url": "/ja/blog/payhip/payhip-preview-file-for-paid-workbook/",
+      "lastmod": "2026-11-30"
+    },
+    {
+      "lang": "ja",
+      "route": "blog/oh-dear/oh-dear-dns-monitoring-mail-migration",
+      "url": "/ja/blog/oh-dear/oh-dear-dns-monitoring-mail-migration/",
+      "lastmod": "2026-11-30"
+    },
+    {
+      "lang": "ja",
+      "route": "blog/nifty/nifty-custom-fields-budget-per-deliverable",
+      "url": "/ja/blog/nifty/nifty-custom-fields-budget-per-deliverable/",
+      "lastmod": "2026-11-30"
+    },
+    {
+      "lang": "ja",
+      "route": "blog/helpcrunch/helpcrunch-chat-rating-one-widget",
+      "url": "/ja/blog/helpcrunch/helpcrunch-chat-rating-one-widget/",
+      "lastmod": "2026-11-30"
+    },
+    {
+      "lang": "ja",
+      "route": "blog/castos/castos-missing-spotify-analytics-distribution-link",
+      "url": "/ja/blog/castos/castos-missing-spotify-analytics-distribution-link/",
+      "lastmod": "2026-11-30"
+    },
+    {
+      "lang": "ja",
+      "route": "blog/flowlu/flowlu-approved-estimate-to-staged-invoices",
+      "url": "/ja/blog/flowlu/flowlu-approved-estimate-to-staged-invoices/",
+      "lastmod": "2026-11-30"
+    },
+    {
+      "lang": "ja",
+      "route": "blog/seopress/seopress-woocommerce-breadcrumb-shop-step",
+      "url": "/ja/blog/seopress/seopress-woocommerce-breadcrumb-shop-step/",
+      "lastmod": "2026-11-30"
+    },
+    {
+      "lang": "ja",
+      "route": "blog/pdf2go/pdf2go-rotate-one-sideways-scan-page",
+      "url": "/ja/blog/pdf2go/pdf2go-rotate-one-sideways-scan-page/",
+      "lastmod": "2026-11-30"
     },
     {
       "lang": "ja",

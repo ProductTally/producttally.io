@@ -1,0 +1,158 @@
+<!doctype html>
+<html lang="zh-CN" dir="ltr" class="wa-theme-default wa-palette-default wa-light">
+<head>
+  <meta charset="utf-8">
+
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Shopify 开店前怎么测试结账？用一笔成功订单和一笔拒付场景 — ProductTally</title>
+  <meta name="description" content="用 Shopify Payments 测试模式模拟付款，核对运费和订单状态，开店前恢复正式收款。">
+  <meta name="theme-color" content="#FBF8F3">
+
+
+  <link rel="canonical" href="https://producttally.com/zh/blog/ecommerce/shopify-test-checkout-before-store-launch/">
+  <link rel="alternate" hreflang="en" href="https://producttally.com/blog/ecommerce/shopify-test-checkout-before-store-launch/">
+  <link rel="alternate" hreflang="zh-CN" href="https://producttally.com/zh/blog/ecommerce/shopify-test-checkout-before-store-launch/">
+  <link rel="alternate" hreflang="es" href="https://producttally.com/es/blog/ecommerce/shopify-test-checkout-before-store-launch/">
+  <link rel="alternate" hreflang="ja" href="https://producttally.com/ja/blog/ecommerce/shopify-test-checkout-before-store-launch/">
+  <link rel="alternate" hreflang="x-default" href="https://producttally.com/blog/ecommerce/shopify-test-checkout-before-store-launch/">
+  <meta property="og:type" content="article">
+  <meta property="og:site_name" content="ProductTally">
+  <meta property="og:title" content="Shopify 开店前怎么测试结账？用一笔成功订单和一笔拒付场景 — ProductTally">
+  <meta property="og:description" content="用 Shopify Payments 测试模式模拟付款，核对运费和订单状态，开店前恢复正式收款。">
+  <meta property="og:url" content="https://producttally.com/zh/blog/ecommerce/shopify-test-checkout-before-store-launch/">
+  <meta property="og:image" content="https://producttally.com/assets/social/articles/shopify-test-checkout-before-store-launch-zh.jpg">
+  <meta property="og:image:alt" content="Shopify 开店前怎么测试结账？用一笔成功订单和一笔拒付场景 — ProductTally">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:type" content="image/jpeg">
+  <meta property="og:locale" content="zh_CN">
+  <meta property="og:locale:alternate" content="en_US">
+  <meta property="og:locale:alternate" content="es_ES">
+  <meta property="og:locale:alternate" content="ja_JP">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Shopify 开店前怎么测试结账？用一笔成功订单和一笔拒付场景 — ProductTally">
+  <meta name="twitter:description" content="用 Shopify Payments 测试模式模拟付款，核对运费和订单状态，开店前恢复正式收款。">
+  <meta name="twitter:image" content="https://producttally.com/assets/social/articles/shopify-test-checkout-before-store-launch-zh.jpg">
+  <meta name="twitter:image:alt" content="Shopify 开店前怎么测试结账？用一笔成功订单和一笔拒付场景 — ProductTally">
+  <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Organization","@id":"https://producttally.com/#organization","name":"ProductTally","url":"https://producttally.com/","logo":"https://producttally.com/assets/producttally-icon.png"},{"@type":"WebSite","@id":"https://producttally.com/#website","name":"ProductTally","url":"https://producttally.com/","inLanguage":["en","zh-CN","es","ja"],"publisher":{"@id":"https://producttally.com/#organization"}},{"@type":"WebPage","@id":"https://producttally.com/zh/blog/ecommerce/shopify-test-checkout-before-store-launch/#webpage","name":"Shopify 开店前怎么测试结账？用一笔成功订单和一笔拒付场景","description":"用 Shopify Payments 测试模式模拟付款，核对运费和订单状态，开店前恢复正式收款。","url":"https://producttally.com/zh/blog/ecommerce/shopify-test-checkout-before-store-launch/","inLanguage":"zh-CN","isPartOf":{"@id":"https://producttally.com/#website"},"publisher":{"@id":"https://producttally.com/#organization"},"mainEntity":{"@id":"https://producttally.com/zh/blog/ecommerce/shopify-test-checkout-before-store-launch/#article"},"primaryImageOfPage":{"@id":"https://producttally.com/zh/blog/ecommerce/shopify-test-checkout-before-store-launch/#article-image"},"breadcrumb":{"@id":"https://producttally.com/zh/blog/ecommerce/shopify-test-checkout-before-store-launch/#breadcrumbs"}},{"@type":"Person","@id":"https://producttally.com/about/#author","name":"Evan","url":"https://producttally.com/about/","worksFor":{"@id":"https://producttally.com/#organization"}},{"@type":"Article","@id":"https://producttally.com/zh/blog/ecommerce/shopify-test-checkout-before-store-launch/#article","headline":"Shopify 开店前怎么测试结账？用一笔成功订单和一笔拒付场景","description":"用 Shopify Payments 测试模式模拟付款，核对运费和订单状态，开店前恢复正式收款。","url":"https://producttally.com/zh/blog/ecommerce/shopify-test-checkout-before-store-launch/","inLanguage":"zh-CN","mainEntityOfPage":{"@id":"https://producttally.com/zh/blog/ecommerce/shopify-test-checkout-before-store-launch/#webpage"},"author":{"@id":"https://producttally.com/about/#author"},"publisher":{"@id":"https://producttally.com/#organization"},"image":{"@type":"ImageObject","@id":"https://producttally.com/zh/blog/ecommerce/shopify-test-checkout-before-store-launch/#article-image","url":"https://producttally.com/assets/articles/shopify-test-checkout-before-store-launch/cover.webp","contentUrl":"https://producttally.com/assets/articles/shopify-test-checkout-before-store-launch/cover.webp","width":1200,"height":675,"caption":"成功时核对订单，失败时检查重试入口。"},"datePublished":"2026-11-30","dateModified":"2026-11-30","citation":["https://help.shopify.com/en/manual/payments/shopify-payments/testing-shopify-payments","https://help.shopify.com/en/manual/checkout-settings/test-orders/payments-test-mode"]},{"@type":"BreadcrumbList","@id":"https://producttally.com/zh/blog/ecommerce/shopify-test-checkout-before-store-launch/#breadcrumbs","itemListElement":[{"@type":"ListItem","position":1,"name":"首页","item":"https://producttally.com/zh/"},{"@type":"ListItem","position":2,"name":"SaaS 使用指南与软件选型","item":"https://producttally.com/zh/blog/"},{"@type":"ListItem","position":3,"name":"电子商务","item":"https://producttally.com/zh/blog/ecommerce/"},{"@type":"ListItem","position":4,"name":"Shopify 开店前怎么测试结账？用一笔成功订单和一笔拒付场景","item":"https://producttally.com/zh/blog/ecommerce/shopify-test-checkout-before-store-launch/"}]}]}</script>
+  <link rel="shortcut icon" href="/favicon.ico" type="image/x-icon">
+  <link rel="icon" href="/assets/producttally-icon.png" type="image/png" sizes="192x192">
+  <link rel="stylesheet" href="/assets/vendor/webawesome/styles/webawesome.css">
+  <link rel="stylesheet" href="/assets/style-24d4cc5a2a1e.css">
+  <noscript><style>.language-control .language-fallback { display: flex; }</style></noscript>
+
+  <script type="module" src="/assets/app.js"></script>
+  <script defer src="/assets/analytics.js" data-measurement-id="G-CKVBE9XLGY" data-site-origin="https://producttally.com" data-page-type="article" data-page-language="zh" data-article-id="shopify-test-checkout-before-store-launch" data-product-id=""></script>
+</head>
+<body data-lang="zh" data-save-label="收藏产品" data-unsave-label="取消收藏" data-save-toast="已加入收藏" data-unsave-toast="已取消收藏" data-storage-error="浏览器无法保存这次更改。">
+  <a class="skip-link" href="#main">跳到正文</a>
+    <header class="site-header">
+      <div class="wrap header-inner">
+        <a class="brand" href="/zh/" aria-label="ProductTally" translate="no">
+    <img src="/assets/producttally-icon.png" alt="" width="38" height="38">
+    <span>Product<span class="brand-light">Tally</span></span>
+  </a>
+        <nav class="primary-nav" aria-label="主导航">
+          <div class="primary-links"><a href="/zh/">首页</a><a href="/zh/products/">产品广场</a><a href="/zh/blog/" aria-current="location">博客</a><a href="/zh/news/">SaaS 产品动态</a><a href="/zh/pricing/">增长服务</a></div>
+        </nav>
+        <div class="language-control">
+          <wa-dropdown data-locale placement="bottom-end" distance="8" size="s">
+            <wa-button slot="trigger" class="language-trigger" appearance="plain" with-caret>
+              <svg class="icon " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c-5 5-5 13 0 18M12 3c5 5 5 13 0 18"/></svg> <span class="visually-hidden">语言 <span translate="no">简体中文</span></span>
+              <span class="language-label" aria-hidden="true" translate="no">简体中文</span>
+            </wa-button>
+            <wa-dropdown-item href="/blog/ecommerce/shopify-test-checkout-before-store-launch/" lang="en" translate="no">
+      English
+    </wa-dropdown-item><wa-dropdown-item href="/es/blog/ecommerce/shopify-test-checkout-before-store-launch/" lang="es" translate="no">
+      Español
+    </wa-dropdown-item><wa-dropdown-item href="/ja/blog/ecommerce/shopify-test-checkout-before-store-launch/" lang="ja" translate="no">
+      日本語
+    </wa-dropdown-item><wa-dropdown-item href="/zh/blog/ecommerce/shopify-test-checkout-before-store-launch/" lang="zh-CN" translate="no" aria-current="page">
+      简体中文
+      <span slot="details"><svg class="icon " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12 4 4L19 6"/></svg></span>
+    </wa-dropdown-item>
+          </wa-dropdown>
+          <nav class="language-fallback" aria-label="语言"><a href="/blog/ecommerce/shopify-test-checkout-before-store-launch/" lang="en" hreflang="en" translate="no">English</a><a href="/es/blog/ecommerce/shopify-test-checkout-before-store-launch/" lang="es" hreflang="es" translate="no">Español</a><a href="/ja/blog/ecommerce/shopify-test-checkout-before-store-launch/" lang="ja" hreflang="ja" translate="no">日本語</a><a href="/zh/blog/ecommerce/shopify-test-checkout-before-store-launch/" lang="zh-CN" hreflang="zh-CN" translate="no">简体中文</a></nav>
+        </div>
+      </div>
+    </header>
+  <main id="main" tabindex="-1"><nav class="wrap breadcrumbs" aria-label="当前位置">
+    <ol><li><a href="/zh/">首页</a></li><li><a href="/zh/blog/">SaaS 使用指南与软件选型</a></li><li><a href="/zh/blog/ecommerce/">电子商务</a></li><li><span aria-current="page">Shopify 开店前怎么测试结账？用一笔成功订单和一笔拒付场景</span></li></ol>
+  </nav><article class="wrap detail guide-article guide-article-linear">
+    <header class="detail-header article-header">
+      <div class="article-intro">
+        <p class="eyebrow">电子商务 · 3 分钟阅读</p>
+        <h1>Shopify 开店前怎么测试结账？用一笔成功订单和一笔拒付场景</h1>
+        <p class="lead">用 Shopify Payments 测试模式模拟付款，核对运费和订单状态，开店前恢复正式收款。</p>
+        <p class="byline">作者 <a href="/zh/about/">Evan</a>
+          · 发布于 <time datetime="2026-11-30">2026年11月30日</time>
+          · 更新于 <time datetime="2026-11-30">2026年11月30日</time></p>
+
+
+      </div>
+      <figure class="article-hero-media">
+    <div class="article-cover"><img class="article-image"
+    src="/assets/articles/shopify-test-checkout-before-store-launch/cover.webp" srcset="/assets/articles/shopify-test-checkout-before-store-launch/cover-small.webp 640w, /assets/articles/shopify-test-checkout-before-store-launch/cover.webp 1200w" sizes="(max-width: 51rem) 100vw, 49rem"
+    width="1200" height="675" alt="成功时核对订单，失败时检查重试入口。"
+    loading="eager" decoding="async"></div>
+
+  </figure>
+    </header>
+    <div class="article-grid">
+
+      <div class="prose">
+        <div class="article-opening" id="quick-answer">
+    <p>开店前用 Shopify 官方测试卡分别模拟付款成功和被拒。核对订单与重试提示之后，再切回正式收款。</p>
+    <div class="article-intro-sources"><a data-source-citation="true" href="https://help.shopify.com/en/manual/payments/shopify-payments/testing-shopify-payments">Shopify Payments 测试模式</a></div>
+  </div>
+        <section id="section-0">
+          <h2>先确定测试窗口</h2><p>Shopify Payments 开启测试模式后，该渠道无法处理正式卡付款。如果店铺已有访客，把测试安排在可控时段。用 Shopify 提供的测试卡，别混入真实卡资料。</p><ul class="article-section-sources"><li><a data-source-citation="true" href="https://help.shopify.com/en/manual/payments/shopify-payments/testing-shopify-payments">Shopify Payments 测试模式</a></li></ul>
+        </section><figure class="article-figure article-figure-natural"><img src="/assets/articles/shopify-test-checkout-before-store-launch/example.webp" width="1200" height="675"
+          alt="编辑示意图。成功时核对订单，失败时检查重试入口。" loading="lazy" decoding="async"><figcaption>编辑示意图。成功时核对订单，失败时检查重试入口。</figcaption></figure><section id="section-1">
+          <h2>成功与失败各走一遍</h2><p>选实际要卖的规格和支持的配送地址。模拟付款成功时核对订单、折扣和运费，模拟卡被拒时查看提示和重试入口。测试订单与正式履约分开处理，结束后关闭测试模式，并在后台确认正式支付渠道已经恢复。</p><ul class="article-section-sources"><li><a data-source-citation="true" href="https://help.shopify.com/en/manual/payments/shopify-payments/testing-shopify-payments">Shopify Payments 测试模式</a></li><li><a data-source-citation="true" href="https://help.shopify.com/en/manual/checkout-settings/test-orders/payments-test-mode">启用测试模式</a></li></ul>
+        </section>
+
+        <section class="article-resources" aria-labelledby="related-guides">
+          <h2 id="related-guides">相关指南</h2>
+          <ul><li><a href="/zh/blog/ecommerce/shopify-combined-shipping-rates-mixed-cart/">Shopify 购物车加了第二件商品，为什么运费变了？</a></li><li><a href="/zh/blog/ecommerce/shopify-partial-refund-net-sales-reconciliation/">Shopify 部分退款怎么对账？用一笔折扣订单算清净销售额</a></li><li><a href="/zh/blog/ecommerce/seasonal-sale-landing-page-after-expiry/">黑五促销页结束后怎么处理？保留网址，换掉过期优惠</a></li><li><a href="/zh/blog/ecommerce/shopify-gift-card-card-split-refund/">Shopify 礼品卡加银行卡付款，部分退款退到哪里？</a></li></ul>
+        </section>
+        <section class="article-resources"><h2>官方参考资料</h2>
+          <ul><li><cite><a data-source-citation="true" href="https://help.shopify.com/en/manual/payments/shopify-payments/testing-shopify-payments">Shopify Payments 测试模式</a></cite></li><li><cite><a data-source-citation="true" href="https://help.shopify.com/en/manual/checkout-settings/test-orders/payments-test-mode">启用测试模式</a></cite></li></ul>
+        </section>
+        <nav class="article-sequence" aria-label="文章导航">
+    <div class="article-sequence-items"><a class="article-sequence-card article-sequence-previous" rel="prev" href="/zh/blog/ecommerce/shopify-discount-combinations/">
+    <span class="article-sequence-direction"><svg class="icon " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12h16M13 5l7 7-7 7"/></svg><span>上一篇文章</span></span>
+    <span class="article-sequence-title">Shopify 黑五折扣怎么叠加？用一单算清商品折扣和免运费</span>
+  </a><a class="article-sequence-card article-sequence-next" rel="next" href="/zh/blog/ecommerce/shopify-draft-order-invoice-reserve-stock/">
+    <span class="article-sequence-direction"><span>下一篇文章</span><svg class="icon " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12h16M13 5l7 7-7 7"/></svg></span>
+    <span class="article-sequence-title">Shopify 草稿订单怎么发付款链接？什么时候要预留库存？</span>
+  </a></div>
+    <a class="article-sequence-back" href="/zh/blog/ecommerce/"><svg class="icon " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12h16M13 5l7 7-7 7"/></svg><span>电子商务的全部文章</span></a>
+  </nav>
+      </div>
+    </div>
+  </article></main>
+  <footer class="site-footer">
+    <div class="wrap footer-inner">
+      <div><a class="brand" href="/zh/" aria-label="ProductTally" translate="no">
+    <img src="/assets/producttally-icon.png" alt="" width="38" height="38">
+    <span>Product<span class="brand-light">Tally</span></span>
+  </a><p>为创作者和小团队提供产品发现与增长支持。</p>
+        <a class="footer-contact" data-contact-click="general" data-product-link-location="footer-contact" href="mailto:support@producttally.com">邮件联系 Evan</a>
+      </div>
+      <nav aria-label="页脚导航">
+        <a href="/zh/products/">产品广场</a>
+        <a href="/zh/blog/">博客</a>
+        <a href="/zh/news/">SaaS 产品动态</a>
+        <a href="/zh/about/">关于这个项目</a>
+        <a href="/zh/pricing/">增长服务</a>
+        <a href="/zh/for-agents/">站点资料</a>
+        <a href="/zh/privacy/">隐私说明</a>
+        <a href="/zh/disclaimer/">免责声明</a>
+      </nav>
+    </div>
+    <div class="wrap footer-bottom"><span>© 2026 ProductTally</span><span>独立产品刊物 · Evan 编辑</span></div>
+  </footer>
+  <wa-toast data-action-toast placement="bottom-end"></wa-toast>
+</body>
+</html>
