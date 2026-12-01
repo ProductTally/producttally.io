@@ -1,0 +1,164 @@
+<!doctype html>
+<html lang="es" dir="ltr" class="wa-theme-default wa-palette-default wa-light">
+<head>
+  <meta charset="utf-8">
+
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Cómo configurar una página de agradecimiento en Payhip — ProductTally</title>
+  <meta name="description" content="Configura una redirección tras el pago para un producto digital y explica dónde llega su enlace de descarga.">
+  <meta name="theme-color" content="#FBF8F3">
+
+
+  <link rel="canonical" href="https://producttally.com/es/blog/payhip/payhip-checkout-redirect-digital-download/">
+  <link rel="alternate" hreflang="en" href="https://producttally.com/blog/payhip/payhip-checkout-redirect-digital-download/">
+  <link rel="alternate" hreflang="zh-CN" href="https://producttally.com/zh/blog/payhip/payhip-checkout-redirect-digital-download/">
+  <link rel="alternate" hreflang="es" href="https://producttally.com/es/blog/payhip/payhip-checkout-redirect-digital-download/">
+  <link rel="alternate" hreflang="ja" href="https://producttally.com/ja/blog/payhip/payhip-checkout-redirect-digital-download/">
+  <link rel="alternate" hreflang="x-default" href="https://producttally.com/blog/payhip/payhip-checkout-redirect-digital-download/">
+  <meta property="og:type" content="article">
+  <meta property="og:site_name" content="ProductTally">
+  <meta property="og:title" content="Cómo configurar una página de agradecimiento en Payhip — ProductTally">
+  <meta property="og:description" content="Configura una redirección tras el pago para un producto digital y explica dónde llega su enlace de descarga.">
+  <meta property="og:url" content="https://producttally.com/es/blog/payhip/payhip-checkout-redirect-digital-download/">
+  <meta property="og:image" content="https://producttally.com/assets/social/articles/payhip-checkout-redirect-digital-download-es.jpg">
+  <meta property="og:image:alt" content="Cómo configurar una página de agradecimiento en Payhip — ProductTally">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:type" content="image/jpeg">
+  <meta property="og:locale" content="es_ES">
+  <meta property="og:locale:alternate" content="en_US">
+  <meta property="og:locale:alternate" content="zh_CN">
+  <meta property="og:locale:alternate" content="ja_JP">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Cómo configurar una página de agradecimiento en Payhip — ProductTally">
+  <meta name="twitter:description" content="Configura una redirección tras el pago para un producto digital y explica dónde llega su enlace de descarga.">
+  <meta name="twitter:image" content="https://producttally.com/assets/social/articles/payhip-checkout-redirect-digital-download-es.jpg">
+  <meta name="twitter:image:alt" content="Cómo configurar una página de agradecimiento en Payhip — ProductTally">
+  <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Organization","@id":"https://producttally.com/#organization","name":"ProductTally","url":"https://producttally.com/","logo":"https://producttally.com/assets/producttally-icon.png"},{"@type":"WebSite","@id":"https://producttally.com/#website","name":"ProductTally","url":"https://producttally.com/","inLanguage":["en","zh-CN","es","ja"],"publisher":{"@id":"https://producttally.com/#organization"}},{"@type":"WebPage","@id":"https://producttally.com/es/blog/payhip/payhip-checkout-redirect-digital-download/#webpage","name":"Cómo configurar una página de agradecimiento en Payhip","description":"Configura una redirección tras el pago para un producto digital y explica dónde llega su enlace de descarga.","url":"https://producttally.com/es/blog/payhip/payhip-checkout-redirect-digital-download/","inLanguage":"es","isPartOf":{"@id":"https://producttally.com/#website"},"publisher":{"@id":"https://producttally.com/#organization"},"mainEntity":{"@id":"https://producttally.com/es/blog/payhip/payhip-checkout-redirect-digital-download/#article"},"primaryImageOfPage":{"@id":"https://producttally.com/es/blog/payhip/payhip-checkout-redirect-digital-download/#article-image"},"breadcrumb":{"@id":"https://producttally.com/es/blog/payhip/payhip-checkout-redirect-digital-download/#breadcrumbs"}},{"@type":"Person","@id":"https://producttally.com/about/#author","name":"Evan","url":"https://producttally.com/about/","worksFor":{"@id":"https://producttally.com/#organization"}},{"@type":"Article","@id":"https://producttally.com/es/blog/payhip/payhip-checkout-redirect-digital-download/#article","headline":"Cómo configurar una página de agradecimiento en Payhip","description":"Configura una redirección tras el pago para un producto digital y explica dónde llega su enlace de descarga.","url":"https://producttally.com/es/blog/payhip/payhip-checkout-redirect-digital-download/","inLanguage":"es","mainEntityOfPage":{"@id":"https://producttally.com/es/blog/payhip/payhip-checkout-redirect-digital-download/#webpage"},"author":{"@id":"https://producttally.com/about/#author"},"publisher":{"@id":"https://producttally.com/#organization"},"image":{"@type":"ImageObject","@id":"https://producttally.com/es/blog/payhip/payhip-checkout-redirect-digital-download/#article-image","url":"https://producttally.com/assets/articles/payhip-checkout-redirect-digital-download/cover.webp","contentUrl":"https://producttally.com/assets/articles/payhip-checkout-redirect-digital-download/cover.webp","width":1200,"height":675,"caption":"Una confirmación de pago junto al correo de entrega."},"about":[{"@id":"https://producttally.com/products/payhip/#software"}],"datePublished":"2026-12-01","dateModified":"2026-12-01","citation":["https://help.payhip.com/article/97-checkout-redirect"]},{"@type":"SoftwareApplication","@id":"https://producttally.com/products/payhip/#software","name":"Payhip","url":"https://payhip.com/"},{"@type":"BreadcrumbList","@id":"https://producttally.com/es/blog/payhip/payhip-checkout-redirect-digital-download/#breadcrumbs","itemListElement":[{"@type":"ListItem","position":1,"name":"Inicio","item":"https://producttally.com/es/"},{"@type":"ListItem","position":2,"name":"Guías de uso y selección de software","item":"https://producttally.com/es/blog/"},{"@type":"ListItem","position":3,"name":"Payhip","item":"https://producttally.com/es/products/payhip/"},{"@type":"ListItem","position":4,"name":"Cómo configurar una página de agradecimiento en Payhip","item":"https://producttally.com/es/blog/payhip/payhip-checkout-redirect-digital-download/"}]}]}</script>
+  <link rel="shortcut icon" href="/favicon.ico" type="image/x-icon">
+  <link rel="icon" href="/assets/producttally-icon.png" type="image/png" sizes="192x192">
+  <link rel="stylesheet" href="/assets/vendor/webawesome/styles/webawesome.css">
+  <link rel="stylesheet" href="/assets/style-24d4cc5a2a1e.css">
+  <noscript><style>.language-control .language-fallback { display: flex; }</style></noscript>
+
+  <script type="module" src="/assets/app.js"></script>
+  <script defer src="/assets/analytics.js" data-measurement-id="G-CKVBE9XLGY" data-site-origin="https://producttally.com" data-page-type="article" data-page-language="es" data-article-id="payhip-checkout-redirect-digital-download" data-product-id="payhip"></script>
+</head>
+<body data-lang="es" data-save-label="Guardar producto" data-unsave-label="Quitar de guardados" data-save-toast="Añadido a la selección" data-unsave-toast="Eliminado de la selección" data-storage-error="Tu navegador no pudo guardar el cambio.">
+  <a class="skip-link" href="#main">Saltar al contenido</a>
+    <header class="site-header">
+      <div class="wrap header-inner">
+        <a class="brand" href="/es/" aria-label="ProductTally" translate="no">
+    <img src="/assets/producttally-icon.png" alt="" width="38" height="38">
+    <span>Product<span class="brand-light">Tally</span></span>
+  </a>
+        <nav class="primary-nav" aria-label="Navegación principal">
+          <div class="primary-links"><a href="/es/">Inicio</a><a href="/es/products/">Productos</a><a href="/es/blog/" aria-current="location">Blog</a><a href="/es/news/">Novedades SaaS</a><a href="/es/pricing/">Servicios</a></div>
+        </nav>
+        <div class="language-control">
+          <wa-dropdown data-locale placement="bottom-end" distance="8" size="s">
+            <wa-button slot="trigger" class="language-trigger" appearance="plain" with-caret>
+              <svg class="icon " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c-5 5-5 13 0 18M12 3c5 5 5 13 0 18"/></svg> <span class="visually-hidden">Idioma <span translate="no">Español</span></span>
+              <span class="language-label" aria-hidden="true" translate="no">Español</span>
+            </wa-button>
+            <wa-dropdown-item href="/blog/payhip/payhip-checkout-redirect-digital-download/" lang="en" translate="no">
+      English
+    </wa-dropdown-item><wa-dropdown-item href="/es/blog/payhip/payhip-checkout-redirect-digital-download/" lang="es" translate="no" aria-current="page">
+      Español
+      <span slot="details"><svg class="icon " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12 4 4L19 6"/></svg></span>
+    </wa-dropdown-item><wa-dropdown-item href="/ja/blog/payhip/payhip-checkout-redirect-digital-download/" lang="ja" translate="no">
+      日本語
+    </wa-dropdown-item><wa-dropdown-item href="/zh/blog/payhip/payhip-checkout-redirect-digital-download/" lang="zh-CN" translate="no">
+      简体中文
+    </wa-dropdown-item>
+          </wa-dropdown>
+          <nav class="language-fallback" aria-label="Idioma"><a href="/blog/payhip/payhip-checkout-redirect-digital-download/" lang="en" hreflang="en" translate="no">English</a><a href="/es/blog/payhip/payhip-checkout-redirect-digital-download/" lang="es" hreflang="es" translate="no">Español</a><a href="/ja/blog/payhip/payhip-checkout-redirect-digital-download/" lang="ja" hreflang="ja" translate="no">日本語</a><a href="/zh/blog/payhip/payhip-checkout-redirect-digital-download/" lang="zh-CN" hreflang="zh-CN" translate="no">简体中文</a></nav>
+        </div>
+      </div>
+    </header>
+  <main id="main" tabindex="-1"><nav class="wrap breadcrumbs" aria-label="Ruta de navegación">
+    <ol><li><a href="/es/">Inicio</a></li><li><a href="/es/blog/">Guías de uso y selección de software</a></li><li><a href="/es/products/payhip/">Payhip</a></li><li><span aria-current="page">Cómo configurar una página de agradecimiento en Payhip</span></li></ol>
+  </nav><article class="wrap detail guide-article guide-article-linear">
+    <header class="detail-header article-header">
+      <div class="article-intro">
+        <p class="eyebrow">Comercio electrónico · 2 min de lectura</p>
+        <h1>Cómo configurar una página de agradecimiento en Payhip</h1>
+        <p class="lead">Configura una redirección tras el pago para un producto digital y explica dónde llega su enlace de descarga.</p>
+        <p class="byline">Por <a href="/es/about/">Evan</a>
+          · Publicado <time datetime="2026-12-01">1 dic 2026</time>
+          · Actualizado <time datetime="2026-12-01">1 dic 2026</time></p>
+
+
+      </div>
+      <figure class="article-hero-media">
+    <div class="article-cover"><img class="article-image"
+    src="/assets/articles/payhip-checkout-redirect-digital-download/cover.webp" srcset="/assets/articles/payhip-checkout-redirect-digital-download/cover-small.webp 640w, /assets/articles/payhip-checkout-redirect-digital-download/cover.webp 1200w" sizes="(max-width: 51rem) 100vw, 49rem"
+    width="1200" height="675" alt="Una confirmación de pago junto al correo de entrega."
+    loading="eager" decoding="async"></div>
+
+  </figure>
+    </header>
+    <div class="article-grid">
+
+      <div class="prose">
+        <div class="article-opening" id="quick-answer">
+    <p>En Payhip puedes redirigir al comprador a una página de agradecimiento tras pagar por un producto concreto. Quien compre un archivo digital deberá abrir el correo de la compra para descargarlo. Pon ese aviso al principio de la página.</p>
+    <p class="affiliate-disclosure">ProductTally puede recibir una comisión si compras a través de estos enlaces.</p><div class="article-intro-sources"><a data-source-citation="true" href="https://help.payhip.com/article/97-checkout-redirect?fp_ref=evan-7297a0" data-affiliate-click="payhip" data-affiliate-link-type="citation" target="_blank" rel="noopener">Ayuda de Payhip: redirección tras el pago</a></div>
+    <p><a class="text-link" data-product-link-location="article-intro" href="/es/products/payhip/">Payhip · Ver detalles del producto <svg class="icon " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12h16M13 5l7 7-7 7"/></svg></a></p>
+  </div>
+        <section id="section-0">
+          <h2>Dale al producto su propia bienvenida</h2><p>Imagina que vendes un cuaderno de fotografía con un vídeo de introducción opcional. La página puede mostrar el nombre del cuaderno, explicar dónde llega el archivo y ofrecer el vídeo como siguiente paso. Piensa en quien acaba de pagar con el móvil: «Encontrarás el enlace de descarga en el correo de tu compra». Conserva el archivo de pago en el flujo de entrega por correo.</p><p>En Payhip, ve a Account → Settings → Advanced Settings y busca Checkout Settings. Activa la redirección tras una compra, pulsa Add success redirect y escribe la URL HTTPS completa. Selecciona el cuaderno como único producto.</p><ul class="article-section-sources"><li><a data-source-citation="true" href="https://help.payhip.com/article/97-checkout-redirect?fp_ref=evan-7297a0" data-affiliate-click="payhip" data-affiliate-link-type="citation" target="_blank" rel="noopener">Ayuda de Payhip: redirección tras el pago</a></li></ul>
+        </section><section id="section-1">
+          <h2>Ajusta el aviso a lo que se compró</h2><p>Quien compra el cuaderno busca un enlace. Si compra un artículo físico o una suscripción, busca el recibo. Payhip aconseja avisar también de que esos recibos llegan por correo. Si aplicas una página a toda la tienda, explica qué correo buscar y dónde pedir ayuda.</p><ul class="article-section-sources"><li><a data-source-citation="true" href="https://help.payhip.com/article/97-checkout-redirect?fp_ref=evan-7297a0" data-affiliate-click="payhip" data-affiliate-link-type="citation" target="_blank" rel="noopener">Ayuda de Payhip: redirección tras el pago</a></li></ul>
+        </section><figure class="article-figure article-figure-natural"><img src="/assets/articles/payhip-checkout-redirect-digital-download/detail.webp" width="1200" height="675"
+          alt="Ilustración: conserva el archivo en el correo de compra y usa la página para indicar dónde buscarlo." loading="lazy" decoding="async"><figcaption>Ilustración: conserva el archivo en el correo de compra y usa la página para indicar dónde buscarlo.</figcaption></figure>
+        <section class="article-next" aria-label="Ayuda de Payhip: redirección tras el pago">
+          <p class="affiliate-disclosure">ProductTally puede recibir una comisión si compras a través de estos enlaces.</p>
+          <div class="article-next-links"><a class="action" href="https://help.payhip.com/article/97-checkout-redirect?fp_ref=evan-7297a0" data-product-destination="payhip" data-affiliate-click="payhip" data-affiliate-link-type="deep_link" target="_blank" rel="noopener">
+    <span>Payhip · Ayuda de Payhip: redirección tras el pago</span> <svg class="icon " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M6 7h11v11"/></svg>
+  </a><a class="text-link" data-product-link-location="article-footer" href="/es/products/payhip/">Ver detalles del producto</a></div>
+        </section>
+        <section class="article-resources" aria-labelledby="related-guides">
+          <h2 id="related-guides">Guías relacionadas</h2>
+          <ul><li><a href="/es/blog/payhip/payhip-personalized-order-checkout-brief/">Cómo recoger el encargo de un diseño personalizado en el checkout de Payhip</a></li><li><a href="/es/blog/payhip/payhip-bundle-unlisted-worksheet-access/">Visibilidad en Payhip: entrega una ficha en un paquete sin listarla en la tienda</a></li><li><a href="/es/blog/payhip/payhip-customer-referral-discount/">Cómo configurar descuentos por recomendar un producto en Payhip</a></li><li><a href="/es/blog/payhip/payhip-digital-product-cross-sell/">Cómo añadir una venta cruzada a una descarga digital en Payhip</a></li></ul>
+        </section>
+        <section class="article-resources"><h2>Referencias oficiales</h2>
+          <p class="affiliate-disclosure">ProductTally puede recibir una comisión si compras a través de estos enlaces.</p><ul><li><cite><a data-source-citation="true" href="https://help.payhip.com/article/97-checkout-redirect?fp_ref=evan-7297a0" data-affiliate-click="payhip" data-affiliate-link-type="citation" target="_blank" rel="noopener">Ayuda de Payhip: redirección tras el pago</a></cite></li></ul>
+        </section>
+        <nav class="article-sequence" aria-label="Navegación de artículos">
+    <div class="article-sequence-items"><a class="article-sequence-card article-sequence-previous" rel="prev" href="/es/blog/payhip/troubleshoot-paid-digital-download/">
+    <span class="article-sequence-direction"><svg class="icon " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12h16M13 5l7 7-7 7"/></svg><span>Artículo anterior</span></span>
+    <span class="article-sequence-title">El cliente pagó y no recibió el archivo. ¿Qué debe revisar el vendedor?</span>
+  </a><a class="article-sequence-card article-sequence-next" rel="next" href="/es/blog/payhip/payhip-preview-file-for-paid-workbook/">
+    <span class="article-sequence-direction"><span>Artículo siguiente</span><svg class="icon " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12h16M13 5l7 7-7 7"/></svg></span>
+    <span class="article-sequence-title">Añade un archivo de vista previa a un cuaderno de pago en Payhip</span>
+  </a></div>
+    <a class="article-sequence-back" href="/es/products/payhip/#product-guides"><svg class="icon " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12h16M13 5l7 7-7 7"/></svg><span>Todos los artículos sobre Payhip</span></a>
+  </nav>
+      </div>
+    </div>
+  </article></main>
+  <footer class="site-footer">
+    <div class="wrap footer-inner">
+      <div><a class="brand" href="/es/" aria-label="ProductTally" translate="no">
+    <img src="/assets/producttally-icon.png" alt="" width="38" height="38">
+    <span>Product<span class="brand-light">Tally</span></span>
+  </a><p>Descubrimiento de productos y apoyo al crecimiento para creadores y equipos pequeños.</p>
+        <a class="footer-contact" data-contact-click="general" data-product-link-location="footer-contact" href="mailto:support@producttally.com">Escribir a Evan</a>
+      </div>
+      <nav aria-label="Navegación del pie de página">
+        <a href="/es/products/">Productos</a>
+        <a href="/es/blog/">Blog</a>
+        <a href="/es/news/">Novedades SaaS</a>
+        <a href="/es/about/">Sobre el proyecto</a>
+        <a href="/es/pricing/">Servicios</a>
+        <a href="/es/for-agents/">Sobre el sitio</a>
+        <a href="/es/privacy/">Privacidad</a>
+        <a href="/es/disclaimer/">Aviso legal</a>
+      </nav>
+    </div>
+    <div class="wrap footer-bottom"><span>© 2026 ProductTally</span><span>Una publicación independiente · Editada por Evan</span></div>
+  </footer>
+  <wa-toast data-action-toast placement="bottom-end"></wa-toast>
+</body>
+</html>
