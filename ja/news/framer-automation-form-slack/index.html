@@ -1,0 +1,157 @@
+<!doctype html>
+<html lang="ja" dir="ltr" class="wa-theme-default wa-palette-default wa-light">
+<head>
+  <meta charset="utf-8">
+
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Framerのフォーム送信をSlackへ通知する設定 — ProductTally</title>
+  <meta name="description" content="問い合わせフォームを1つのSlackチャンネルにつなぎ、架空の回答で通知内容と実行履歴を確認します。">
+  <meta name="theme-color" content="#FBF8F3">
+
+
+  <link rel="canonical" href="https://producttally.com/ja/news/framer-automation-form-slack/">
+  <link rel="alternate" hreflang="en" href="https://producttally.com/news/framer-automation-form-slack/">
+  <link rel="alternate" hreflang="zh-CN" href="https://producttally.com/zh/news/framer-automation-form-slack/">
+  <link rel="alternate" hreflang="es" href="https://producttally.com/es/news/framer-automation-form-slack/">
+  <link rel="alternate" hreflang="ja" href="https://producttally.com/ja/news/framer-automation-form-slack/">
+  <link rel="alternate" hreflang="x-default" href="https://producttally.com/news/framer-automation-form-slack/">
+  <meta property="og:type" content="article">
+  <meta property="og:site_name" content="ProductTally">
+  <meta property="og:title" content="Framerのフォーム送信をSlackへ通知する設定 — ProductTally">
+  <meta property="og:description" content="問い合わせフォームを1つのSlackチャンネルにつなぎ、架空の回答で通知内容と実行履歴を確認します。">
+  <meta property="og:url" content="https://producttally.com/ja/news/framer-automation-form-slack/">
+  <meta property="og:image" content="https://producttally.com/assets/social/articles/framer-automation-form-slack-ja.jpg">
+  <meta property="og:image:alt" content="Framerのフォーム送信をSlackへ通知する設定 — ProductTally">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:type" content="image/jpeg">
+  <meta property="og:locale" content="ja_JP">
+  <meta property="og:locale:alternate" content="en_US">
+  <meta property="og:locale:alternate" content="zh_CN">
+  <meta property="og:locale:alternate" content="es_ES">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Framerのフォーム送信をSlackへ通知する設定 — ProductTally">
+  <meta name="twitter:description" content="問い合わせフォームを1つのSlackチャンネルにつなぎ、架空の回答で通知内容と実行履歴を確認します。">
+  <meta name="twitter:image" content="https://producttally.com/assets/social/articles/framer-automation-form-slack-ja.jpg">
+  <meta name="twitter:image:alt" content="Framerのフォーム送信をSlackへ通知する設定 — ProductTally">
+  <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Organization","@id":"https://producttally.com/#organization","name":"ProductTally","url":"https://producttally.com/","logo":"https://producttally.com/assets/producttally-icon.png"},{"@type":"WebSite","@id":"https://producttally.com/#website","name":"ProductTally","url":"https://producttally.com/","inLanguage":["en","zh-CN","es","ja"],"publisher":{"@id":"https://producttally.com/#organization"}},{"@type":"WebPage","@id":"https://producttally.com/ja/news/framer-automation-form-slack/#webpage","name":"Framerのフォーム送信をSlackへ通知する設定","description":"問い合わせフォームを1つのSlackチャンネルにつなぎ、架空の回答で通知内容と実行履歴を確認します。","url":"https://producttally.com/ja/news/framer-automation-form-slack/","inLanguage":"ja","isPartOf":{"@id":"https://producttally.com/#website"},"publisher":{"@id":"https://producttally.com/#organization"},"mainEntity":{"@id":"https://producttally.com/ja/news/framer-automation-form-slack/#article"},"primaryImageOfPage":{"@id":"https://producttally.com/ja/news/framer-automation-form-slack/#article-image"},"breadcrumb":{"@id":"https://producttally.com/ja/news/framer-automation-form-slack/#breadcrumbs"}},{"@type":"Person","@id":"https://producttally.com/about/#author","name":"Evan","url":"https://producttally.com/about/","worksFor":{"@id":"https://producttally.com/#organization"}},{"@type":"NewsArticle","@id":"https://producttally.com/ja/news/framer-automation-form-slack/#article","headline":"Framerフォームの回答を要約してSlackに自動通知","description":"問い合わせフォームを1つのSlackチャンネルにつなぎ、架空の回答で通知内容と実行履歴を確認します。","url":"https://producttally.com/ja/news/framer-automation-form-slack/","inLanguage":"ja","mainEntityOfPage":{"@id":"https://producttally.com/ja/news/framer-automation-form-slack/#webpage"},"author":{"@id":"https://producttally.com/about/#author"},"publisher":{"@id":"https://producttally.com/#organization"},"image":{"@type":"ImageObject","@id":"https://producttally.com/ja/news/framer-automation-form-slack/#article-image","url":"https://producttally.com/assets/articles/framer-automation-form-slack/cover.webp","contentUrl":"https://producttally.com/assets/articles/framer-automation-form-slack/cover.webp","width":1600,"height":900,"caption":"Slackなどのツールを描いたFramer公式のコネクター画像"},"datePublished":"2026-12-01","dateModified":"2026-12-01","citation":["https://www.framer.com/blog/automations-and-connectors/","https://www.framer.com/updates/automations-connectors-slack","https://www.framer.com/help/articles/how-to-use-framer-automations/","https://www.framer.com/connectors/slack","https://www.framer.com/pricing"]},{"@type":"BreadcrumbList","@id":"https://producttally.com/ja/news/framer-automation-form-slack/#breadcrumbs","itemListElement":[{"@type":"ListItem","position":1,"name":"ホーム","item":"https://producttally.com/ja/"},{"@type":"ListItem","position":2,"name":"SaaS製品ニュース","item":"https://producttally.com/ja/news/"},{"@type":"ListItem","position":3,"name":"Framerフォームの回答を要約してSlackに自動通知","item":"https://producttally.com/ja/news/framer-automation-form-slack/"}]}]}</script>
+  <link rel="shortcut icon" href="/favicon.ico" type="image/x-icon">
+  <link rel="icon" href="/assets/producttally-icon.png" type="image/png" sizes="192x192">
+  <link rel="stylesheet" href="/assets/vendor/webawesome/styles/webawesome.css">
+  <link rel="stylesheet" href="/assets/style-24d4cc5a2a1e.css">
+  <noscript><style>.language-control .language-fallback { display: flex; }</style></noscript>
+
+  <script type="module" src="/assets/app.js"></script>
+  <script defer src="/assets/analytics.js" data-measurement-id="G-CKVBE9XLGY" data-site-origin="https://producttally.com" data-page-type="article" data-page-language="ja" data-article-id="framer-automation-form-slack" data-product-id=""></script>
+</head>
+<body data-lang="ja" data-save-label="製品の保存" data-unsave-label="製品を保存しない" data-save-toast="候補リストに保存されました" data-unsave-toast="候補リストから削除されました" data-storage-error="お使いのブラウザではこの変更を保存できませんでした。">
+  <a class="skip-link" href="#main">コンテンツにスキップ</a>
+    <header class="site-header">
+      <div class="wrap header-inner">
+        <a class="brand" href="/ja/" aria-label="ProductTally" translate="no">
+    <img src="/assets/producttally-icon.png" alt="" width="38" height="38">
+    <span>Product<span class="brand-light">Tally</span></span>
+  </a>
+        <nav class="primary-nav" aria-label="プライマリナビゲーション">
+          <div class="primary-links"><a href="/ja/">ホーム</a><a href="/ja/products/">製品</a><a href="/ja/blog/">ブログ</a><a href="/ja/news/" aria-current="location">SaaS製品ニュース</a><a href="/ja/pricing/">成長支援</a></div>
+        </nav>
+        <div class="language-control">
+          <wa-dropdown data-locale placement="bottom-end" distance="8" size="s">
+            <wa-button slot="trigger" class="language-trigger" appearance="plain" with-caret>
+              <svg class="icon " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c-5 5-5 13 0 18M12 3c5 5 5 13 0 18"/></svg> <span class="visually-hidden">言語 <span translate="no">日本語</span></span>
+              <span class="language-label" aria-hidden="true" translate="no">日本語</span>
+            </wa-button>
+            <wa-dropdown-item href="/news/framer-automation-form-slack/" lang="en" translate="no">
+      English
+    </wa-dropdown-item><wa-dropdown-item href="/es/news/framer-automation-form-slack/" lang="es" translate="no">
+      Español
+    </wa-dropdown-item><wa-dropdown-item href="/ja/news/framer-automation-form-slack/" lang="ja" translate="no" aria-current="page">
+      日本語
+      <span slot="details"><svg class="icon " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12 4 4L19 6"/></svg></span>
+    </wa-dropdown-item><wa-dropdown-item href="/zh/news/framer-automation-form-slack/" lang="zh-CN" translate="no">
+      简体中文
+    </wa-dropdown-item>
+          </wa-dropdown>
+          <nav class="language-fallback" aria-label="言語"><a href="/news/framer-automation-form-slack/" lang="en" hreflang="en" translate="no">English</a><a href="/es/news/framer-automation-form-slack/" lang="es" hreflang="es" translate="no">Español</a><a href="/ja/news/framer-automation-form-slack/" lang="ja" hreflang="ja" translate="no">日本語</a><a href="/zh/news/framer-automation-form-slack/" lang="zh-CN" hreflang="zh-CN" translate="no">简体中文</a></nav>
+        </div>
+      </div>
+    </header>
+  <main id="main" tabindex="-1"><nav class="wrap breadcrumbs" aria-label="パンくずリスト">
+    <ol><li><a href="/ja/">ホーム</a></li><li><a href="/ja/news/">SaaS製品ニュース</a></li><li><span aria-current="page">Framerフォームの回答を要約してSlackに自動通知</span></li></ol>
+  </nav><article class="wrap detail guide-article guide-article-linear">
+    <header class="detail-header article-header">
+      <div class="article-intro">
+        <p class="eyebrow">SaaS製品ニュース · 3 最小読み取り</p>
+        <h1>Framerフォームの回答を要約してSlackに自動通知</h1>
+
+        <p class="byline">によって <a href="/ja/about/">Evan</a>
+          · 公開日 <time datetime="2026-12-01">2026/12/01</time>
+          · 更新日 <time datetime="2026-12-01">2026/12/01</time></p>
+        <p class="byline">提供元の発表日 <time datetime="2026-11-30">2026/11/30</time></p>
+        <div class="article-opening prose" id="quick-answer">
+    <p>Framerは2026年11月24日にAutomationsとConnectorsを公開し、11月30日にフォームの活用例を紹介しました。指定フォームに回答が届くと、Agentが保存した指示に従って回答を要約し、Slackチャンネルに投稿できます。</p>
+    <div class="article-intro-sources"><a data-source-citation="true" href="https://www.framer.com/blog/automations-and-connectors/">Framerの11月30日付活用例</a> · <a data-source-citation="true" href="https://www.framer.com/updates/automations-connectors-slack">Framerの11月24日付発表</a></div>
+  </div>
+      </div>
+      <figure class="article-hero-media">
+    <div class="article-cover"><img class="article-image article-image-contain"
+    src="/assets/articles/framer-automation-form-slack/cover.webp" srcset="/assets/articles/framer-automation-form-slack/cover-small.webp 640w, /assets/articles/framer-automation-form-slack/cover.webp 1600w" sizes="(max-width: 51rem) 100vw, 49rem"
+    width="1600" height="900" alt="Slackなどのツールを描いたFramer公式のコネクター画像"
+    loading="eager" decoding="async"></div>
+    <figcaption>Framerの11月30日付記事に掲載されたSlackなどのコネクター画像。</figcaption>
+  </figure>
+    </header>
+    <div class="article-grid">
+
+      <div class="prose">
+
+        <section id="section-0">
+          <h2>フォームと通知先を1つずつ選ぶ</h2><p>例えばデモの申し込みを2人が交代で担当する場合、Site Settings → AutomationsでForm submitを選び、対象フォームを指定します。Site Settings → ConnectorsでSlackを接続し、必要なツールを有効にして通知先を決めます。公式ヘルプによると、通知先はチャンネルで、DMには対応していません。</p><ul class="article-section-sources"><li><a data-source-citation="true" href="https://www.framer.com/blog/automations-and-connectors/">Framerの11月30日付活用例</a></li><li><a data-source-citation="true" href="https://www.framer.com/help/articles/how-to-use-framer-automations/">公式の設定手順と実行履歴</a></li><li><a data-source-citation="true" href="https://www.framer.com/connectors/slack">FramerのSlackコネクタ</a></li></ul>
+        </section><section id="section-1">
+          <h2>引き継ぎに必要な項目だけを送る</h2><p>案件の種類、希望時期、問い合わせの要点を送るように指定します。空欄は未入力とし、メールアドレスや電話番号は省きます。担当者は元の回答で連絡先を確認できます。CapabilitiesでEdit・Publish・Codeをオフにすると、サイト側の操作は読み取り専用になります。</p><ul class="article-section-sources"><li><a data-source-citation="true" href="https://www.framer.com/help/articles/how-to-use-framer-automations/">公式の設定手順と実行履歴</a></li><li><a data-source-citation="true" href="https://www.framer.com/connectors/slack">FramerのSlackコネクタ</a></li></ul>
+        </section><figure class="article-figure article-figure-natural"><img src="/assets/articles/framer-automation-form-slack/slack-notification.webp" width="1392" height="1080"
+          alt="Framer公式の例では、問い合わせの要約がSlackチャンネルに表示されます。" loading="lazy" decoding="async"><figcaption>Framer公式の例では、問い合わせの要約がSlackチャンネルに表示されます。</figcaption></figure><section id="section-2">
+          <h2>架空の回答で実行履歴と通知を照合する</h2><p>任意の項目を1つ空けてテスト送信します。Runsで起動時刻、ステータス、消費クレジットを見た後、チャンネルの投稿内容と実行履歴へのリンクを確認します。自動化は所有者の権限で動くため、共有前に権限とプランの自動化数およびクレジットも確認します。</p><ul class="article-section-sources"><li><a data-source-citation="true" href="https://www.framer.com/help/articles/how-to-use-framer-automations/">公式の設定手順と実行履歴</a></li><li><a data-source-citation="true" href="https://www.framer.com/pricing">Framerのプランとクレジット</a></li></ul>
+        </section>
+
+
+        <section class="article-resources"><h2>公式参考資料</h2>
+          <ul><li><cite><a data-source-citation="true" href="https://www.framer.com/blog/automations-and-connectors/">Framerの11月30日付活用例</a></cite></li><li><cite><a data-source-citation="true" href="https://www.framer.com/updates/automations-connectors-slack">Framerの11月24日付発表</a></cite></li><li><cite><a data-source-citation="true" href="https://www.framer.com/help/articles/how-to-use-framer-automations/">公式の設定手順と実行履歴</a></cite></li><li><cite><a data-source-citation="true" href="https://www.framer.com/connectors/slack">FramerのSlackコネクタ</a></cite></li><li><cite><a data-source-citation="true" href="https://www.framer.com/pricing">Framerのプランとクレジット</a></cite></li></ul>
+        </section>
+        <nav class="article-sequence" aria-label="記事ナビゲーション">
+    <div class="article-sequence-items"><a class="article-sequence-card article-sequence-previous" rel="prev" href="/ja/news/shopify-payments-third-party-provider/">
+    <span class="article-sequence-direction"><svg class="icon " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12h16M13 5l7 7-7 7"/></svg><span>前の記事</span></span>
+    <span class="article-sequence-title">Shopify Paymentsと外部決済を併用可能に。注文ごとにどちらが処理する？</span>
+  </a><a class="article-sequence-card article-sequence-next" rel="next" href="/ja/news/core-forms-5-4-one-question/">
+    <span class="article-sequence-direction"><span>次の記事</span><svg class="icon " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12h16M13 5l7 7-7 7"/></svg></span>
+    <span class="article-sequence-title">Core Forms 5.4でWordPressのフォームを1画面1問に</span>
+  </a></div>
+    <a class="article-sequence-back" href="/ja/news/"><svg class="icon " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12h16M13 5l7 7-7 7"/></svg><span>すべてのニュース</span></a>
+  </nav>
+      </div>
+    </div>
+  </article></main>
+  <footer class="site-footer">
+    <div class="wrap footer-inner">
+      <div><a class="brand" href="/ja/" aria-label="ProductTally" translate="no">
+    <img src="/assets/producttally-icon.png" alt="" width="38" height="38">
+    <span>Product<span class="brand-light">Tally</span></span>
+  </a><p>クリエイターと小規模チームの製品選びと成長を支援。</p>
+        <a class="footer-contact" data-contact-click="general" data-product-link-location="footer-contact" href="mailto:support@producttally.com">Evan にメールする</a>
+      </div>
+      <nav aria-label="フッターナビゲーション">
+        <a href="/ja/products/">製品</a>
+        <a href="/ja/blog/">ブログ</a>
+        <a href="/ja/news/">SaaS製品ニュース</a>
+        <a href="/ja/about/">プロジェクトについて</a>
+        <a href="/ja/pricing/">成長支援</a>
+        <a href="/ja/for-agents/">サイト情報</a>
+        <a href="/ja/privacy/">プライバシー</a>
+        <a href="/ja/disclaimer/">免責事項</a>
+      </nav>
+    </div>
+    <div class="wrap footer-bottom"><span>© 2026 ProductTally</span><span>独立系製品メディア · 編集 Evan</span></div>
+  </footer>
+  <wa-toast data-action-toast placement="bottom-end"></wa-toast>
+</body>
+</html>

@@ -18,7 +18,7 @@
       "lang": "en",
       "route": "products",
       "url": "/products/",
-      "lastmod": "2026-11-30"
+      "lastmod": "2026-12-01"
     },
     {
       "lang": "en",
@@ -36,7 +36,7 @@
       "lang": "en",
       "route": "news",
       "url": "/news/",
-      "lastmod": "2026-11-30"
+      "lastmod": "2026-12-01"
     },
     {
       "lang": "en",
@@ -375,7 +375,7 @@
       "lang": "en",
       "route": "blog",
       "url": "/blog/",
-      "lastmod": "2026-11-30"
+      "lastmod": "2026-12-01"
     },
     {
       "lang": "en",
@@ -1753,6 +1753,24 @@
     },
     {
       "lang": "en",
+      "route": "news/shopify-payments-third-party-provider",
+      "url": "/news/shopify-payments-third-party-provider/",
+      "lastmod": "2026-12-01"
+    },
+    {
+      "lang": "en",
+      "route": "news/framer-automation-form-slack",
+      "url": "/news/framer-automation-form-slack/",
+      "lastmod": "2026-12-01"
+    },
+    {
+      "lang": "en",
+      "route": "news/core-forms-5-4-one-question",
+      "url": "/news/core-forms-5-4-one-question/",
+      "lastmod": "2026-12-01"
+    },
+    {
+      "lang": "en",
       "route": "news/viralance-reframe-60-second-video",
       "url": "/news/viralance-reframe-60-second-video/",
       "lastmod": "2026-11-30"
@@ -1923,7 +1941,7 @@
       "lang": "zh",
       "route": "products",
       "url": "/zh/products/",
-      "lastmod": "2026-11-30"
+      "lastmod": "2026-12-01"
     },
     {
       "lang": "zh",
@@ -1941,7 +1959,7 @@
       "lang": "zh",
       "route": "news",
       "url": "/zh/news/",
-      "lastmod": "2026-11-30"
+      "lastmod": "2026-12-01"
     },
     {
       "lang": "zh",
@@ -2280,7 +2298,7 @@
       "lang": "zh",
       "route": "blog",
       "url": "/zh/blog/",
-      "lastmod": "2026-11-30"
+      "lastmod": "2026-12-01"
     },
     {
       "lang": "zh",
@@ -3658,6 +3676,24 @@
     },
     {
       "lang": "zh",
+      "route": "news/shopify-payments-third-party-provider",
+      "url": "/zh/news/shopify-payments-third-party-provider/",
+      "lastmod": "2026-12-01"
+    },
+    {
+      "lang": "zh",
+      "route": "news/framer-automation-form-slack",
+      "url": "/zh/news/framer-automation-form-slack/",
+      "lastmod": "2026-12-01"
+    },
+    {
+      "lang": "zh",
+      "route": "news/core-forms-5-4-one-question",
+      "url": "/zh/news/core-forms-5-4-one-question/",
+      "lastmod": "2026-12-01"
+    },
+    {
+      "lang": "zh",
       "route": "news/viralance-reframe-60-second-video",
       "url": "/zh/news/viralance-reframe-60-second-video/",
       "lastmod": "2026-11-30"
@@ -3828,7 +3864,7 @@
       "lang": "es",
       "route": "products",
       "url": "/es/products/",
-      "lastmod": "2026-11-30"
+      "lastmod": "2026-12-01"
     },
     {
       "lang": "es",
@@ -3846,7 +3882,7 @@
       "lang": "es",
       "route": "news",
       "url": "/es/news/",
-      "lastmod": "2026-11-30"
+      "lastmod": "2026-12-01"
     },
     {
       "lang": "es",
@@ -4185,7 +4221,7 @@
       "lang": "es",
       "route": "blog",
       "url": "/es/blog/",
-      "lastmod": "2026-11-30"
+      "lastmod": "2026-12-01"
     },
     {
       "lang": "es",
@@ -5563,6 +5599,24 @@
     },
     {
       "lang": "es",
+      "route": "news/shopify-payments-third-party-provider",
+      "url": "/es/news/shopify-payments-third-party-provider/",
+      "lastmod": "2026-12-01"
+    },
+    {
+      "lang": "es",
+      "route": "news/framer-automation-form-slack",
+      "url": "/es/news/framer-automation-form-slack/",
+      "lastmod": "2026-12-01"
+    },
+    {
+      "lang": "es",
+      "route": "news/core-forms-5-4-one-question",
+      "url": "/es/news/core-forms-5-4-one-question/",
+      "lastmod": "2026-12-01"
+    },
+    {
+      "lang": "es",
       "route": "news/viralance-reframe-60-second-video",
       "url": "/es/news/viralance-reframe-60-second-video/",
       "lastmod": "2026-11-30"
@@ -5733,7 +5787,7 @@
       "lang": "ja",
       "route": "products",
       "url": "/ja/products/",
-      "lastmod": "2026-11-30"
+      "lastmod": "2026-12-01"
     },
     {
       "lang": "ja",
@@ -5751,7 +5805,7 @@
       "lang": "ja",
       "route": "news",
       "url": "/ja/news/",
-      "lastmod": "2026-11-30"
+      "lastmod": "2026-12-01"
     },
     {
       "lang": "ja",
@@ -6090,7 +6144,7 @@
       "lang": "ja",
       "route": "blog",
       "url": "/ja/blog/",
-      "lastmod": "2026-11-30"
+      "lastmod": "2026-12-01"
     },
     {
       "lang": "ja",
@@ -7465,6 +7519,24 @@
       "route": "blog/printful/printful-first-sample-order",
       "url": "/ja/blog/printful/printful-first-sample-order/",
       "lastmod": "2026-11-17"
+    },
+    {
+      "lang": "ja",
+      "route": "news/shopify-payments-third-party-provider",
+      "url": "/ja/news/shopify-payments-third-party-provider/",
+      "lastmod": "2026-12-01"
+    },
+    {
+      "lang": "ja",
+      "route": "news/framer-automation-form-slack",
+      "url": "/ja/news/framer-automation-form-slack/",
+      "lastmod": "2026-12-01"
+    },
+    {
+      "lang": "ja",
+      "route": "news/core-forms-5-4-one-question",
+      "url": "/ja/news/core-forms-5-4-one-question/",
+      "lastmod": "2026-12-01"
     },
     {
       "lang": "ja",
