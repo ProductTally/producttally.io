@@ -237,7 +237,7 @@
       "lang": "en",
       "route": "products/udemy",
       "url": "/products/udemy/",
-      "lastmod": "2026-11-23"
+      "lastmod": "2026-12-01"
     },
     {
       "lang": "en",
@@ -892,6 +892,12 @@
       "route": "blog/gamma/gamma-presenter-view-speaker-notes-rehearsal",
       "url": "/blog/gamma/gamma-presenter-view-speaker-notes-rehearsal/",
       "lastmod": "2026-11-26"
+    },
+    {
+      "lang": "en",
+      "route": "blog/udemy/creator-course-choice",
+      "url": "/blog/udemy/creator-course-choice/",
+      "lastmod": "2026-12-01"
     },
     {
       "lang": "en",
@@ -1971,7 +1977,7 @@
       "lang": "en",
       "route": "news/vercel-board-agent-coordination",
       "url": "/news/vercel-board-agent-coordination/",
-      "lastmod": "2026-11-24"
+      "lastmod": "2026-12-01"
     },
     {
       "lang": "en",
@@ -2232,7 +2238,7 @@
       "lang": "zh",
       "route": "products/udemy",
       "url": "/zh/products/udemy/",
-      "lastmod": "2026-11-23"
+      "lastmod": "2026-12-01"
     },
     {
       "lang": "zh",
@@ -2887,6 +2893,12 @@
       "route": "blog/gamma/gamma-presenter-view-speaker-notes-rehearsal",
       "url": "/zh/blog/gamma/gamma-presenter-view-speaker-notes-rehearsal/",
       "lastmod": "2026-11-26"
+    },
+    {
+      "lang": "zh",
+      "route": "blog/udemy/creator-course-choice",
+      "url": "/zh/blog/udemy/creator-course-choice/",
+      "lastmod": "2026-12-01"
     },
     {
       "lang": "zh",
@@ -3966,7 +3978,7 @@
       "lang": "zh",
       "route": "news/vercel-board-agent-coordination",
       "url": "/zh/news/vercel-board-agent-coordination/",
-      "lastmod": "2026-11-24"
+      "lastmod": "2026-12-01"
     },
     {
       "lang": "zh",
@@ -4227,7 +4239,7 @@
       "lang": "es",
       "route": "products/udemy",
       "url": "/es/products/udemy/",
-      "lastmod": "2026-11-23"
+      "lastmod": "2026-12-01"
     },
     {
       "lang": "es",
@@ -4882,6 +4894,12 @@
       "route": "blog/gamma/gamma-presenter-view-speaker-notes-rehearsal",
       "url": "/es/blog/gamma/gamma-presenter-view-speaker-notes-rehearsal/",
       "lastmod": "2026-11-26"
+    },
+    {
+      "lang": "es",
+      "route": "blog/udemy/creator-course-choice",
+      "url": "/es/blog/udemy/creator-course-choice/",
+      "lastmod": "2026-12-01"
     },
     {
       "lang": "es",
@@ -5961,7 +5979,7 @@
       "lang": "es",
       "route": "news/vercel-board-agent-coordination",
       "url": "/es/news/vercel-board-agent-coordination/",
-      "lastmod": "2026-11-24"
+      "lastmod": "2026-12-01"
     },
     {
       "lang": "es",
@@ -6222,7 +6240,7 @@
       "lang": "ja",
       "route": "products/udemy",
       "url": "/ja/products/udemy/",
-      "lastmod": "2026-11-23"
+      "lastmod": "2026-12-01"
     },
     {
       "lang": "ja",
@@ -6877,6 +6895,12 @@
       "route": "blog/gamma/gamma-presenter-view-speaker-notes-rehearsal",
       "url": "/ja/blog/gamma/gamma-presenter-view-speaker-notes-rehearsal/",
       "lastmod": "2026-11-26"
+    },
+    {
+      "lang": "ja",
+      "route": "blog/udemy/creator-course-choice",
+      "url": "/ja/blog/udemy/creator-course-choice/",
+      "lastmod": "2026-12-01"
     },
     {
       "lang": "ja",
@@ -7956,7 +7980,7 @@
       "lang": "ja",
       "route": "news/vercel-board-agent-coordination",
       "url": "/ja/news/vercel-board-agent-coordination/",
-      "lastmod": "2026-11-24"
+      "lastmod": "2026-12-01"
     },
     {
       "lang": "ja",
@@ -8139,10 +8163,6 @@
       "target": "/products/seopress/"
     },
     {
-      "url": "/blog/udemy/creator-course-choice/",
-      "target": "/products/udemy/"
-    },
-    {
       "url": "/blog/payhip/sell-canva-templates/",
       "target": "/blog/payhip/free-template-paid-bundle/"
     },
@@ -8201,6 +8221,10 @@
     {
       "url": "/blog/movavi-video-editor/remove-silence-talking-head-video/",
       "target": "/products/movavi-video-editor/"
+    },
+    {
+      "url": "/guides/nifty/",
+      "target": "/products/nifty/"
     },
     {
       "url": "/zh/blog/anydo/",
@@ -8351,10 +8375,6 @@
       "target": "/zh/products/seopress/"
     },
     {
-      "url": "/zh/blog/udemy/creator-course-choice/",
-      "target": "/zh/products/udemy/"
-    },
-    {
       "url": "/zh/blog/payhip/sell-canva-templates/",
       "target": "/zh/blog/payhip/free-template-paid-bundle/"
     },
@@ -8413,6 +8433,10 @@
     {
       "url": "/zh/blog/movavi-video-editor/remove-silence-talking-head-video/",
       "target": "/zh/products/movavi-video-editor/"
+    },
+    {
+      "url": "/zh/guides/nifty/",
+      "target": "/zh/products/nifty/"
     },
     {
       "url": "/es/blog/anydo/",
@@ -8563,10 +8587,6 @@
       "target": "/es/products/seopress/"
     },
     {
-      "url": "/es/blog/udemy/creator-course-choice/",
-      "target": "/es/products/udemy/"
-    },
-    {
       "url": "/es/blog/payhip/sell-canva-templates/",
       "target": "/es/blog/payhip/free-template-paid-bundle/"
     },
@@ -8625,6 +8645,10 @@
     {
       "url": "/es/blog/movavi-video-editor/remove-silence-talking-head-video/",
       "target": "/es/products/movavi-video-editor/"
+    },
+    {
+      "url": "/es/guides/nifty/",
+      "target": "/es/products/nifty/"
     },
     {
       "url": "/ja/blog/anydo/",
@@ -8775,10 +8799,6 @@
       "target": "/ja/products/seopress/"
     },
     {
-      "url": "/ja/blog/udemy/creator-course-choice/",
-      "target": "/ja/products/udemy/"
-    },
-    {
       "url": "/ja/blog/payhip/sell-canva-templates/",
       "target": "/ja/blog/payhip/free-template-paid-bundle/"
     },
@@ -8837,6 +8857,10 @@
     {
       "url": "/ja/blog/movavi-video-editor/remove-silence-talking-head-video/",
       "target": "/ja/products/movavi-video-editor/"
+    },
+    {
+      "url": "/ja/guides/nifty/",
+      "target": "/ja/products/nifty/"
     },
     {
       "url": "/it/products/nifty/",
