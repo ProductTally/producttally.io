@@ -36,7 +36,7 @@
       "lang": "en",
       "route": "news",
       "url": "/news/",
-      "lastmod": "2026-12-01"
+      "lastmod": "2026-12-02"
     },
     {
       "lang": "en",
@@ -1903,6 +1903,24 @@
     },
     {
       "lang": "en",
+      "route": "news/search-console-ai-query-groups-impression-share",
+      "url": "/news/search-console-ai-query-groups-impression-share/",
+      "lastmod": "2026-12-02"
+    },
+    {
+      "lang": "en",
+      "route": "news/shopify-dhl-chronopost-pickup-points",
+      "url": "/news/shopify-dhl-chronopost-pickup-points/",
+      "lastmod": "2026-12-02"
+    },
+    {
+      "lang": "en",
+      "route": "news/wordpress-7-2-rc4-editor-checklist",
+      "url": "/news/wordpress-7-2-rc4-editor-checklist/",
+      "lastmod": "2026-12-02"
+    },
+    {
+      "lang": "en",
       "route": "news/shopify-payments-third-party-provider",
       "url": "/news/shopify-payments-third-party-provider/",
       "lastmod": "2026-12-01"
@@ -2109,7 +2127,7 @@
       "lang": "zh",
       "route": "news",
       "url": "/zh/news/",
-      "lastmod": "2026-12-01"
+      "lastmod": "2026-12-02"
     },
     {
       "lang": "zh",
@@ -3976,6 +3994,24 @@
     },
     {
       "lang": "zh",
+      "route": "news/search-console-ai-query-groups-impression-share",
+      "url": "/zh/news/search-console-ai-query-groups-impression-share/",
+      "lastmod": "2026-12-02"
+    },
+    {
+      "lang": "zh",
+      "route": "news/shopify-dhl-chronopost-pickup-points",
+      "url": "/zh/news/shopify-dhl-chronopost-pickup-points/",
+      "lastmod": "2026-12-02"
+    },
+    {
+      "lang": "zh",
+      "route": "news/wordpress-7-2-rc4-editor-checklist",
+      "url": "/zh/news/wordpress-7-2-rc4-editor-checklist/",
+      "lastmod": "2026-12-02"
+    },
+    {
+      "lang": "zh",
       "route": "news/shopify-payments-third-party-provider",
       "url": "/zh/news/shopify-payments-third-party-provider/",
       "lastmod": "2026-12-01"
@@ -4182,7 +4218,7 @@
       "lang": "es",
       "route": "news",
       "url": "/es/news/",
-      "lastmod": "2026-12-01"
+      "lastmod": "2026-12-02"
     },
     {
       "lang": "es",
@@ -6049,6 +6085,24 @@
     },
     {
       "lang": "es",
+      "route": "news/search-console-ai-query-groups-impression-share",
+      "url": "/es/news/search-console-ai-query-groups-impression-share/",
+      "lastmod": "2026-12-02"
+    },
+    {
+      "lang": "es",
+      "route": "news/shopify-dhl-chronopost-pickup-points",
+      "url": "/es/news/shopify-dhl-chronopost-pickup-points/",
+      "lastmod": "2026-12-02"
+    },
+    {
+      "lang": "es",
+      "route": "news/wordpress-7-2-rc4-editor-checklist",
+      "url": "/es/news/wordpress-7-2-rc4-editor-checklist/",
+      "lastmod": "2026-12-02"
+    },
+    {
+      "lang": "es",
       "route": "news/shopify-payments-third-party-provider",
       "url": "/es/news/shopify-payments-third-party-provider/",
       "lastmod": "2026-12-01"
@@ -6255,7 +6309,7 @@
       "lang": "ja",
       "route": "news",
       "url": "/ja/news/",
-      "lastmod": "2026-12-01"
+      "lastmod": "2026-12-02"
     },
     {
       "lang": "ja",
@@ -8119,6 +8173,24 @@
       "route": "blog/printful/printful-first-sample-order",
       "url": "/ja/blog/printful/printful-first-sample-order/",
       "lastmod": "2026-11-17"
+    },
+    {
+      "lang": "ja",
+      "route": "news/search-console-ai-query-groups-impression-share",
+      "url": "/ja/news/search-console-ai-query-groups-impression-share/",
+      "lastmod": "2026-12-02"
+    },
+    {
+      "lang": "ja",
+      "route": "news/shopify-dhl-chronopost-pickup-points",
+      "url": "/ja/news/shopify-dhl-chronopost-pickup-points/",
+      "lastmod": "2026-12-02"
+    },
+    {
+      "lang": "ja",
+      "route": "news/wordpress-7-2-rc4-editor-checklist",
+      "url": "/ja/news/wordpress-7-2-rc4-editor-checklist/",
+      "lastmod": "2026-12-02"
     },
     {
       "lang": "ja",
