@@ -381,25 +381,25 @@
       "lang": "en",
       "route": "blog/google-shopping",
       "url": "/blog/google-shopping/",
-      "lastmod": "2026-12-02"
+      "lastmod": "2026-12-03"
     },
     {
       "lang": "en",
       "route": "blog/youtube-search-discovery",
       "url": "/blog/youtube-search-discovery/",
-      "lastmod": "2026-12-02"
+      "lastmod": "2026-12-03"
     },
     {
       "lang": "en",
       "route": "blog/search-troubleshooting",
       "url": "/blog/search-troubleshooting/",
-      "lastmod": "2026-12-02"
+      "lastmod": "2026-12-03"
     },
     {
       "lang": "en",
       "route": "blog/ecommerce",
       "url": "/blog/ecommerce/",
-      "lastmod": "2026-12-02"
+      "lastmod": "2026-12-03"
     },
     {
       "lang": "en",
@@ -484,6 +484,78 @@
       "route": "blog/ai-search-measurement",
       "url": "/blog/ai-search-measurement/",
       "lastmod": "2026-11-17"
+    },
+    {
+      "lang": "en",
+      "route": "blog/payhip/payhip-export-one-product-sales-review",
+      "url": "/blog/payhip/payhip-export-one-product-sales-review/",
+      "lastmod": "2026-12-03"
+    },
+    {
+      "lang": "en",
+      "route": "blog/oh-dear/oh-dear-verify-final-redirect-after-domain-move",
+      "url": "/blog/oh-dear/oh-dear-verify-final-redirect-after-domain-move/",
+      "lastmod": "2026-12-03"
+    },
+    {
+      "lang": "en",
+      "route": "blog/nifty/nifty-project-template-client-kickoff",
+      "url": "/blog/nifty/nifty-project-template-client-kickoff/",
+      "lastmod": "2026-12-03"
+    },
+    {
+      "lang": "en",
+      "route": "blog/castos/castos-replace-published-episode-audio",
+      "url": "/blog/castos/castos-replace-published-episode-audio/",
+      "lastmod": "2026-12-03"
+    },
+    {
+      "lang": "en",
+      "route": "blog/flowlu/flowlu-project-workflow-blocking-approval",
+      "url": "/blog/flowlu/flowlu-project-workflow-blocking-approval/",
+      "lastmod": "2026-12-03"
+    },
+    {
+      "lang": "en",
+      "route": "blog/helpcrunch/helpcrunch-knowledge-base-branded-host",
+      "url": "/blog/helpcrunch/helpcrunch-knowledge-base-branded-host/",
+      "lastmod": "2026-12-03"
+    },
+    {
+      "lang": "en",
+      "route": "blog/seopress/seopress-xml-image-sitemap-portfolio",
+      "url": "/blog/seopress/seopress-xml-image-sitemap-portfolio/",
+      "lastmod": "2026-12-03"
+    },
+    {
+      "lang": "en",
+      "route": "blog/pdf2go/pdf2go-two-slides-per-sheet-review-copy",
+      "url": "/blog/pdf2go/pdf2go-two-slides-per-sheet-review-copy/",
+      "lastmod": "2026-12-03"
+    },
+    {
+      "lang": "en",
+      "route": "blog/google-shopping/merchant-center-parent-sku-item-group-variants",
+      "url": "/blog/google-shopping/merchant-center-parent-sku-item-group-variants/",
+      "lastmod": "2026-12-03"
+    },
+    {
+      "lang": "en",
+      "route": "blog/youtube-search-discovery/youtube-official-series-playlist-lesson-order",
+      "url": "/blog/youtube-search-discovery/youtube-official-series-playlist-lesson-order/",
+      "lastmod": "2026-12-03"
+    },
+    {
+      "lang": "en",
+      "route": "blog/search-troubleshooting/google-search-favicon-hostname-multilingual",
+      "url": "/blog/search-troubleshooting/google-search-favicon-hostname-multilingual/",
+      "lastmod": "2026-12-03"
+    },
+    {
+      "lang": "en",
+      "route": "blog/ecommerce/shopify-collate-packing-slips-order-documents",
+      "url": "/blog/ecommerce/shopify-collate-packing-slips-order-documents/",
+      "lastmod": "2026-12-03"
     },
     {
       "lang": "en",
@@ -2490,25 +2562,25 @@
       "lang": "zh",
       "route": "blog/google-shopping",
       "url": "/zh/blog/google-shopping/",
-      "lastmod": "2026-12-02"
+      "lastmod": "2026-12-03"
     },
     {
       "lang": "zh",
       "route": "blog/youtube-search-discovery",
       "url": "/zh/blog/youtube-search-discovery/",
-      "lastmod": "2026-12-02"
+      "lastmod": "2026-12-03"
     },
     {
       "lang": "zh",
       "route": "blog/search-troubleshooting",
       "url": "/zh/blog/search-troubleshooting/",
-      "lastmod": "2026-12-02"
+      "lastmod": "2026-12-03"
     },
     {
       "lang": "zh",
       "route": "blog/ecommerce",
       "url": "/zh/blog/ecommerce/",
-      "lastmod": "2026-12-02"
+      "lastmod": "2026-12-03"
     },
     {
       "lang": "zh",
@@ -2593,6 +2665,78 @@
       "route": "blog/ai-search-measurement",
       "url": "/zh/blog/ai-search-measurement/",
       "lastmod": "2026-11-17"
+    },
+    {
+      "lang": "zh",
+      "route": "blog/payhip/payhip-export-one-product-sales-review",
+      "url": "/zh/blog/payhip/payhip-export-one-product-sales-review/",
+      "lastmod": "2026-12-03"
+    },
+    {
+      "lang": "zh",
+      "route": "blog/oh-dear/oh-dear-verify-final-redirect-after-domain-move",
+      "url": "/zh/blog/oh-dear/oh-dear-verify-final-redirect-after-domain-move/",
+      "lastmod": "2026-12-03"
+    },
+    {
+      "lang": "zh",
+      "route": "blog/nifty/nifty-project-template-client-kickoff",
+      "url": "/zh/blog/nifty/nifty-project-template-client-kickoff/",
+      "lastmod": "2026-12-03"
+    },
+    {
+      "lang": "zh",
+      "route": "blog/castos/castos-replace-published-episode-audio",
+      "url": "/zh/blog/castos/castos-replace-published-episode-audio/",
+      "lastmod": "2026-12-03"
+    },
+    {
+      "lang": "zh",
+      "route": "blog/flowlu/flowlu-project-workflow-blocking-approval",
+      "url": "/zh/blog/flowlu/flowlu-project-workflow-blocking-approval/",
+      "lastmod": "2026-12-03"
+    },
+    {
+      "lang": "zh",
+      "route": "blog/helpcrunch/helpcrunch-knowledge-base-branded-host",
+      "url": "/zh/blog/helpcrunch/helpcrunch-knowledge-base-branded-host/",
+      "lastmod": "2026-12-03"
+    },
+    {
+      "lang": "zh",
+      "route": "blog/seopress/seopress-xml-image-sitemap-portfolio",
+      "url": "/zh/blog/seopress/seopress-xml-image-sitemap-portfolio/",
+      "lastmod": "2026-12-03"
+    },
+    {
+      "lang": "zh",
+      "route": "blog/pdf2go/pdf2go-two-slides-per-sheet-review-copy",
+      "url": "/zh/blog/pdf2go/pdf2go-two-slides-per-sheet-review-copy/",
+      "lastmod": "2026-12-03"
+    },
+    {
+      "lang": "zh",
+      "route": "blog/google-shopping/merchant-center-parent-sku-item-group-variants",
+      "url": "/zh/blog/google-shopping/merchant-center-parent-sku-item-group-variants/",
+      "lastmod": "2026-12-03"
+    },
+    {
+      "lang": "zh",
+      "route": "blog/youtube-search-discovery/youtube-official-series-playlist-lesson-order",
+      "url": "/zh/blog/youtube-search-discovery/youtube-official-series-playlist-lesson-order/",
+      "lastmod": "2026-12-03"
+    },
+    {
+      "lang": "zh",
+      "route": "blog/search-troubleshooting/google-search-favicon-hostname-multilingual",
+      "url": "/zh/blog/search-troubleshooting/google-search-favicon-hostname-multilingual/",
+      "lastmod": "2026-12-03"
+    },
+    {
+      "lang": "zh",
+      "route": "blog/ecommerce/shopify-collate-packing-slips-order-documents",
+      "url": "/zh/blog/ecommerce/shopify-collate-packing-slips-order-documents/",
+      "lastmod": "2026-12-03"
     },
     {
       "lang": "zh",
@@ -4599,25 +4743,25 @@
       "lang": "es",
       "route": "blog/google-shopping",
       "url": "/es/blog/google-shopping/",
-      "lastmod": "2026-12-02"
+      "lastmod": "2026-12-03"
     },
     {
       "lang": "es",
       "route": "blog/youtube-search-discovery",
       "url": "/es/blog/youtube-search-discovery/",
-      "lastmod": "2026-12-02"
+      "lastmod": "2026-12-03"
     },
     {
       "lang": "es",
       "route": "blog/search-troubleshooting",
       "url": "/es/blog/search-troubleshooting/",
-      "lastmod": "2026-12-02"
+      "lastmod": "2026-12-03"
     },
     {
       "lang": "es",
       "route": "blog/ecommerce",
       "url": "/es/blog/ecommerce/",
-      "lastmod": "2026-12-02"
+      "lastmod": "2026-12-03"
     },
     {
       "lang": "es",
@@ -4702,6 +4846,78 @@
       "route": "blog/ai-search-measurement",
       "url": "/es/blog/ai-search-measurement/",
       "lastmod": "2026-11-17"
+    },
+    {
+      "lang": "es",
+      "route": "blog/payhip/payhip-export-one-product-sales-review",
+      "url": "/es/blog/payhip/payhip-export-one-product-sales-review/",
+      "lastmod": "2026-12-03"
+    },
+    {
+      "lang": "es",
+      "route": "blog/oh-dear/oh-dear-verify-final-redirect-after-domain-move",
+      "url": "/es/blog/oh-dear/oh-dear-verify-final-redirect-after-domain-move/",
+      "lastmod": "2026-12-03"
+    },
+    {
+      "lang": "es",
+      "route": "blog/nifty/nifty-project-template-client-kickoff",
+      "url": "/es/blog/nifty/nifty-project-template-client-kickoff/",
+      "lastmod": "2026-12-03"
+    },
+    {
+      "lang": "es",
+      "route": "blog/castos/castos-replace-published-episode-audio",
+      "url": "/es/blog/castos/castos-replace-published-episode-audio/",
+      "lastmod": "2026-12-03"
+    },
+    {
+      "lang": "es",
+      "route": "blog/flowlu/flowlu-project-workflow-blocking-approval",
+      "url": "/es/blog/flowlu/flowlu-project-workflow-blocking-approval/",
+      "lastmod": "2026-12-03"
+    },
+    {
+      "lang": "es",
+      "route": "blog/helpcrunch/helpcrunch-knowledge-base-branded-host",
+      "url": "/es/blog/helpcrunch/helpcrunch-knowledge-base-branded-host/",
+      "lastmod": "2026-12-03"
+    },
+    {
+      "lang": "es",
+      "route": "blog/seopress/seopress-xml-image-sitemap-portfolio",
+      "url": "/es/blog/seopress/seopress-xml-image-sitemap-portfolio/",
+      "lastmod": "2026-12-03"
+    },
+    {
+      "lang": "es",
+      "route": "blog/pdf2go/pdf2go-two-slides-per-sheet-review-copy",
+      "url": "/es/blog/pdf2go/pdf2go-two-slides-per-sheet-review-copy/",
+      "lastmod": "2026-12-03"
+    },
+    {
+      "lang": "es",
+      "route": "blog/google-shopping/merchant-center-parent-sku-item-group-variants",
+      "url": "/es/blog/google-shopping/merchant-center-parent-sku-item-group-variants/",
+      "lastmod": "2026-12-03"
+    },
+    {
+      "lang": "es",
+      "route": "blog/youtube-search-discovery/youtube-official-series-playlist-lesson-order",
+      "url": "/es/blog/youtube-search-discovery/youtube-official-series-playlist-lesson-order/",
+      "lastmod": "2026-12-03"
+    },
+    {
+      "lang": "es",
+      "route": "blog/search-troubleshooting/google-search-favicon-hostname-multilingual",
+      "url": "/es/blog/search-troubleshooting/google-search-favicon-hostname-multilingual/",
+      "lastmod": "2026-12-03"
+    },
+    {
+      "lang": "es",
+      "route": "blog/ecommerce/shopify-collate-packing-slips-order-documents",
+      "url": "/es/blog/ecommerce/shopify-collate-packing-slips-order-documents/",
+      "lastmod": "2026-12-03"
     },
     {
       "lang": "es",
@@ -6708,25 +6924,25 @@
       "lang": "ja",
       "route": "blog/google-shopping",
       "url": "/ja/blog/google-shopping/",
-      "lastmod": "2026-12-02"
+      "lastmod": "2026-12-03"
     },
     {
       "lang": "ja",
       "route": "blog/youtube-search-discovery",
       "url": "/ja/blog/youtube-search-discovery/",
-      "lastmod": "2026-12-02"
+      "lastmod": "2026-12-03"
     },
     {
       "lang": "ja",
       "route": "blog/search-troubleshooting",
       "url": "/ja/blog/search-troubleshooting/",
-      "lastmod": "2026-12-02"
+      "lastmod": "2026-12-03"
     },
     {
       "lang": "ja",
       "route": "blog/ecommerce",
       "url": "/ja/blog/ecommerce/",
-      "lastmod": "2026-12-02"
+      "lastmod": "2026-12-03"
     },
     {
       "lang": "ja",
@@ -6811,6 +7027,78 @@
       "route": "blog/ai-search-measurement",
       "url": "/ja/blog/ai-search-measurement/",
       "lastmod": "2026-11-17"
+    },
+    {
+      "lang": "ja",
+      "route": "blog/payhip/payhip-export-one-product-sales-review",
+      "url": "/ja/blog/payhip/payhip-export-one-product-sales-review/",
+      "lastmod": "2026-12-03"
+    },
+    {
+      "lang": "ja",
+      "route": "blog/oh-dear/oh-dear-verify-final-redirect-after-domain-move",
+      "url": "/ja/blog/oh-dear/oh-dear-verify-final-redirect-after-domain-move/",
+      "lastmod": "2026-12-03"
+    },
+    {
+      "lang": "ja",
+      "route": "blog/nifty/nifty-project-template-client-kickoff",
+      "url": "/ja/blog/nifty/nifty-project-template-client-kickoff/",
+      "lastmod": "2026-12-03"
+    },
+    {
+      "lang": "ja",
+      "route": "blog/castos/castos-replace-published-episode-audio",
+      "url": "/ja/blog/castos/castos-replace-published-episode-audio/",
+      "lastmod": "2026-12-03"
+    },
+    {
+      "lang": "ja",
+      "route": "blog/flowlu/flowlu-project-workflow-blocking-approval",
+      "url": "/ja/blog/flowlu/flowlu-project-workflow-blocking-approval/",
+      "lastmod": "2026-12-03"
+    },
+    {
+      "lang": "ja",
+      "route": "blog/helpcrunch/helpcrunch-knowledge-base-branded-host",
+      "url": "/ja/blog/helpcrunch/helpcrunch-knowledge-base-branded-host/",
+      "lastmod": "2026-12-03"
+    },
+    {
+      "lang": "ja",
+      "route": "blog/seopress/seopress-xml-image-sitemap-portfolio",
+      "url": "/ja/blog/seopress/seopress-xml-image-sitemap-portfolio/",
+      "lastmod": "2026-12-03"
+    },
+    {
+      "lang": "ja",
+      "route": "blog/pdf2go/pdf2go-two-slides-per-sheet-review-copy",
+      "url": "/ja/blog/pdf2go/pdf2go-two-slides-per-sheet-review-copy/",
+      "lastmod": "2026-12-03"
+    },
+    {
+      "lang": "ja",
+      "route": "blog/google-shopping/merchant-center-parent-sku-item-group-variants",
+      "url": "/ja/blog/google-shopping/merchant-center-parent-sku-item-group-variants/",
+      "lastmod": "2026-12-03"
+    },
+    {
+      "lang": "ja",
+      "route": "blog/youtube-search-discovery/youtube-official-series-playlist-lesson-order",
+      "url": "/ja/blog/youtube-search-discovery/youtube-official-series-playlist-lesson-order/",
+      "lastmod": "2026-12-03"
+    },
+    {
+      "lang": "ja",
+      "route": "blog/search-troubleshooting/google-search-favicon-hostname-multilingual",
+      "url": "/ja/blog/search-troubleshooting/google-search-favicon-hostname-multilingual/",
+      "lastmod": "2026-12-03"
+    },
+    {
+      "lang": "ja",
+      "route": "blog/ecommerce/shopify-collate-packing-slips-order-documents",
+      "url": "/ja/blog/ecommerce/shopify-collate-packing-slips-order-documents/",
+      "lastmod": "2026-12-03"
     },
     {
       "lang": "ja",
