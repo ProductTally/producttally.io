@@ -18,7 +18,7 @@
       "lang": "en",
       "route": "products",
       "url": "/products/",
-      "lastmod": "2026-12-02"
+      "lastmod": "2026-12-03"
     },
     {
       "lang": "en",
@@ -36,7 +36,7 @@
       "lang": "en",
       "route": "news",
       "url": "/news/",
-      "lastmod": "2026-12-02"
+      "lastmod": "2026-12-03"
     },
     {
       "lang": "en",
@@ -375,7 +375,7 @@
       "lang": "en",
       "route": "blog",
       "url": "/blog/",
-      "lastmod": "2026-12-02"
+      "lastmod": "2026-12-03"
     },
     {
       "lang": "en",
@@ -1903,6 +1903,24 @@
     },
     {
       "lang": "en",
+      "route": "news/camtasia-pro-generative-screencast",
+      "url": "/news/camtasia-pro-generative-screencast/",
+      "lastmod": "2026-12-03"
+    },
+    {
+      "lang": "en",
+      "route": "news/duda-copilot-skills-vibe",
+      "url": "/news/duda-copilot-skills-vibe/",
+      "lastmod": "2026-12-03"
+    },
+    {
+      "lang": "en",
+      "route": "news/figma-enterprise-guest-domain-rules",
+      "url": "/news/figma-enterprise-guest-domain-rules/",
+      "lastmod": "2026-12-03"
+    },
+    {
+      "lang": "en",
       "route": "news/search-console-ai-query-groups-impression-share",
       "url": "/news/search-console-ai-query-groups-impression-share/",
       "lastmod": "2026-12-02"
@@ -2109,7 +2127,7 @@
       "lang": "zh",
       "route": "products",
       "url": "/zh/products/",
-      "lastmod": "2026-12-02"
+      "lastmod": "2026-12-03"
     },
     {
       "lang": "zh",
@@ -2127,7 +2145,7 @@
       "lang": "zh",
       "route": "news",
       "url": "/zh/news/",
-      "lastmod": "2026-12-02"
+      "lastmod": "2026-12-03"
     },
     {
       "lang": "zh",
@@ -2466,7 +2484,7 @@
       "lang": "zh",
       "route": "blog",
       "url": "/zh/blog/",
-      "lastmod": "2026-12-02"
+      "lastmod": "2026-12-03"
     },
     {
       "lang": "zh",
@@ -3994,6 +4012,24 @@
     },
     {
       "lang": "zh",
+      "route": "news/camtasia-pro-generative-screencast",
+      "url": "/zh/news/camtasia-pro-generative-screencast/",
+      "lastmod": "2026-12-03"
+    },
+    {
+      "lang": "zh",
+      "route": "news/duda-copilot-skills-vibe",
+      "url": "/zh/news/duda-copilot-skills-vibe/",
+      "lastmod": "2026-12-03"
+    },
+    {
+      "lang": "zh",
+      "route": "news/figma-enterprise-guest-domain-rules",
+      "url": "/zh/news/figma-enterprise-guest-domain-rules/",
+      "lastmod": "2026-12-03"
+    },
+    {
+      "lang": "zh",
       "route": "news/search-console-ai-query-groups-impression-share",
       "url": "/zh/news/search-console-ai-query-groups-impression-share/",
       "lastmod": "2026-12-02"
@@ -4200,7 +4236,7 @@
       "lang": "es",
       "route": "products",
       "url": "/es/products/",
-      "lastmod": "2026-12-02"
+      "lastmod": "2026-12-03"
     },
     {
       "lang": "es",
@@ -4218,7 +4254,7 @@
       "lang": "es",
       "route": "news",
       "url": "/es/news/",
-      "lastmod": "2026-12-02"
+      "lastmod": "2026-12-03"
     },
     {
       "lang": "es",
@@ -4557,7 +4593,7 @@
       "lang": "es",
       "route": "blog",
       "url": "/es/blog/",
-      "lastmod": "2026-12-02"
+      "lastmod": "2026-12-03"
     },
     {
       "lang": "es",
@@ -6085,6 +6121,24 @@
     },
     {
       "lang": "es",
+      "route": "news/camtasia-pro-generative-screencast",
+      "url": "/es/news/camtasia-pro-generative-screencast/",
+      "lastmod": "2026-12-03"
+    },
+    {
+      "lang": "es",
+      "route": "news/duda-copilot-skills-vibe",
+      "url": "/es/news/duda-copilot-skills-vibe/",
+      "lastmod": "2026-12-03"
+    },
+    {
+      "lang": "es",
+      "route": "news/figma-enterprise-guest-domain-rules",
+      "url": "/es/news/figma-enterprise-guest-domain-rules/",
+      "lastmod": "2026-12-03"
+    },
+    {
+      "lang": "es",
       "route": "news/search-console-ai-query-groups-impression-share",
       "url": "/es/news/search-console-ai-query-groups-impression-share/",
       "lastmod": "2026-12-02"
@@ -6291,7 +6345,7 @@
       "lang": "ja",
       "route": "products",
       "url": "/ja/products/",
-      "lastmod": "2026-12-02"
+      "lastmod": "2026-12-03"
     },
     {
       "lang": "ja",
@@ -6309,7 +6363,7 @@
       "lang": "ja",
       "route": "news",
       "url": "/ja/news/",
-      "lastmod": "2026-12-02"
+      "lastmod": "2026-12-03"
     },
     {
       "lang": "ja",
@@ -6648,7 +6702,7 @@
       "lang": "ja",
       "route": "blog",
       "url": "/ja/blog/",
-      "lastmod": "2026-12-02"
+      "lastmod": "2026-12-03"
     },
     {
       "lang": "ja",
@@ -8173,6 +8227,24 @@
       "route": "blog/printful/printful-first-sample-order",
       "url": "/ja/blog/printful/printful-first-sample-order/",
       "lastmod": "2026-11-17"
+    },
+    {
+      "lang": "ja",
+      "route": "news/camtasia-pro-generative-screencast",
+      "url": "/ja/news/camtasia-pro-generative-screencast/",
+      "lastmod": "2026-12-03"
+    },
+    {
+      "lang": "ja",
+      "route": "news/duda-copilot-skills-vibe",
+      "url": "/ja/news/duda-copilot-skills-vibe/",
+      "lastmod": "2026-12-03"
+    },
+    {
+      "lang": "ja",
+      "route": "news/figma-enterprise-guest-domain-rules",
+      "url": "/ja/news/figma-enterprise-guest-domain-rules/",
+      "lastmod": "2026-12-03"
     },
     {
       "lang": "ja",
