@@ -18,7 +18,7 @@
       "lang": "en",
       "route": "products",
       "url": "/products/",
-      "lastmod": "2026-12-03"
+      "lastmod": "2026-12-04"
     },
     {
       "lang": "en",
@@ -36,7 +36,7 @@
       "lang": "en",
       "route": "news",
       "url": "/news/",
-      "lastmod": "2026-12-03"
+      "lastmod": "2026-12-04"
     },
     {
       "lang": "en",
@@ -375,7 +375,7 @@
       "lang": "en",
       "route": "blog",
       "url": "/blog/",
-      "lastmod": "2026-12-03"
+      "lastmod": "2026-12-04"
     },
     {
       "lang": "en",
@@ -1975,6 +1975,12 @@
     },
     {
       "lang": "en",
+      "route": "news/intercom-inbox-expand-composer",
+      "url": "/news/intercom-inbox-expand-composer/",
+      "lastmod": "2026-12-04"
+    },
+    {
+      "lang": "en",
       "route": "news/camtasia-pro-generative-screencast",
       "url": "/news/camtasia-pro-generative-screencast/",
       "lastmod": "2026-12-03"
@@ -1990,6 +1996,18 @@
       "route": "news/figma-enterprise-guest-domain-rules",
       "url": "/news/figma-enterprise-guest-domain-rules/",
       "lastmod": "2026-12-03"
+    },
+    {
+      "lang": "en",
+      "route": "news/webflow-slack-form-notifications",
+      "url": "/news/webflow-slack-form-notifications/",
+      "lastmod": "2026-12-04"
+    },
+    {
+      "lang": "en",
+      "route": "news/superhuman-docs-custom-agents-beta",
+      "url": "/news/superhuman-docs-custom-agents-beta/",
+      "lastmod": "2026-12-04"
     },
     {
       "lang": "en",
@@ -2199,7 +2217,7 @@
       "lang": "zh",
       "route": "products",
       "url": "/zh/products/",
-      "lastmod": "2026-12-03"
+      "lastmod": "2026-12-04"
     },
     {
       "lang": "zh",
@@ -2217,7 +2235,7 @@
       "lang": "zh",
       "route": "news",
       "url": "/zh/news/",
-      "lastmod": "2026-12-03"
+      "lastmod": "2026-12-04"
     },
     {
       "lang": "zh",
@@ -2556,7 +2574,7 @@
       "lang": "zh",
       "route": "blog",
       "url": "/zh/blog/",
-      "lastmod": "2026-12-03"
+      "lastmod": "2026-12-04"
     },
     {
       "lang": "zh",
@@ -4156,6 +4174,12 @@
     },
     {
       "lang": "zh",
+      "route": "news/intercom-inbox-expand-composer",
+      "url": "/zh/news/intercom-inbox-expand-composer/",
+      "lastmod": "2026-12-04"
+    },
+    {
+      "lang": "zh",
       "route": "news/camtasia-pro-generative-screencast",
       "url": "/zh/news/camtasia-pro-generative-screencast/",
       "lastmod": "2026-12-03"
@@ -4171,6 +4195,18 @@
       "route": "news/figma-enterprise-guest-domain-rules",
       "url": "/zh/news/figma-enterprise-guest-domain-rules/",
       "lastmod": "2026-12-03"
+    },
+    {
+      "lang": "zh",
+      "route": "news/webflow-slack-form-notifications",
+      "url": "/zh/news/webflow-slack-form-notifications/",
+      "lastmod": "2026-12-04"
+    },
+    {
+      "lang": "zh",
+      "route": "news/superhuman-docs-custom-agents-beta",
+      "url": "/zh/news/superhuman-docs-custom-agents-beta/",
+      "lastmod": "2026-12-04"
     },
     {
       "lang": "zh",
@@ -4380,7 +4416,7 @@
       "lang": "es",
       "route": "products",
       "url": "/es/products/",
-      "lastmod": "2026-12-03"
+      "lastmod": "2026-12-04"
     },
     {
       "lang": "es",
@@ -4398,7 +4434,7 @@
       "lang": "es",
       "route": "news",
       "url": "/es/news/",
-      "lastmod": "2026-12-03"
+      "lastmod": "2026-12-04"
     },
     {
       "lang": "es",
@@ -4737,7 +4773,7 @@
       "lang": "es",
       "route": "blog",
       "url": "/es/blog/",
-      "lastmod": "2026-12-03"
+      "lastmod": "2026-12-04"
     },
     {
       "lang": "es",
@@ -6337,6 +6373,12 @@
     },
     {
       "lang": "es",
+      "route": "news/intercom-inbox-expand-composer",
+      "url": "/es/news/intercom-inbox-expand-composer/",
+      "lastmod": "2026-12-04"
+    },
+    {
+      "lang": "es",
       "route": "news/camtasia-pro-generative-screencast",
       "url": "/es/news/camtasia-pro-generative-screencast/",
       "lastmod": "2026-12-03"
@@ -6352,6 +6394,18 @@
       "route": "news/figma-enterprise-guest-domain-rules",
       "url": "/es/news/figma-enterprise-guest-domain-rules/",
       "lastmod": "2026-12-03"
+    },
+    {
+      "lang": "es",
+      "route": "news/webflow-slack-form-notifications",
+      "url": "/es/news/webflow-slack-form-notifications/",
+      "lastmod": "2026-12-04"
+    },
+    {
+      "lang": "es",
+      "route": "news/superhuman-docs-custom-agents-beta",
+      "url": "/es/news/superhuman-docs-custom-agents-beta/",
+      "lastmod": "2026-12-04"
     },
     {
       "lang": "es",
@@ -6561,7 +6615,7 @@
       "lang": "ja",
       "route": "products",
       "url": "/ja/products/",
-      "lastmod": "2026-12-03"
+      "lastmod": "2026-12-04"
     },
     {
       "lang": "ja",
@@ -6579,7 +6633,7 @@
       "lang": "ja",
       "route": "news",
       "url": "/ja/news/",
-      "lastmod": "2026-12-03"
+      "lastmod": "2026-12-04"
     },
     {
       "lang": "ja",
@@ -6918,7 +6972,7 @@
       "lang": "ja",
       "route": "blog",
       "url": "/ja/blog/",
-      "lastmod": "2026-12-03"
+      "lastmod": "2026-12-04"
     },
     {
       "lang": "ja",
@@ -8518,6 +8572,12 @@
     },
     {
       "lang": "ja",
+      "route": "news/intercom-inbox-expand-composer",
+      "url": "/ja/news/intercom-inbox-expand-composer/",
+      "lastmod": "2026-12-04"
+    },
+    {
+      "lang": "ja",
       "route": "news/camtasia-pro-generative-screencast",
       "url": "/ja/news/camtasia-pro-generative-screencast/",
       "lastmod": "2026-12-03"
@@ -8533,6 +8593,18 @@
       "route": "news/figma-enterprise-guest-domain-rules",
       "url": "/ja/news/figma-enterprise-guest-domain-rules/",
       "lastmod": "2026-12-03"
+    },
+    {
+      "lang": "ja",
+      "route": "news/webflow-slack-form-notifications",
+      "url": "/ja/news/webflow-slack-form-notifications/",
+      "lastmod": "2026-12-04"
+    },
+    {
+      "lang": "ja",
+      "route": "news/superhuman-docs-custom-agents-beta",
+      "url": "/ja/news/superhuman-docs-custom-agents-beta/",
+      "lastmod": "2026-12-04"
     },
     {
       "lang": "ja",
