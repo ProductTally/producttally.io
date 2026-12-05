@@ -18,7 +18,7 @@
       "lang": "en",
       "route": "products",
       "url": "/products/",
-      "lastmod": "2026-12-04"
+      "lastmod": "2026-12-05"
     },
     {
       "lang": "en",
@@ -36,7 +36,7 @@
       "lang": "en",
       "route": "news",
       "url": "/news/",
-      "lastmod": "2026-12-04"
+      "lastmod": "2026-12-05"
     },
     {
       "lang": "en",
@@ -375,7 +375,7 @@
       "lang": "en",
       "route": "blog",
       "url": "/blog/",
-      "lastmod": "2026-12-04"
+      "lastmod": "2026-12-05"
     },
     {
       "lang": "en",
@@ -1975,6 +1975,18 @@
     },
     {
       "lang": "en",
+      "route": "news/basedash-disable-data-source",
+      "url": "/news/basedash-disable-data-source/",
+      "lastmod": "2026-12-05"
+    },
+    {
+      "lang": "en",
+      "route": "news/canva-craft-image-references",
+      "url": "/news/canva-craft-image-references/",
+      "lastmod": "2026-12-05"
+    },
+    {
+      "lang": "en",
       "route": "news/intercom-inbox-expand-composer",
       "url": "/news/intercom-inbox-expand-composer/",
       "lastmod": "2026-12-04"
@@ -2026,6 +2038,12 @@
       "route": "news/wordpress-7-2-rc4-editor-checklist",
       "url": "/news/wordpress-7-2-rc4-editor-checklist/",
       "lastmod": "2026-12-02"
+    },
+    {
+      "lang": "en",
+      "route": "news/notion-notetaker-meeting-filing-rules",
+      "url": "/news/notion-notetaker-meeting-filing-rules/",
+      "lastmod": "2026-12-05"
     },
     {
       "lang": "en",
@@ -2217,7 +2235,7 @@
       "lang": "zh",
       "route": "products",
       "url": "/zh/products/",
-      "lastmod": "2026-12-04"
+      "lastmod": "2026-12-05"
     },
     {
       "lang": "zh",
@@ -2235,7 +2253,7 @@
       "lang": "zh",
       "route": "news",
       "url": "/zh/news/",
-      "lastmod": "2026-12-04"
+      "lastmod": "2026-12-05"
     },
     {
       "lang": "zh",
@@ -2574,7 +2592,7 @@
       "lang": "zh",
       "route": "blog",
       "url": "/zh/blog/",
-      "lastmod": "2026-12-04"
+      "lastmod": "2026-12-05"
     },
     {
       "lang": "zh",
@@ -4174,6 +4192,18 @@
     },
     {
       "lang": "zh",
+      "route": "news/basedash-disable-data-source",
+      "url": "/zh/news/basedash-disable-data-source/",
+      "lastmod": "2026-12-05"
+    },
+    {
+      "lang": "zh",
+      "route": "news/canva-craft-image-references",
+      "url": "/zh/news/canva-craft-image-references/",
+      "lastmod": "2026-12-05"
+    },
+    {
+      "lang": "zh",
       "route": "news/intercom-inbox-expand-composer",
       "url": "/zh/news/intercom-inbox-expand-composer/",
       "lastmod": "2026-12-04"
@@ -4225,6 +4255,12 @@
       "route": "news/wordpress-7-2-rc4-editor-checklist",
       "url": "/zh/news/wordpress-7-2-rc4-editor-checklist/",
       "lastmod": "2026-12-02"
+    },
+    {
+      "lang": "zh",
+      "route": "news/notion-notetaker-meeting-filing-rules",
+      "url": "/zh/news/notion-notetaker-meeting-filing-rules/",
+      "lastmod": "2026-12-05"
     },
     {
       "lang": "zh",
@@ -4416,7 +4452,7 @@
       "lang": "es",
       "route": "products",
       "url": "/es/products/",
-      "lastmod": "2026-12-04"
+      "lastmod": "2026-12-05"
     },
     {
       "lang": "es",
@@ -4434,7 +4470,7 @@
       "lang": "es",
       "route": "news",
       "url": "/es/news/",
-      "lastmod": "2026-12-04"
+      "lastmod": "2026-12-05"
     },
     {
       "lang": "es",
@@ -4773,7 +4809,7 @@
       "lang": "es",
       "route": "blog",
       "url": "/es/blog/",
-      "lastmod": "2026-12-04"
+      "lastmod": "2026-12-05"
     },
     {
       "lang": "es",
@@ -6373,6 +6409,18 @@
     },
     {
       "lang": "es",
+      "route": "news/basedash-disable-data-source",
+      "url": "/es/news/basedash-disable-data-source/",
+      "lastmod": "2026-12-05"
+    },
+    {
+      "lang": "es",
+      "route": "news/canva-craft-image-references",
+      "url": "/es/news/canva-craft-image-references/",
+      "lastmod": "2026-12-05"
+    },
+    {
+      "lang": "es",
       "route": "news/intercom-inbox-expand-composer",
       "url": "/es/news/intercom-inbox-expand-composer/",
       "lastmod": "2026-12-04"
@@ -6424,6 +6472,12 @@
       "route": "news/wordpress-7-2-rc4-editor-checklist",
       "url": "/es/news/wordpress-7-2-rc4-editor-checklist/",
       "lastmod": "2026-12-02"
+    },
+    {
+      "lang": "es",
+      "route": "news/notion-notetaker-meeting-filing-rules",
+      "url": "/es/news/notion-notetaker-meeting-filing-rules/",
+      "lastmod": "2026-12-05"
     },
     {
       "lang": "es",
@@ -6615,7 +6669,7 @@
       "lang": "ja",
       "route": "products",
       "url": "/ja/products/",
-      "lastmod": "2026-12-04"
+      "lastmod": "2026-12-05"
     },
     {
       "lang": "ja",
@@ -6633,7 +6687,7 @@
       "lang": "ja",
       "route": "news",
       "url": "/ja/news/",
-      "lastmod": "2026-12-04"
+      "lastmod": "2026-12-05"
     },
     {
       "lang": "ja",
@@ -6972,7 +7026,7 @@
       "lang": "ja",
       "route": "blog",
       "url": "/ja/blog/",
-      "lastmod": "2026-12-04"
+      "lastmod": "2026-12-05"
     },
     {
       "lang": "ja",
@@ -8572,6 +8626,18 @@
     },
     {
       "lang": "ja",
+      "route": "news/basedash-disable-data-source",
+      "url": "/ja/news/basedash-disable-data-source/",
+      "lastmod": "2026-12-05"
+    },
+    {
+      "lang": "ja",
+      "route": "news/canva-craft-image-references",
+      "url": "/ja/news/canva-craft-image-references/",
+      "lastmod": "2026-12-05"
+    },
+    {
+      "lang": "ja",
       "route": "news/intercom-inbox-expand-composer",
       "url": "/ja/news/intercom-inbox-expand-composer/",
       "lastmod": "2026-12-04"
@@ -8623,6 +8689,12 @@
       "route": "news/wordpress-7-2-rc4-editor-checklist",
       "url": "/ja/news/wordpress-7-2-rc4-editor-checklist/",
       "lastmod": "2026-12-02"
+    },
+    {
+      "lang": "ja",
+      "route": "news/notion-notetaker-meeting-filing-rules",
+      "url": "/ja/news/notion-notetaker-meeting-filing-rules/",
+      "lastmod": "2026-12-05"
     },
     {
       "lang": "ja",
