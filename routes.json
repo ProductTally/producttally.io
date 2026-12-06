@@ -18,7 +18,7 @@
       "lang": "en",
       "route": "products",
       "url": "/products/",
-      "lastmod": "2026-12-05"
+      "lastmod": "2026-12-06"
     },
     {
       "lang": "en",
@@ -36,7 +36,7 @@
       "lang": "en",
       "route": "news",
       "url": "/news/",
-      "lastmod": "2026-12-05"
+      "lastmod": "2026-12-06"
     },
     {
       "lang": "en",
@@ -375,7 +375,7 @@
       "lang": "en",
       "route": "blog",
       "url": "/blog/",
-      "lastmod": "2026-12-05"
+      "lastmod": "2026-12-06"
     },
     {
       "lang": "en",
@@ -1993,6 +1993,12 @@
     },
     {
       "lang": "en",
+      "route": "news/linear-documents-project-briefs",
+      "url": "/news/linear-documents-project-briefs/",
+      "lastmod": "2026-12-06"
+    },
+    {
+      "lang": "en",
       "route": "news/camtasia-pro-generative-screencast",
       "url": "/news/camtasia-pro-generative-screencast/",
       "lastmod": "2026-12-03"
@@ -2020,6 +2026,18 @@
       "route": "news/superhuman-docs-custom-agents-beta",
       "url": "/news/superhuman-docs-custom-agents-beta/",
       "lastmod": "2026-12-04"
+    },
+    {
+      "lang": "en",
+      "route": "news/google-sheets-scatter-chart-lines-excel",
+      "url": "/news/google-sheets-scatter-chart-lines-excel/",
+      "lastmod": "2026-12-06"
+    },
+    {
+      "lang": "en",
+      "route": "news/todoist-desktop-drag-new-window",
+      "url": "/news/todoist-desktop-drag-new-window/",
+      "lastmod": "2026-12-06"
     },
     {
       "lang": "en",
@@ -2235,7 +2253,7 @@
       "lang": "zh",
       "route": "products",
       "url": "/zh/products/",
-      "lastmod": "2026-12-05"
+      "lastmod": "2026-12-06"
     },
     {
       "lang": "zh",
@@ -2253,7 +2271,7 @@
       "lang": "zh",
       "route": "news",
       "url": "/zh/news/",
-      "lastmod": "2026-12-05"
+      "lastmod": "2026-12-06"
     },
     {
       "lang": "zh",
@@ -2592,7 +2610,7 @@
       "lang": "zh",
       "route": "blog",
       "url": "/zh/blog/",
-      "lastmod": "2026-12-05"
+      "lastmod": "2026-12-06"
     },
     {
       "lang": "zh",
@@ -4210,6 +4228,12 @@
     },
     {
       "lang": "zh",
+      "route": "news/linear-documents-project-briefs",
+      "url": "/zh/news/linear-documents-project-briefs/",
+      "lastmod": "2026-12-06"
+    },
+    {
+      "lang": "zh",
       "route": "news/camtasia-pro-generative-screencast",
       "url": "/zh/news/camtasia-pro-generative-screencast/",
       "lastmod": "2026-12-03"
@@ -4237,6 +4261,18 @@
       "route": "news/superhuman-docs-custom-agents-beta",
       "url": "/zh/news/superhuman-docs-custom-agents-beta/",
       "lastmod": "2026-12-04"
+    },
+    {
+      "lang": "zh",
+      "route": "news/google-sheets-scatter-chart-lines-excel",
+      "url": "/zh/news/google-sheets-scatter-chart-lines-excel/",
+      "lastmod": "2026-12-06"
+    },
+    {
+      "lang": "zh",
+      "route": "news/todoist-desktop-drag-new-window",
+      "url": "/zh/news/todoist-desktop-drag-new-window/",
+      "lastmod": "2026-12-06"
     },
     {
       "lang": "zh",
@@ -4452,7 +4488,7 @@
       "lang": "es",
       "route": "products",
       "url": "/es/products/",
-      "lastmod": "2026-12-05"
+      "lastmod": "2026-12-06"
     },
     {
       "lang": "es",
@@ -4470,7 +4506,7 @@
       "lang": "es",
       "route": "news",
       "url": "/es/news/",
-      "lastmod": "2026-12-05"
+      "lastmod": "2026-12-06"
     },
     {
       "lang": "es",
@@ -4809,7 +4845,7 @@
       "lang": "es",
       "route": "blog",
       "url": "/es/blog/",
-      "lastmod": "2026-12-05"
+      "lastmod": "2026-12-06"
     },
     {
       "lang": "es",
@@ -6427,6 +6463,12 @@
     },
     {
       "lang": "es",
+      "route": "news/linear-documents-project-briefs",
+      "url": "/es/news/linear-documents-project-briefs/",
+      "lastmod": "2026-12-06"
+    },
+    {
+      "lang": "es",
       "route": "news/camtasia-pro-generative-screencast",
       "url": "/es/news/camtasia-pro-generative-screencast/",
       "lastmod": "2026-12-03"
@@ -6454,6 +6496,18 @@
       "route": "news/superhuman-docs-custom-agents-beta",
       "url": "/es/news/superhuman-docs-custom-agents-beta/",
       "lastmod": "2026-12-04"
+    },
+    {
+      "lang": "es",
+      "route": "news/google-sheets-scatter-chart-lines-excel",
+      "url": "/es/news/google-sheets-scatter-chart-lines-excel/",
+      "lastmod": "2026-12-06"
+    },
+    {
+      "lang": "es",
+      "route": "news/todoist-desktop-drag-new-window",
+      "url": "/es/news/todoist-desktop-drag-new-window/",
+      "lastmod": "2026-12-06"
     },
     {
       "lang": "es",
@@ -6669,7 +6723,7 @@
       "lang": "ja",
       "route": "products",
       "url": "/ja/products/",
-      "lastmod": "2026-12-05"
+      "lastmod": "2026-12-06"
     },
     {
       "lang": "ja",
@@ -6687,7 +6741,7 @@
       "lang": "ja",
       "route": "news",
       "url": "/ja/news/",
-      "lastmod": "2026-12-05"
+      "lastmod": "2026-12-06"
     },
     {
       "lang": "ja",
@@ -7026,7 +7080,7 @@
       "lang": "ja",
       "route": "blog",
       "url": "/ja/blog/",
-      "lastmod": "2026-12-05"
+      "lastmod": "2026-12-06"
     },
     {
       "lang": "ja",
@@ -8644,6 +8698,12 @@
     },
     {
       "lang": "ja",
+      "route": "news/linear-documents-project-briefs",
+      "url": "/ja/news/linear-documents-project-briefs/",
+      "lastmod": "2026-12-06"
+    },
+    {
+      "lang": "ja",
       "route": "news/camtasia-pro-generative-screencast",
       "url": "/ja/news/camtasia-pro-generative-screencast/",
       "lastmod": "2026-12-03"
@@ -8671,6 +8731,18 @@
       "route": "news/superhuman-docs-custom-agents-beta",
       "url": "/ja/news/superhuman-docs-custom-agents-beta/",
       "lastmod": "2026-12-04"
+    },
+    {
+      "lang": "ja",
+      "route": "news/google-sheets-scatter-chart-lines-excel",
+      "url": "/ja/news/google-sheets-scatter-chart-lines-excel/",
+      "lastmod": "2026-12-06"
+    },
+    {
+      "lang": "ja",
+      "route": "news/todoist-desktop-drag-new-window",
+      "url": "/ja/news/todoist-desktop-drag-new-window/",
+      "lastmod": "2026-12-06"
     },
     {
       "lang": "ja",
