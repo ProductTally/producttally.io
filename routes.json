@@ -18,7 +18,7 @@
       "lang": "en",
       "route": "products",
       "url": "/products/",
-      "lastmod": "2026-12-06"
+      "lastmod": "2026-12-07"
     },
     {
       "lang": "en",
@@ -36,7 +36,7 @@
       "lang": "en",
       "route": "news",
       "url": "/news/",
-      "lastmod": "2026-12-06"
+      "lastmod": "2026-12-07"
     },
     {
       "lang": "en",
@@ -375,7 +375,7 @@
       "lang": "en",
       "route": "blog",
       "url": "/blog/",
-      "lastmod": "2026-12-06"
+      "lastmod": "2026-12-07"
     },
     {
       "lang": "en",
@@ -1987,6 +1987,18 @@
     },
     {
       "lang": "en",
+      "route": "news/figma-agent-mp4-video-reference",
+      "url": "/news/figma-agent-mp4-video-reference/",
+      "lastmod": "2026-12-07"
+    },
+    {
+      "lang": "en",
+      "route": "news/premiere-after-effects-ai-assistant-beta",
+      "url": "/news/premiere-after-effects-ai-assistant-beta/",
+      "lastmod": "2026-12-07"
+    },
+    {
+      "lang": "en",
       "route": "news/intercom-inbox-expand-composer",
       "url": "/news/intercom-inbox-expand-composer/",
       "lastmod": "2026-12-04"
@@ -1996,6 +2008,12 @@
       "route": "news/linear-documents-project-briefs",
       "url": "/news/linear-documents-project-briefs/",
       "lastmod": "2026-12-06"
+    },
+    {
+      "lang": "en",
+      "route": "news/framer-carousel-effect-stack",
+      "url": "/news/framer-carousel-effect-stack/",
+      "lastmod": "2026-12-07"
     },
     {
       "lang": "en",
@@ -2253,7 +2271,7 @@
       "lang": "zh",
       "route": "products",
       "url": "/zh/products/",
-      "lastmod": "2026-12-06"
+      "lastmod": "2026-12-07"
     },
     {
       "lang": "zh",
@@ -2271,7 +2289,7 @@
       "lang": "zh",
       "route": "news",
       "url": "/zh/news/",
-      "lastmod": "2026-12-06"
+      "lastmod": "2026-12-07"
     },
     {
       "lang": "zh",
@@ -2610,7 +2628,7 @@
       "lang": "zh",
       "route": "blog",
       "url": "/zh/blog/",
-      "lastmod": "2026-12-06"
+      "lastmod": "2026-12-07"
     },
     {
       "lang": "zh",
@@ -4222,6 +4240,18 @@
     },
     {
       "lang": "zh",
+      "route": "news/figma-agent-mp4-video-reference",
+      "url": "/zh/news/figma-agent-mp4-video-reference/",
+      "lastmod": "2026-12-07"
+    },
+    {
+      "lang": "zh",
+      "route": "news/premiere-after-effects-ai-assistant-beta",
+      "url": "/zh/news/premiere-after-effects-ai-assistant-beta/",
+      "lastmod": "2026-12-07"
+    },
+    {
+      "lang": "zh",
       "route": "news/intercom-inbox-expand-composer",
       "url": "/zh/news/intercom-inbox-expand-composer/",
       "lastmod": "2026-12-04"
@@ -4231,6 +4261,12 @@
       "route": "news/linear-documents-project-briefs",
       "url": "/zh/news/linear-documents-project-briefs/",
       "lastmod": "2026-12-06"
+    },
+    {
+      "lang": "zh",
+      "route": "news/framer-carousel-effect-stack",
+      "url": "/zh/news/framer-carousel-effect-stack/",
+      "lastmod": "2026-12-07"
     },
     {
       "lang": "zh",
@@ -4488,7 +4524,7 @@
       "lang": "es",
       "route": "products",
       "url": "/es/products/",
-      "lastmod": "2026-12-06"
+      "lastmod": "2026-12-07"
     },
     {
       "lang": "es",
@@ -4506,7 +4542,7 @@
       "lang": "es",
       "route": "news",
       "url": "/es/news/",
-      "lastmod": "2026-12-06"
+      "lastmod": "2026-12-07"
     },
     {
       "lang": "es",
@@ -4845,7 +4881,7 @@
       "lang": "es",
       "route": "blog",
       "url": "/es/blog/",
-      "lastmod": "2026-12-06"
+      "lastmod": "2026-12-07"
     },
     {
       "lang": "es",
@@ -6457,6 +6493,18 @@
     },
     {
       "lang": "es",
+      "route": "news/figma-agent-mp4-video-reference",
+      "url": "/es/news/figma-agent-mp4-video-reference/",
+      "lastmod": "2026-12-07"
+    },
+    {
+      "lang": "es",
+      "route": "news/premiere-after-effects-ai-assistant-beta",
+      "url": "/es/news/premiere-after-effects-ai-assistant-beta/",
+      "lastmod": "2026-12-07"
+    },
+    {
+      "lang": "es",
       "route": "news/intercom-inbox-expand-composer",
       "url": "/es/news/intercom-inbox-expand-composer/",
       "lastmod": "2026-12-04"
@@ -6466,6 +6514,12 @@
       "route": "news/linear-documents-project-briefs",
       "url": "/es/news/linear-documents-project-briefs/",
       "lastmod": "2026-12-06"
+    },
+    {
+      "lang": "es",
+      "route": "news/framer-carousel-effect-stack",
+      "url": "/es/news/framer-carousel-effect-stack/",
+      "lastmod": "2026-12-07"
     },
     {
       "lang": "es",
@@ -6723,7 +6777,7 @@
       "lang": "ja",
       "route": "products",
       "url": "/ja/products/",
-      "lastmod": "2026-12-06"
+      "lastmod": "2026-12-07"
     },
     {
       "lang": "ja",
@@ -6741,7 +6795,7 @@
       "lang": "ja",
       "route": "news",
       "url": "/ja/news/",
-      "lastmod": "2026-12-06"
+      "lastmod": "2026-12-07"
     },
     {
       "lang": "ja",
@@ -7080,7 +7134,7 @@
       "lang": "ja",
       "route": "blog",
       "url": "/ja/blog/",
-      "lastmod": "2026-12-06"
+      "lastmod": "2026-12-07"
     },
     {
       "lang": "ja",
@@ -8692,6 +8746,18 @@
     },
     {
       "lang": "ja",
+      "route": "news/figma-agent-mp4-video-reference",
+      "url": "/ja/news/figma-agent-mp4-video-reference/",
+      "lastmod": "2026-12-07"
+    },
+    {
+      "lang": "ja",
+      "route": "news/premiere-after-effects-ai-assistant-beta",
+      "url": "/ja/news/premiere-after-effects-ai-assistant-beta/",
+      "lastmod": "2026-12-07"
+    },
+    {
+      "lang": "ja",
       "route": "news/intercom-inbox-expand-composer",
       "url": "/ja/news/intercom-inbox-expand-composer/",
       "lastmod": "2026-12-04"
@@ -8701,6 +8767,12 @@
       "route": "news/linear-documents-project-briefs",
       "url": "/ja/news/linear-documents-project-briefs/",
       "lastmod": "2026-12-06"
+    },
+    {
+      "lang": "ja",
+      "route": "news/framer-carousel-effect-stack",
+      "url": "/ja/news/framer-carousel-effect-stack/",
+      "lastmod": "2026-12-07"
     },
     {
       "lang": "ja",
