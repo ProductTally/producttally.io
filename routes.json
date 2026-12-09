@@ -18,7 +18,7 @@
       "lang": "en",
       "route": "products",
       "url": "/products/",
-      "lastmod": "2026-12-08"
+      "lastmod": "2026-12-09"
     },
     {
       "lang": "en",
@@ -36,7 +36,7 @@
       "lang": "en",
       "route": "news",
       "url": "/news/",
-      "lastmod": "2026-12-08"
+      "lastmod": "2026-12-09"
     },
     {
       "lang": "en",
@@ -375,7 +375,7 @@
       "lang": "en",
       "route": "blog",
       "url": "/blog/",
-      "lastmod": "2026-12-08"
+      "lastmod": "2026-12-09"
     },
     {
       "lang": "en",
@@ -1975,6 +1975,24 @@
     },
     {
       "lang": "en",
+      "route": "news/google-pics-nano-banana-3-layers",
+      "url": "/news/google-pics-nano-banana-3-layers/",
+      "lastmod": "2026-12-09"
+    },
+    {
+      "lang": "en",
+      "route": "news/appcues-auto-translate-language-instructions",
+      "url": "/news/appcues-auto-translate-language-instructions/",
+      "lastmod": "2026-12-09"
+    },
+    {
+      "lang": "en",
+      "route": "news/growthbook-funnel-decrease-goal",
+      "url": "/news/growthbook-funnel-decrease-goal/",
+      "lastmod": "2026-12-09"
+    },
+    {
+      "lang": "en",
       "route": "news/descript-convia-podcast-export",
       "url": "/news/descript-convia-podcast-export/",
       "lastmod": "2026-12-08"
@@ -2289,7 +2307,7 @@
       "lang": "zh",
       "route": "products",
       "url": "/zh/products/",
-      "lastmod": "2026-12-08"
+      "lastmod": "2026-12-09"
     },
     {
       "lang": "zh",
@@ -2307,7 +2325,7 @@
       "lang": "zh",
       "route": "news",
       "url": "/zh/news/",
-      "lastmod": "2026-12-08"
+      "lastmod": "2026-12-09"
     },
     {
       "lang": "zh",
@@ -2646,7 +2664,7 @@
       "lang": "zh",
       "route": "blog",
       "url": "/zh/blog/",
-      "lastmod": "2026-12-08"
+      "lastmod": "2026-12-09"
     },
     {
       "lang": "zh",
@@ -4246,6 +4264,24 @@
     },
     {
       "lang": "zh",
+      "route": "news/google-pics-nano-banana-3-layers",
+      "url": "/zh/news/google-pics-nano-banana-3-layers/",
+      "lastmod": "2026-12-09"
+    },
+    {
+      "lang": "zh",
+      "route": "news/appcues-auto-translate-language-instructions",
+      "url": "/zh/news/appcues-auto-translate-language-instructions/",
+      "lastmod": "2026-12-09"
+    },
+    {
+      "lang": "zh",
+      "route": "news/growthbook-funnel-decrease-goal",
+      "url": "/zh/news/growthbook-funnel-decrease-goal/",
+      "lastmod": "2026-12-09"
+    },
+    {
+      "lang": "zh",
       "route": "news/descript-convia-podcast-export",
       "url": "/zh/news/descript-convia-podcast-export/",
       "lastmod": "2026-12-08"
@@ -4560,7 +4596,7 @@
       "lang": "es",
       "route": "products",
       "url": "/es/products/",
-      "lastmod": "2026-12-08"
+      "lastmod": "2026-12-09"
     },
     {
       "lang": "es",
@@ -4578,7 +4614,7 @@
       "lang": "es",
       "route": "news",
       "url": "/es/news/",
-      "lastmod": "2026-12-08"
+      "lastmod": "2026-12-09"
     },
     {
       "lang": "es",
@@ -4917,7 +4953,7 @@
       "lang": "es",
       "route": "blog",
       "url": "/es/blog/",
-      "lastmod": "2026-12-08"
+      "lastmod": "2026-12-09"
     },
     {
       "lang": "es",
@@ -6517,6 +6553,24 @@
     },
     {
       "lang": "es",
+      "route": "news/google-pics-nano-banana-3-layers",
+      "url": "/es/news/google-pics-nano-banana-3-layers/",
+      "lastmod": "2026-12-09"
+    },
+    {
+      "lang": "es",
+      "route": "news/appcues-auto-translate-language-instructions",
+      "url": "/es/news/appcues-auto-translate-language-instructions/",
+      "lastmod": "2026-12-09"
+    },
+    {
+      "lang": "es",
+      "route": "news/growthbook-funnel-decrease-goal",
+      "url": "/es/news/growthbook-funnel-decrease-goal/",
+      "lastmod": "2026-12-09"
+    },
+    {
+      "lang": "es",
       "route": "news/descript-convia-podcast-export",
       "url": "/es/news/descript-convia-podcast-export/",
       "lastmod": "2026-12-08"
@@ -6831,7 +6885,7 @@
       "lang": "ja",
       "route": "products",
       "url": "/ja/products/",
-      "lastmod": "2026-12-08"
+      "lastmod": "2026-12-09"
     },
     {
       "lang": "ja",
@@ -6849,7 +6903,7 @@
       "lang": "ja",
       "route": "news",
       "url": "/ja/news/",
-      "lastmod": "2026-12-08"
+      "lastmod": "2026-12-09"
     },
     {
       "lang": "ja",
@@ -7188,7 +7242,7 @@
       "lang": "ja",
       "route": "blog",
       "url": "/ja/blog/",
-      "lastmod": "2026-12-08"
+      "lastmod": "2026-12-09"
     },
     {
       "lang": "ja",
@@ -8785,6 +8839,24 @@
       "route": "blog/printful/printful-first-sample-order",
       "url": "/ja/blog/printful/printful-first-sample-order/",
       "lastmod": "2026-11-17"
+    },
+    {
+      "lang": "ja",
+      "route": "news/google-pics-nano-banana-3-layers",
+      "url": "/ja/news/google-pics-nano-banana-3-layers/",
+      "lastmod": "2026-12-09"
+    },
+    {
+      "lang": "ja",
+      "route": "news/appcues-auto-translate-language-instructions",
+      "url": "/ja/news/appcues-auto-translate-language-instructions/",
+      "lastmod": "2026-12-09"
+    },
+    {
+      "lang": "ja",
+      "route": "news/growthbook-funnel-decrease-goal",
+      "url": "/ja/news/growthbook-funnel-decrease-goal/",
+      "lastmod": "2026-12-09"
     },
     {
       "lang": "ja",
