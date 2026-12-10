@@ -36,7 +36,7 @@
       "lang": "en",
       "route": "news",
       "url": "/news/",
-      "lastmod": "2026-12-09"
+      "lastmod": "2026-12-10"
     },
     {
       "lang": "en",
@@ -2047,6 +2047,18 @@
     },
     {
       "lang": "en",
+      "route": "news/instant-agent-store-wide-chat",
+      "url": "/news/instant-agent-store-wide-chat/",
+      "lastmod": "2026-12-10"
+    },
+    {
+      "lang": "en",
+      "route": "news/geckoboard-freshservice-sla-dashboard",
+      "url": "/news/geckoboard-freshservice-sla-dashboard/",
+      "lastmod": "2026-12-10"
+    },
+    {
+      "lang": "en",
       "route": "news/google-pics-nano-banana-3-layers",
       "url": "/news/google-pics-nano-banana-3-layers/",
       "lastmod": "2026-12-09"
@@ -2062,6 +2074,12 @@
       "route": "news/growthbook-funnel-decrease-goal",
       "url": "/news/growthbook-funnel-decrease-goal/",
       "lastmod": "2026-12-09"
+    },
+    {
+      "lang": "en",
+      "route": "news/canva-cora-editable-campaigns",
+      "url": "/news/canva-cora-editable-campaigns/",
+      "lastmod": "2026-12-10"
     },
     {
       "lang": "en",
@@ -2397,7 +2415,7 @@
       "lang": "zh",
       "route": "news",
       "url": "/zh/news/",
-      "lastmod": "2026-12-09"
+      "lastmod": "2026-12-10"
     },
     {
       "lang": "zh",
@@ -4408,6 +4426,18 @@
     },
     {
       "lang": "zh",
+      "route": "news/instant-agent-store-wide-chat",
+      "url": "/zh/news/instant-agent-store-wide-chat/",
+      "lastmod": "2026-12-10"
+    },
+    {
+      "lang": "zh",
+      "route": "news/geckoboard-freshservice-sla-dashboard",
+      "url": "/zh/news/geckoboard-freshservice-sla-dashboard/",
+      "lastmod": "2026-12-10"
+    },
+    {
+      "lang": "zh",
       "route": "news/google-pics-nano-banana-3-layers",
       "url": "/zh/news/google-pics-nano-banana-3-layers/",
       "lastmod": "2026-12-09"
@@ -4423,6 +4453,12 @@
       "route": "news/growthbook-funnel-decrease-goal",
       "url": "/zh/news/growthbook-funnel-decrease-goal/",
       "lastmod": "2026-12-09"
+    },
+    {
+      "lang": "zh",
+      "route": "news/canva-cora-editable-campaigns",
+      "url": "/zh/news/canva-cora-editable-campaigns/",
+      "lastmod": "2026-12-10"
     },
     {
       "lang": "zh",
@@ -4758,7 +4794,7 @@
       "lang": "es",
       "route": "news",
       "url": "/es/news/",
-      "lastmod": "2026-12-09"
+      "lastmod": "2026-12-10"
     },
     {
       "lang": "es",
@@ -6769,6 +6805,18 @@
     },
     {
       "lang": "es",
+      "route": "news/instant-agent-store-wide-chat",
+      "url": "/es/news/instant-agent-store-wide-chat/",
+      "lastmod": "2026-12-10"
+    },
+    {
+      "lang": "es",
+      "route": "news/geckoboard-freshservice-sla-dashboard",
+      "url": "/es/news/geckoboard-freshservice-sla-dashboard/",
+      "lastmod": "2026-12-10"
+    },
+    {
+      "lang": "es",
       "route": "news/google-pics-nano-banana-3-layers",
       "url": "/es/news/google-pics-nano-banana-3-layers/",
       "lastmod": "2026-12-09"
@@ -6784,6 +6832,12 @@
       "route": "news/growthbook-funnel-decrease-goal",
       "url": "/es/news/growthbook-funnel-decrease-goal/",
       "lastmod": "2026-12-09"
+    },
+    {
+      "lang": "es",
+      "route": "news/canva-cora-editable-campaigns",
+      "url": "/es/news/canva-cora-editable-campaigns/",
+      "lastmod": "2026-12-10"
     },
     {
       "lang": "es",
@@ -7119,7 +7173,7 @@
       "lang": "ja",
       "route": "news",
       "url": "/ja/news/",
-      "lastmod": "2026-12-09"
+      "lastmod": "2026-12-10"
     },
     {
       "lang": "ja",
@@ -9130,6 +9184,18 @@
     },
     {
       "lang": "ja",
+      "route": "news/instant-agent-store-wide-chat",
+      "url": "/ja/news/instant-agent-store-wide-chat/",
+      "lastmod": "2026-12-10"
+    },
+    {
+      "lang": "ja",
+      "route": "news/geckoboard-freshservice-sla-dashboard",
+      "url": "/ja/news/geckoboard-freshservice-sla-dashboard/",
+      "lastmod": "2026-12-10"
+    },
+    {
+      "lang": "ja",
       "route": "news/google-pics-nano-banana-3-layers",
       "url": "/ja/news/google-pics-nano-banana-3-layers/",
       "lastmod": "2026-12-09"
@@ -9145,6 +9211,12 @@
       "route": "news/growthbook-funnel-decrease-goal",
       "url": "/ja/news/growthbook-funnel-decrease-goal/",
       "lastmod": "2026-12-09"
+    },
+    {
+      "lang": "ja",
+      "route": "news/canva-cora-editable-campaigns",
+      "url": "/ja/news/canva-cora-editable-campaigns/",
+      "lastmod": "2026-12-10"
     },
     {
       "lang": "ja",
