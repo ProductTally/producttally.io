@@ -18,7 +18,7 @@
       "lang": "en",
       "route": "products",
       "url": "/products/",
-      "lastmod": "2026-12-09"
+      "lastmod": "2026-12-10"
     },
     {
       "lang": "en",
@@ -375,31 +375,31 @@
       "lang": "en",
       "route": "blog",
       "url": "/blog/",
-      "lastmod": "2026-12-09"
+      "lastmod": "2026-12-10"
     },
     {
       "lang": "en",
       "route": "blog/google-shopping",
       "url": "/blog/google-shopping/",
-      "lastmod": "2026-12-03"
+      "lastmod": "2026-12-10"
     },
     {
       "lang": "en",
       "route": "blog/youtube-search-discovery",
       "url": "/blog/youtube-search-discovery/",
-      "lastmod": "2026-12-03"
+      "lastmod": "2026-12-10"
     },
     {
       "lang": "en",
       "route": "blog/search-troubleshooting",
       "url": "/blog/search-troubleshooting/",
-      "lastmod": "2026-12-03"
+      "lastmod": "2026-12-10"
     },
     {
       "lang": "en",
       "route": "blog/ecommerce",
       "url": "/blog/ecommerce/",
-      "lastmod": "2026-12-03"
+      "lastmod": "2026-12-10"
     },
     {
       "lang": "en",
@@ -484,6 +484,78 @@
       "route": "blog/ai-search-measurement",
       "url": "/blog/ai-search-measurement/",
       "lastmod": "2026-11-17"
+    },
+    {
+      "lang": "en",
+      "route": "blog/payhip/payhip-review-request-timing-digital-workbook",
+      "url": "/blog/payhip/payhip-review-request-timing-digital-workbook/",
+      "lastmod": "2026-12-10"
+    },
+    {
+      "lang": "en",
+      "route": "blog/oh-dear/oh-dear-mixed-content-after-https-migration",
+      "url": "/blog/oh-dear/oh-dear-mixed-content-after-https-migration/",
+      "lastmod": "2026-12-10"
+    },
+    {
+      "lang": "en",
+      "route": "blog/nifty/nifty-client-weekly-time-log-export",
+      "url": "/blog/nifty/nifty-client-weekly-time-log-export/",
+      "lastmod": "2026-12-10"
+    },
+    {
+      "lang": "en",
+      "route": "blog/castos/castos-manual-podcast-chapters-interview",
+      "url": "/blog/castos/castos-manual-podcast-chapters-interview/",
+      "lastmod": "2026-12-10"
+    },
+    {
+      "lang": "en",
+      "route": "blog/flowlu/flowlu-estimated-expense-timing-project-budget",
+      "url": "/blog/flowlu/flowlu-estimated-expense-timing-project-budget/",
+      "lastmod": "2026-12-10"
+    },
+    {
+      "lang": "en",
+      "route": "blog/helpcrunch/helpcrunch-help-article-search-social-preview",
+      "url": "/blog/helpcrunch/helpcrunch-help-article-search-social-preview/",
+      "lastmod": "2026-12-10"
+    },
+    {
+      "lang": "en",
+      "route": "blog/seopress/seopress-primary-category-permalink-breadcrumb",
+      "url": "/blog/seopress/seopress-primary-category-permalink-breadcrumb/",
+      "lastmod": "2026-12-10"
+    },
+    {
+      "lang": "en",
+      "route": "blog/pdf2go/pdf2go-watermark-draft-proof-margins",
+      "url": "/blog/pdf2go/pdf2go-watermark-draft-proof-margins/",
+      "lastmod": "2026-12-10"
+    },
+    {
+      "lang": "en",
+      "route": "blog/google-shopping/merchant-center-retailer-multipack-count",
+      "url": "/blog/google-shopping/merchant-center-retailer-multipack-count/",
+      "lastmod": "2026-12-10"
+    },
+    {
+      "lang": "en",
+      "route": "blog/youtube-search-discovery/youtube-video-original-language-existing-captions",
+      "url": "/blog/youtube-search-discovery/youtube-video-original-language-existing-captions/",
+      "lastmod": "2026-12-10"
+    },
+    {
+      "lang": "en",
+      "route": "blog/search-troubleshooting/google-translated-search-results-original-page",
+      "url": "/blog/search-troubleshooting/google-translated-search-results-original-page/",
+      "lastmod": "2026-12-10"
+    },
+    {
+      "lang": "en",
+      "route": "blog/ecommerce/shopify-collection-all-conditions-tag-price",
+      "url": "/blog/ecommerce/shopify-collection-all-conditions-tag-price/",
+      "lastmod": "2026-12-10"
     },
     {
       "lang": "en",
@@ -2307,7 +2379,7 @@
       "lang": "zh",
       "route": "products",
       "url": "/zh/products/",
-      "lastmod": "2026-12-09"
+      "lastmod": "2026-12-10"
     },
     {
       "lang": "zh",
@@ -2664,31 +2736,31 @@
       "lang": "zh",
       "route": "blog",
       "url": "/zh/blog/",
-      "lastmod": "2026-12-09"
+      "lastmod": "2026-12-10"
     },
     {
       "lang": "zh",
       "route": "blog/google-shopping",
       "url": "/zh/blog/google-shopping/",
-      "lastmod": "2026-12-03"
+      "lastmod": "2026-12-10"
     },
     {
       "lang": "zh",
       "route": "blog/youtube-search-discovery",
       "url": "/zh/blog/youtube-search-discovery/",
-      "lastmod": "2026-12-03"
+      "lastmod": "2026-12-10"
     },
     {
       "lang": "zh",
       "route": "blog/search-troubleshooting",
       "url": "/zh/blog/search-troubleshooting/",
-      "lastmod": "2026-12-03"
+      "lastmod": "2026-12-10"
     },
     {
       "lang": "zh",
       "route": "blog/ecommerce",
       "url": "/zh/blog/ecommerce/",
-      "lastmod": "2026-12-03"
+      "lastmod": "2026-12-10"
     },
     {
       "lang": "zh",
@@ -2773,6 +2845,78 @@
       "route": "blog/ai-search-measurement",
       "url": "/zh/blog/ai-search-measurement/",
       "lastmod": "2026-11-17"
+    },
+    {
+      "lang": "zh",
+      "route": "blog/payhip/payhip-review-request-timing-digital-workbook",
+      "url": "/zh/blog/payhip/payhip-review-request-timing-digital-workbook/",
+      "lastmod": "2026-12-10"
+    },
+    {
+      "lang": "zh",
+      "route": "blog/oh-dear/oh-dear-mixed-content-after-https-migration",
+      "url": "/zh/blog/oh-dear/oh-dear-mixed-content-after-https-migration/",
+      "lastmod": "2026-12-10"
+    },
+    {
+      "lang": "zh",
+      "route": "blog/nifty/nifty-client-weekly-time-log-export",
+      "url": "/zh/blog/nifty/nifty-client-weekly-time-log-export/",
+      "lastmod": "2026-12-10"
+    },
+    {
+      "lang": "zh",
+      "route": "blog/castos/castos-manual-podcast-chapters-interview",
+      "url": "/zh/blog/castos/castos-manual-podcast-chapters-interview/",
+      "lastmod": "2026-12-10"
+    },
+    {
+      "lang": "zh",
+      "route": "blog/flowlu/flowlu-estimated-expense-timing-project-budget",
+      "url": "/zh/blog/flowlu/flowlu-estimated-expense-timing-project-budget/",
+      "lastmod": "2026-12-10"
+    },
+    {
+      "lang": "zh",
+      "route": "blog/helpcrunch/helpcrunch-help-article-search-social-preview",
+      "url": "/zh/blog/helpcrunch/helpcrunch-help-article-search-social-preview/",
+      "lastmod": "2026-12-10"
+    },
+    {
+      "lang": "zh",
+      "route": "blog/seopress/seopress-primary-category-permalink-breadcrumb",
+      "url": "/zh/blog/seopress/seopress-primary-category-permalink-breadcrumb/",
+      "lastmod": "2026-12-10"
+    },
+    {
+      "lang": "zh",
+      "route": "blog/pdf2go/pdf2go-watermark-draft-proof-margins",
+      "url": "/zh/blog/pdf2go/pdf2go-watermark-draft-proof-margins/",
+      "lastmod": "2026-12-10"
+    },
+    {
+      "lang": "zh",
+      "route": "blog/google-shopping/merchant-center-retailer-multipack-count",
+      "url": "/zh/blog/google-shopping/merchant-center-retailer-multipack-count/",
+      "lastmod": "2026-12-10"
+    },
+    {
+      "lang": "zh",
+      "route": "blog/youtube-search-discovery/youtube-video-original-language-existing-captions",
+      "url": "/zh/blog/youtube-search-discovery/youtube-video-original-language-existing-captions/",
+      "lastmod": "2026-12-10"
+    },
+    {
+      "lang": "zh",
+      "route": "blog/search-troubleshooting/google-translated-search-results-original-page",
+      "url": "/zh/blog/search-troubleshooting/google-translated-search-results-original-page/",
+      "lastmod": "2026-12-10"
+    },
+    {
+      "lang": "zh",
+      "route": "blog/ecommerce/shopify-collection-all-conditions-tag-price",
+      "url": "/zh/blog/ecommerce/shopify-collection-all-conditions-tag-price/",
+      "lastmod": "2026-12-10"
     },
     {
       "lang": "zh",
@@ -4596,7 +4740,7 @@
       "lang": "es",
       "route": "products",
       "url": "/es/products/",
-      "lastmod": "2026-12-09"
+      "lastmod": "2026-12-10"
     },
     {
       "lang": "es",
@@ -4953,31 +5097,31 @@
       "lang": "es",
       "route": "blog",
       "url": "/es/blog/",
-      "lastmod": "2026-12-09"
+      "lastmod": "2026-12-10"
     },
     {
       "lang": "es",
       "route": "blog/google-shopping",
       "url": "/es/blog/google-shopping/",
-      "lastmod": "2026-12-03"
+      "lastmod": "2026-12-10"
     },
     {
       "lang": "es",
       "route": "blog/youtube-search-discovery",
       "url": "/es/blog/youtube-search-discovery/",
-      "lastmod": "2026-12-03"
+      "lastmod": "2026-12-10"
     },
     {
       "lang": "es",
       "route": "blog/search-troubleshooting",
       "url": "/es/blog/search-troubleshooting/",
-      "lastmod": "2026-12-03"
+      "lastmod": "2026-12-10"
     },
     {
       "lang": "es",
       "route": "blog/ecommerce",
       "url": "/es/blog/ecommerce/",
-      "lastmod": "2026-12-03"
+      "lastmod": "2026-12-10"
     },
     {
       "lang": "es",
@@ -5062,6 +5206,78 @@
       "route": "blog/ai-search-measurement",
       "url": "/es/blog/ai-search-measurement/",
       "lastmod": "2026-11-17"
+    },
+    {
+      "lang": "es",
+      "route": "blog/payhip/payhip-review-request-timing-digital-workbook",
+      "url": "/es/blog/payhip/payhip-review-request-timing-digital-workbook/",
+      "lastmod": "2026-12-10"
+    },
+    {
+      "lang": "es",
+      "route": "blog/oh-dear/oh-dear-mixed-content-after-https-migration",
+      "url": "/es/blog/oh-dear/oh-dear-mixed-content-after-https-migration/",
+      "lastmod": "2026-12-10"
+    },
+    {
+      "lang": "es",
+      "route": "blog/nifty/nifty-client-weekly-time-log-export",
+      "url": "/es/blog/nifty/nifty-client-weekly-time-log-export/",
+      "lastmod": "2026-12-10"
+    },
+    {
+      "lang": "es",
+      "route": "blog/castos/castos-manual-podcast-chapters-interview",
+      "url": "/es/blog/castos/castos-manual-podcast-chapters-interview/",
+      "lastmod": "2026-12-10"
+    },
+    {
+      "lang": "es",
+      "route": "blog/flowlu/flowlu-estimated-expense-timing-project-budget",
+      "url": "/es/blog/flowlu/flowlu-estimated-expense-timing-project-budget/",
+      "lastmod": "2026-12-10"
+    },
+    {
+      "lang": "es",
+      "route": "blog/helpcrunch/helpcrunch-help-article-search-social-preview",
+      "url": "/es/blog/helpcrunch/helpcrunch-help-article-search-social-preview/",
+      "lastmod": "2026-12-10"
+    },
+    {
+      "lang": "es",
+      "route": "blog/seopress/seopress-primary-category-permalink-breadcrumb",
+      "url": "/es/blog/seopress/seopress-primary-category-permalink-breadcrumb/",
+      "lastmod": "2026-12-10"
+    },
+    {
+      "lang": "es",
+      "route": "blog/pdf2go/pdf2go-watermark-draft-proof-margins",
+      "url": "/es/blog/pdf2go/pdf2go-watermark-draft-proof-margins/",
+      "lastmod": "2026-12-10"
+    },
+    {
+      "lang": "es",
+      "route": "blog/google-shopping/merchant-center-retailer-multipack-count",
+      "url": "/es/blog/google-shopping/merchant-center-retailer-multipack-count/",
+      "lastmod": "2026-12-10"
+    },
+    {
+      "lang": "es",
+      "route": "blog/youtube-search-discovery/youtube-video-original-language-existing-captions",
+      "url": "/es/blog/youtube-search-discovery/youtube-video-original-language-existing-captions/",
+      "lastmod": "2026-12-10"
+    },
+    {
+      "lang": "es",
+      "route": "blog/search-troubleshooting/google-translated-search-results-original-page",
+      "url": "/es/blog/search-troubleshooting/google-translated-search-results-original-page/",
+      "lastmod": "2026-12-10"
+    },
+    {
+      "lang": "es",
+      "route": "blog/ecommerce/shopify-collection-all-conditions-tag-price",
+      "url": "/es/blog/ecommerce/shopify-collection-all-conditions-tag-price/",
+      "lastmod": "2026-12-10"
     },
     {
       "lang": "es",
@@ -6885,7 +7101,7 @@
       "lang": "ja",
       "route": "products",
       "url": "/ja/products/",
-      "lastmod": "2026-12-09"
+      "lastmod": "2026-12-10"
     },
     {
       "lang": "ja",
@@ -7242,31 +7458,31 @@
       "lang": "ja",
       "route": "blog",
       "url": "/ja/blog/",
-      "lastmod": "2026-12-09"
+      "lastmod": "2026-12-10"
     },
     {
       "lang": "ja",
       "route": "blog/google-shopping",
       "url": "/ja/blog/google-shopping/",
-      "lastmod": "2026-12-03"
+      "lastmod": "2026-12-10"
     },
     {
       "lang": "ja",
       "route": "blog/youtube-search-discovery",
       "url": "/ja/blog/youtube-search-discovery/",
-      "lastmod": "2026-12-03"
+      "lastmod": "2026-12-10"
     },
     {
       "lang": "ja",
       "route": "blog/search-troubleshooting",
       "url": "/ja/blog/search-troubleshooting/",
-      "lastmod": "2026-12-03"
+      "lastmod": "2026-12-10"
     },
     {
       "lang": "ja",
       "route": "blog/ecommerce",
       "url": "/ja/blog/ecommerce/",
-      "lastmod": "2026-12-03"
+      "lastmod": "2026-12-10"
     },
     {
       "lang": "ja",
@@ -7351,6 +7567,78 @@
       "route": "blog/ai-search-measurement",
       "url": "/ja/blog/ai-search-measurement/",
       "lastmod": "2026-11-17"
+    },
+    {
+      "lang": "ja",
+      "route": "blog/payhip/payhip-review-request-timing-digital-workbook",
+      "url": "/ja/blog/payhip/payhip-review-request-timing-digital-workbook/",
+      "lastmod": "2026-12-10"
+    },
+    {
+      "lang": "ja",
+      "route": "blog/oh-dear/oh-dear-mixed-content-after-https-migration",
+      "url": "/ja/blog/oh-dear/oh-dear-mixed-content-after-https-migration/",
+      "lastmod": "2026-12-10"
+    },
+    {
+      "lang": "ja",
+      "route": "blog/nifty/nifty-client-weekly-time-log-export",
+      "url": "/ja/blog/nifty/nifty-client-weekly-time-log-export/",
+      "lastmod": "2026-12-10"
+    },
+    {
+      "lang": "ja",
+      "route": "blog/castos/castos-manual-podcast-chapters-interview",
+      "url": "/ja/blog/castos/castos-manual-podcast-chapters-interview/",
+      "lastmod": "2026-12-10"
+    },
+    {
+      "lang": "ja",
+      "route": "blog/flowlu/flowlu-estimated-expense-timing-project-budget",
+      "url": "/ja/blog/flowlu/flowlu-estimated-expense-timing-project-budget/",
+      "lastmod": "2026-12-10"
+    },
+    {
+      "lang": "ja",
+      "route": "blog/helpcrunch/helpcrunch-help-article-search-social-preview",
+      "url": "/ja/blog/helpcrunch/helpcrunch-help-article-search-social-preview/",
+      "lastmod": "2026-12-10"
+    },
+    {
+      "lang": "ja",
+      "route": "blog/seopress/seopress-primary-category-permalink-breadcrumb",
+      "url": "/ja/blog/seopress/seopress-primary-category-permalink-breadcrumb/",
+      "lastmod": "2026-12-10"
+    },
+    {
+      "lang": "ja",
+      "route": "blog/pdf2go/pdf2go-watermark-draft-proof-margins",
+      "url": "/ja/blog/pdf2go/pdf2go-watermark-draft-proof-margins/",
+      "lastmod": "2026-12-10"
+    },
+    {
+      "lang": "ja",
+      "route": "blog/google-shopping/merchant-center-retailer-multipack-count",
+      "url": "/ja/blog/google-shopping/merchant-center-retailer-multipack-count/",
+      "lastmod": "2026-12-10"
+    },
+    {
+      "lang": "ja",
+      "route": "blog/youtube-search-discovery/youtube-video-original-language-existing-captions",
+      "url": "/ja/blog/youtube-search-discovery/youtube-video-original-language-existing-captions/",
+      "lastmod": "2026-12-10"
+    },
+    {
+      "lang": "ja",
+      "route": "blog/search-troubleshooting/google-translated-search-results-original-page",
+      "url": "/ja/blog/search-troubleshooting/google-translated-search-results-original-page/",
+      "lastmod": "2026-12-10"
+    },
+    {
+      "lang": "ja",
+      "route": "blog/ecommerce/shopify-collection-all-conditions-tag-price",
+      "url": "/ja/blog/ecommerce/shopify-collection-all-conditions-tag-price/",
+      "lastmod": "2026-12-10"
     },
     {
       "lang": "ja",
