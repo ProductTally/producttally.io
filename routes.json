@@ -18,7 +18,7 @@
       "lang": "en",
       "route": "products",
       "url": "/products/",
-      "lastmod": "2026-12-10"
+      "lastmod": "2026-12-11"
     },
     {
       "lang": "en",
@@ -36,7 +36,7 @@
       "lang": "en",
       "route": "news",
       "url": "/news/",
-      "lastmod": "2026-12-10"
+      "lastmod": "2026-12-11"
     },
     {
       "lang": "en",
@@ -375,7 +375,7 @@
       "lang": "en",
       "route": "blog",
       "url": "/blog/",
-      "lastmod": "2026-12-10"
+      "lastmod": "2026-12-11"
     },
     {
       "lang": "en",
@@ -2047,6 +2047,12 @@
     },
     {
       "lang": "en",
+      "route": "news/flora-ivy-editable-figma-screenshots",
+      "url": "/news/flora-ivy-editable-figma-screenshots/",
+      "lastmod": "2026-12-11"
+    },
+    {
+      "lang": "en",
       "route": "news/instant-agent-store-wide-chat",
       "url": "/news/instant-agent-store-wide-chat/",
       "lastmod": "2026-12-10"
@@ -2056,6 +2062,18 @@
       "route": "news/geckoboard-freshservice-sla-dashboard",
       "url": "/news/geckoboard-freshservice-sla-dashboard/",
       "lastmod": "2026-12-10"
+    },
+    {
+      "lang": "en",
+      "route": "news/google-workspace-gemini-team-minis",
+      "url": "/news/google-workspace-gemini-team-minis/",
+      "lastmod": "2026-12-11"
+    },
+    {
+      "lang": "en",
+      "route": "news/timely-jira-integration-migration",
+      "url": "/news/timely-jira-integration-migration/",
+      "lastmod": "2026-12-11"
     },
     {
       "lang": "en",
@@ -2397,7 +2415,7 @@
       "lang": "zh",
       "route": "products",
       "url": "/zh/products/",
-      "lastmod": "2026-12-10"
+      "lastmod": "2026-12-11"
     },
     {
       "lang": "zh",
@@ -2415,7 +2433,7 @@
       "lang": "zh",
       "route": "news",
       "url": "/zh/news/",
-      "lastmod": "2026-12-10"
+      "lastmod": "2026-12-11"
     },
     {
       "lang": "zh",
@@ -2754,7 +2772,7 @@
       "lang": "zh",
       "route": "blog",
       "url": "/zh/blog/",
-      "lastmod": "2026-12-10"
+      "lastmod": "2026-12-11"
     },
     {
       "lang": "zh",
@@ -4426,6 +4444,12 @@
     },
     {
       "lang": "zh",
+      "route": "news/flora-ivy-editable-figma-screenshots",
+      "url": "/zh/news/flora-ivy-editable-figma-screenshots/",
+      "lastmod": "2026-12-11"
+    },
+    {
+      "lang": "zh",
       "route": "news/instant-agent-store-wide-chat",
       "url": "/zh/news/instant-agent-store-wide-chat/",
       "lastmod": "2026-12-10"
@@ -4435,6 +4459,18 @@
       "route": "news/geckoboard-freshservice-sla-dashboard",
       "url": "/zh/news/geckoboard-freshservice-sla-dashboard/",
       "lastmod": "2026-12-10"
+    },
+    {
+      "lang": "zh",
+      "route": "news/google-workspace-gemini-team-minis",
+      "url": "/zh/news/google-workspace-gemini-team-minis/",
+      "lastmod": "2026-12-11"
+    },
+    {
+      "lang": "zh",
+      "route": "news/timely-jira-integration-migration",
+      "url": "/zh/news/timely-jira-integration-migration/",
+      "lastmod": "2026-12-11"
     },
     {
       "lang": "zh",
@@ -4776,7 +4812,7 @@
       "lang": "es",
       "route": "products",
       "url": "/es/products/",
-      "lastmod": "2026-12-10"
+      "lastmod": "2026-12-11"
     },
     {
       "lang": "es",
@@ -4794,7 +4830,7 @@
       "lang": "es",
       "route": "news",
       "url": "/es/news/",
-      "lastmod": "2026-12-10"
+      "lastmod": "2026-12-11"
     },
     {
       "lang": "es",
@@ -5133,7 +5169,7 @@
       "lang": "es",
       "route": "blog",
       "url": "/es/blog/",
-      "lastmod": "2026-12-10"
+      "lastmod": "2026-12-11"
     },
     {
       "lang": "es",
@@ -6805,6 +6841,12 @@
     },
     {
       "lang": "es",
+      "route": "news/flora-ivy-editable-figma-screenshots",
+      "url": "/es/news/flora-ivy-editable-figma-screenshots/",
+      "lastmod": "2026-12-11"
+    },
+    {
+      "lang": "es",
       "route": "news/instant-agent-store-wide-chat",
       "url": "/es/news/instant-agent-store-wide-chat/",
       "lastmod": "2026-12-10"
@@ -6814,6 +6856,18 @@
       "route": "news/geckoboard-freshservice-sla-dashboard",
       "url": "/es/news/geckoboard-freshservice-sla-dashboard/",
       "lastmod": "2026-12-10"
+    },
+    {
+      "lang": "es",
+      "route": "news/google-workspace-gemini-team-minis",
+      "url": "/es/news/google-workspace-gemini-team-minis/",
+      "lastmod": "2026-12-11"
+    },
+    {
+      "lang": "es",
+      "route": "news/timely-jira-integration-migration",
+      "url": "/es/news/timely-jira-integration-migration/",
+      "lastmod": "2026-12-11"
     },
     {
       "lang": "es",
@@ -7155,7 +7209,7 @@
       "lang": "ja",
       "route": "products",
       "url": "/ja/products/",
-      "lastmod": "2026-12-10"
+      "lastmod": "2026-12-11"
     },
     {
       "lang": "ja",
@@ -7173,7 +7227,7 @@
       "lang": "ja",
       "route": "news",
       "url": "/ja/news/",
-      "lastmod": "2026-12-10"
+      "lastmod": "2026-12-11"
     },
     {
       "lang": "ja",
@@ -7512,7 +7566,7 @@
       "lang": "ja",
       "route": "blog",
       "url": "/ja/blog/",
-      "lastmod": "2026-12-10"
+      "lastmod": "2026-12-11"
     },
     {
       "lang": "ja",
@@ -9184,6 +9238,12 @@
     },
     {
       "lang": "ja",
+      "route": "news/flora-ivy-editable-figma-screenshots",
+      "url": "/ja/news/flora-ivy-editable-figma-screenshots/",
+      "lastmod": "2026-12-11"
+    },
+    {
+      "lang": "ja",
       "route": "news/instant-agent-store-wide-chat",
       "url": "/ja/news/instant-agent-store-wide-chat/",
       "lastmod": "2026-12-10"
@@ -9193,6 +9253,18 @@
       "route": "news/geckoboard-freshservice-sla-dashboard",
       "url": "/ja/news/geckoboard-freshservice-sla-dashboard/",
       "lastmod": "2026-12-10"
+    },
+    {
+      "lang": "ja",
+      "route": "news/google-workspace-gemini-team-minis",
+      "url": "/ja/news/google-workspace-gemini-team-minis/",
+      "lastmod": "2026-12-11"
+    },
+    {
+      "lang": "ja",
+      "route": "news/timely-jira-integration-migration",
+      "url": "/ja/news/timely-jira-integration-migration/",
+      "lastmod": "2026-12-11"
     },
     {
       "lang": "ja",
