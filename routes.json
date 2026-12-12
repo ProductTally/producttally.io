@@ -18,7 +18,7 @@
       "lang": "en",
       "route": "products",
       "url": "/products/",
-      "lastmod": "2026-12-11"
+      "lastmod": "2026-12-12"
     },
     {
       "lang": "en",
@@ -36,7 +36,7 @@
       "lang": "en",
       "route": "news",
       "url": "/news/",
-      "lastmod": "2026-12-11"
+      "lastmod": "2026-12-12"
     },
     {
       "lang": "en",
@@ -375,7 +375,7 @@
       "lang": "en",
       "route": "blog",
       "url": "/blog/",
-      "lastmod": "2026-12-11"
+      "lastmod": "2026-12-12"
     },
     {
       "lang": "en",
@@ -2047,9 +2047,27 @@
     },
     {
       "lang": "en",
+      "route": "news/shopify-store-activity-log-csv-export",
+      "url": "/news/shopify-store-activity-log-csv-export/",
+      "lastmod": "2026-12-12"
+    },
+    {
+      "lang": "en",
       "route": "news/flora-ivy-editable-figma-screenshots",
       "url": "/news/flora-ivy-editable-figma-screenshots/",
       "lastmod": "2026-12-11"
+    },
+    {
+      "lang": "en",
+      "route": "news/google-sites-edit-drive-html",
+      "url": "/news/google-sites-edit-drive-html/",
+      "lastmod": "2026-12-12"
+    },
+    {
+      "lang": "en",
+      "route": "news/proton-lumo-code-terminal-review",
+      "url": "/news/proton-lumo-code-terminal-review/",
+      "lastmod": "2026-12-12"
     },
     {
       "lang": "en",
@@ -2415,7 +2433,7 @@
       "lang": "zh",
       "route": "products",
       "url": "/zh/products/",
-      "lastmod": "2026-12-11"
+      "lastmod": "2026-12-12"
     },
     {
       "lang": "zh",
@@ -2433,7 +2451,7 @@
       "lang": "zh",
       "route": "news",
       "url": "/zh/news/",
-      "lastmod": "2026-12-11"
+      "lastmod": "2026-12-12"
     },
     {
       "lang": "zh",
@@ -2772,7 +2790,7 @@
       "lang": "zh",
       "route": "blog",
       "url": "/zh/blog/",
-      "lastmod": "2026-12-11"
+      "lastmod": "2026-12-12"
     },
     {
       "lang": "zh",
@@ -4444,9 +4462,27 @@
     },
     {
       "lang": "zh",
+      "route": "news/shopify-store-activity-log-csv-export",
+      "url": "/zh/news/shopify-store-activity-log-csv-export/",
+      "lastmod": "2026-12-12"
+    },
+    {
+      "lang": "zh",
       "route": "news/flora-ivy-editable-figma-screenshots",
       "url": "/zh/news/flora-ivy-editable-figma-screenshots/",
       "lastmod": "2026-12-11"
+    },
+    {
+      "lang": "zh",
+      "route": "news/google-sites-edit-drive-html",
+      "url": "/zh/news/google-sites-edit-drive-html/",
+      "lastmod": "2026-12-12"
+    },
+    {
+      "lang": "zh",
+      "route": "news/proton-lumo-code-terminal-review",
+      "url": "/zh/news/proton-lumo-code-terminal-review/",
+      "lastmod": "2026-12-12"
     },
     {
       "lang": "zh",
@@ -4812,7 +4848,7 @@
       "lang": "es",
       "route": "products",
       "url": "/es/products/",
-      "lastmod": "2026-12-11"
+      "lastmod": "2026-12-12"
     },
     {
       "lang": "es",
@@ -4830,7 +4866,7 @@
       "lang": "es",
       "route": "news",
       "url": "/es/news/",
-      "lastmod": "2026-12-11"
+      "lastmod": "2026-12-12"
     },
     {
       "lang": "es",
@@ -5169,7 +5205,7 @@
       "lang": "es",
       "route": "blog",
       "url": "/es/blog/",
-      "lastmod": "2026-12-11"
+      "lastmod": "2026-12-12"
     },
     {
       "lang": "es",
@@ -6841,9 +6877,27 @@
     },
     {
       "lang": "es",
+      "route": "news/shopify-store-activity-log-csv-export",
+      "url": "/es/news/shopify-store-activity-log-csv-export/",
+      "lastmod": "2026-12-12"
+    },
+    {
+      "lang": "es",
       "route": "news/flora-ivy-editable-figma-screenshots",
       "url": "/es/news/flora-ivy-editable-figma-screenshots/",
       "lastmod": "2026-12-11"
+    },
+    {
+      "lang": "es",
+      "route": "news/google-sites-edit-drive-html",
+      "url": "/es/news/google-sites-edit-drive-html/",
+      "lastmod": "2026-12-12"
+    },
+    {
+      "lang": "es",
+      "route": "news/proton-lumo-code-terminal-review",
+      "url": "/es/news/proton-lumo-code-terminal-review/",
+      "lastmod": "2026-12-12"
     },
     {
       "lang": "es",
@@ -7209,7 +7263,7 @@
       "lang": "ja",
       "route": "products",
       "url": "/ja/products/",
-      "lastmod": "2026-12-11"
+      "lastmod": "2026-12-12"
     },
     {
       "lang": "ja",
@@ -7227,7 +7281,7 @@
       "lang": "ja",
       "route": "news",
       "url": "/ja/news/",
-      "lastmod": "2026-12-11"
+      "lastmod": "2026-12-12"
     },
     {
       "lang": "ja",
@@ -7566,7 +7620,7 @@
       "lang": "ja",
       "route": "blog",
       "url": "/ja/blog/",
-      "lastmod": "2026-12-11"
+      "lastmod": "2026-12-12"
     },
     {
       "lang": "ja",
@@ -9238,9 +9292,27 @@
     },
     {
       "lang": "ja",
+      "route": "news/shopify-store-activity-log-csv-export",
+      "url": "/ja/news/shopify-store-activity-log-csv-export/",
+      "lastmod": "2026-12-12"
+    },
+    {
+      "lang": "ja",
       "route": "news/flora-ivy-editable-figma-screenshots",
       "url": "/ja/news/flora-ivy-editable-figma-screenshots/",
       "lastmod": "2026-12-11"
+    },
+    {
+      "lang": "ja",
+      "route": "news/google-sites-edit-drive-html",
+      "url": "/ja/news/google-sites-edit-drive-html/",
+      "lastmod": "2026-12-12"
+    },
+    {
+      "lang": "ja",
+      "route": "news/proton-lumo-code-terminal-review",
+      "url": "/ja/news/proton-lumo-code-terminal-review/",
+      "lastmod": "2026-12-12"
     },
     {
       "lang": "ja",
