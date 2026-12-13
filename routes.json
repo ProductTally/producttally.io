@@ -18,7 +18,7 @@
       "lang": "en",
       "route": "products",
       "url": "/products/",
-      "lastmod": "2026-12-12"
+      "lastmod": "2026-12-13"
     },
     {
       "lang": "en",
@@ -36,7 +36,7 @@
       "lang": "en",
       "route": "news",
       "url": "/news/",
-      "lastmod": "2026-12-12"
+      "lastmod": "2026-12-13"
     },
     {
       "lang": "en",
@@ -375,7 +375,7 @@
       "lang": "en",
       "route": "blog",
       "url": "/blog/",
-      "lastmod": "2026-12-12"
+      "lastmod": "2026-12-13"
     },
     {
       "lang": "en",
@@ -2047,6 +2047,18 @@
     },
     {
       "lang": "en",
+      "route": "news/github-copilot-decision-models",
+      "url": "/news/github-copilot-decision-models/",
+      "lastmod": "2026-12-13"
+    },
+    {
+      "lang": "en",
+      "route": "news/ngram-video-agents-audience-retention",
+      "url": "/news/ngram-video-agents-audience-retention/",
+      "lastmod": "2026-12-13"
+    },
+    {
+      "lang": "en",
       "route": "news/shopify-store-activity-log-csv-export",
       "url": "/news/shopify-store-activity-log-csv-export/",
       "lastmod": "2026-12-12"
@@ -2116,6 +2128,12 @@
       "route": "news/canva-cora-editable-campaigns",
       "url": "/news/canva-cora-editable-campaigns/",
       "lastmod": "2026-12-10"
+    },
+    {
+      "lang": "en",
+      "route": "news/google-meet-notes-25-languages",
+      "url": "/news/google-meet-notes-25-languages/",
+      "lastmod": "2026-12-13"
     },
     {
       "lang": "en",
@@ -2433,7 +2451,7 @@
       "lang": "zh",
       "route": "products",
       "url": "/zh/products/",
-      "lastmod": "2026-12-12"
+      "lastmod": "2026-12-13"
     },
     {
       "lang": "zh",
@@ -2451,7 +2469,7 @@
       "lang": "zh",
       "route": "news",
       "url": "/zh/news/",
-      "lastmod": "2026-12-12"
+      "lastmod": "2026-12-13"
     },
     {
       "lang": "zh",
@@ -2790,7 +2808,7 @@
       "lang": "zh",
       "route": "blog",
       "url": "/zh/blog/",
-      "lastmod": "2026-12-12"
+      "lastmod": "2026-12-13"
     },
     {
       "lang": "zh",
@@ -4462,6 +4480,18 @@
     },
     {
       "lang": "zh",
+      "route": "news/github-copilot-decision-models",
+      "url": "/zh/news/github-copilot-decision-models/",
+      "lastmod": "2026-12-13"
+    },
+    {
+      "lang": "zh",
+      "route": "news/ngram-video-agents-audience-retention",
+      "url": "/zh/news/ngram-video-agents-audience-retention/",
+      "lastmod": "2026-12-13"
+    },
+    {
+      "lang": "zh",
       "route": "news/shopify-store-activity-log-csv-export",
       "url": "/zh/news/shopify-store-activity-log-csv-export/",
       "lastmod": "2026-12-12"
@@ -4531,6 +4561,12 @@
       "route": "news/canva-cora-editable-campaigns",
       "url": "/zh/news/canva-cora-editable-campaigns/",
       "lastmod": "2026-12-10"
+    },
+    {
+      "lang": "zh",
+      "route": "news/google-meet-notes-25-languages",
+      "url": "/zh/news/google-meet-notes-25-languages/",
+      "lastmod": "2026-12-13"
     },
     {
       "lang": "zh",
@@ -4848,7 +4884,7 @@
       "lang": "es",
       "route": "products",
       "url": "/es/products/",
-      "lastmod": "2026-12-12"
+      "lastmod": "2026-12-13"
     },
     {
       "lang": "es",
@@ -4866,7 +4902,7 @@
       "lang": "es",
       "route": "news",
       "url": "/es/news/",
-      "lastmod": "2026-12-12"
+      "lastmod": "2026-12-13"
     },
     {
       "lang": "es",
@@ -5205,7 +5241,7 @@
       "lang": "es",
       "route": "blog",
       "url": "/es/blog/",
-      "lastmod": "2026-12-12"
+      "lastmod": "2026-12-13"
     },
     {
       "lang": "es",
@@ -6877,6 +6913,18 @@
     },
     {
       "lang": "es",
+      "route": "news/github-copilot-decision-models",
+      "url": "/es/news/github-copilot-decision-models/",
+      "lastmod": "2026-12-13"
+    },
+    {
+      "lang": "es",
+      "route": "news/ngram-video-agents-audience-retention",
+      "url": "/es/news/ngram-video-agents-audience-retention/",
+      "lastmod": "2026-12-13"
+    },
+    {
+      "lang": "es",
       "route": "news/shopify-store-activity-log-csv-export",
       "url": "/es/news/shopify-store-activity-log-csv-export/",
       "lastmod": "2026-12-12"
@@ -6946,6 +6994,12 @@
       "route": "news/canva-cora-editable-campaigns",
       "url": "/es/news/canva-cora-editable-campaigns/",
       "lastmod": "2026-12-10"
+    },
+    {
+      "lang": "es",
+      "route": "news/google-meet-notes-25-languages",
+      "url": "/es/news/google-meet-notes-25-languages/",
+      "lastmod": "2026-12-13"
     },
     {
       "lang": "es",
@@ -7263,7 +7317,7 @@
       "lang": "ja",
       "route": "products",
       "url": "/ja/products/",
-      "lastmod": "2026-12-12"
+      "lastmod": "2026-12-13"
     },
     {
       "lang": "ja",
@@ -7281,7 +7335,7 @@
       "lang": "ja",
       "route": "news",
       "url": "/ja/news/",
-      "lastmod": "2026-12-12"
+      "lastmod": "2026-12-13"
     },
     {
       "lang": "ja",
@@ -7620,7 +7674,7 @@
       "lang": "ja",
       "route": "blog",
       "url": "/ja/blog/",
-      "lastmod": "2026-12-12"
+      "lastmod": "2026-12-13"
     },
     {
       "lang": "ja",
@@ -9292,6 +9346,18 @@
     },
     {
       "lang": "ja",
+      "route": "news/github-copilot-decision-models",
+      "url": "/ja/news/github-copilot-decision-models/",
+      "lastmod": "2026-12-13"
+    },
+    {
+      "lang": "ja",
+      "route": "news/ngram-video-agents-audience-retention",
+      "url": "/ja/news/ngram-video-agents-audience-retention/",
+      "lastmod": "2026-12-13"
+    },
+    {
+      "lang": "ja",
       "route": "news/shopify-store-activity-log-csv-export",
       "url": "/ja/news/shopify-store-activity-log-csv-export/",
       "lastmod": "2026-12-12"
@@ -9361,6 +9427,12 @@
       "route": "news/canva-cora-editable-campaigns",
       "url": "/ja/news/canva-cora-editable-campaigns/",
       "lastmod": "2026-12-10"
+    },
+    {
+      "lang": "ja",
+      "route": "news/google-meet-notes-25-languages",
+      "url": "/ja/news/google-meet-notes-25-languages/",
+      "lastmod": "2026-12-13"
     },
     {
       "lang": "ja",
