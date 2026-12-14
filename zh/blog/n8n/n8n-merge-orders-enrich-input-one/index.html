@@ -1,0 +1,168 @@
+<!doctype html>
+<html lang="zh-CN" dir="ltr" class="wa-theme-default wa-palette-default wa-light">
+<head>
+  <meta charset="utf-8">
+
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>n8n Merge 怎么保留没匹配到客户的订单？ — ProductTally</title>
+  <meta name="description" content="用客户编号给订单补上客户分组，再用三笔订单看清楚，为什么合并后有时会多出两行。">
+  <meta name="theme-color" content="#FBF8F3">
+
+
+  <link rel="canonical" href="https://producttally.com/zh/blog/n8n/n8n-merge-orders-enrich-input-one/">
+  <link rel="alternate" hreflang="en" href="https://producttally.com/blog/n8n/n8n-merge-orders-enrich-input-one/">
+  <link rel="alternate" hreflang="zh-CN" href="https://producttally.com/zh/blog/n8n/n8n-merge-orders-enrich-input-one/">
+  <link rel="alternate" hreflang="es" href="https://producttally.com/es/blog/n8n/n8n-merge-orders-enrich-input-one/">
+  <link rel="alternate" hreflang="ja" href="https://producttally.com/ja/blog/n8n/n8n-merge-orders-enrich-input-one/">
+  <link rel="alternate" hreflang="x-default" href="https://producttally.com/blog/n8n/n8n-merge-orders-enrich-input-one/">
+  <meta property="og:type" content="article">
+  <meta property="og:site_name" content="ProductTally">
+  <meta property="og:title" content="n8n Merge 怎么保留没匹配到客户的订单？ — ProductTally">
+  <meta property="og:description" content="用客户编号给订单补上客户分组，再用三笔订单看清楚，为什么合并后有时会多出两行。">
+  <meta property="og:url" content="https://producttally.com/zh/blog/n8n/n8n-merge-orders-enrich-input-one/">
+  <meta property="og:image" content="https://producttally.com/assets/social/articles/n8n-merge-orders-enrich-input-one-zh.jpg">
+  <meta property="og:image:alt" content="n8n Merge 怎么保留没匹配到客户的订单？ — ProductTally">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:type" content="image/jpeg">
+  <meta property="og:locale" content="zh_CN">
+  <meta property="og:locale:alternate" content="en_US">
+  <meta property="og:locale:alternate" content="es_ES">
+  <meta property="og:locale:alternate" content="ja_JP">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="n8n Merge 怎么保留没匹配到客户的订单？ — ProductTally">
+  <meta name="twitter:description" content="用客户编号给订单补上客户分组，再用三笔订单看清楚，为什么合并后有时会多出两行。">
+  <meta name="twitter:image" content="https://producttally.com/assets/social/articles/n8n-merge-orders-enrich-input-one-zh.jpg">
+  <meta name="twitter:image:alt" content="n8n Merge 怎么保留没匹配到客户的订单？ — ProductTally">
+  <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Organization","@id":"https://producttally.com/#organization","name":"ProductTally","url":"https://producttally.com/","logo":"https://producttally.com/assets/producttally-icon.png"},{"@type":"WebSite","@id":"https://producttally.com/#website","name":"ProductTally","url":"https://producttally.com/","inLanguage":["en","zh-CN","es","ja"],"publisher":{"@id":"https://producttally.com/#organization"}},{"@type":"WebPage","@id":"https://producttally.com/zh/blog/n8n/n8n-merge-orders-enrich-input-one/#webpage","name":"n8n Merge 怎么保留没匹配到客户的订单？","description":"用客户编号给订单补上客户分组，再用三笔订单看清楚，为什么合并后有时会多出两行。","url":"https://producttally.com/zh/blog/n8n/n8n-merge-orders-enrich-input-one/","inLanguage":"zh-CN","isPartOf":{"@id":"https://producttally.com/#website"},"publisher":{"@id":"https://producttally.com/#organization"},"mainEntity":{"@id":"https://producttally.com/zh/blog/n8n/n8n-merge-orders-enrich-input-one/#article"},"primaryImageOfPage":{"@id":"https://producttally.com/zh/blog/n8n/n8n-merge-orders-enrich-input-one/#article-image"},"breadcrumb":{"@id":"https://producttally.com/zh/blog/n8n/n8n-merge-orders-enrich-input-one/#breadcrumbs"}},{"@type":"Person","@id":"https://producttally.com/about/#author","name":"Evan","url":"https://producttally.com/about/","worksFor":{"@id":"https://producttally.com/#organization"}},{"@type":"Article","@id":"https://producttally.com/zh/blog/n8n/n8n-merge-orders-enrich-input-one/#article","headline":"n8n Merge 怎么保留没匹配到客户的订单？","description":"用客户编号给订单补上客户分组，再用三笔订单看清楚，为什么合并后有时会多出两行。","url":"https://producttally.com/zh/blog/n8n/n8n-merge-orders-enrich-input-one/","inLanguage":"zh-CN","mainEntityOfPage":{"@id":"https://producttally.com/zh/blog/n8n/n8n-merge-orders-enrich-input-one/#webpage"},"author":{"@id":"https://producttally.com/about/#author"},"publisher":{"@id":"https://producttally.com/#organization"},"image":{"@type":"ImageObject","@id":"https://producttally.com/zh/blog/n8n/n8n-merge-orders-enrich-input-one/#article-image","url":"https://producttally.com/assets/articles/n8n-merge-orders-enrich-input-one/cover.webp","contentUrl":"https://producttally.com/assets/articles/n8n-merge-orders-enrich-input-one/cover.webp","width":1200,"height":675,"caption":"订单旁连接了可匹配的客户资料"},"about":[{"@id":"https://producttally.com/products/n8n/#software"}],"datePublished":"2026-12-14","dateModified":"2026-12-14","citation":["https://docs.n8n.io/integrations/builtin/core-nodes/n8n-nodes-base.merge/"]},{"@type":"SoftwareApplication","@id":"https://producttally.com/products/n8n/#software","name":"n8n","url":"https://n8n.io/"},{"@type":"BreadcrumbList","@id":"https://producttally.com/zh/blog/n8n/n8n-merge-orders-enrich-input-one/#breadcrumbs","itemListElement":[{"@type":"ListItem","position":1,"name":"首页","item":"https://producttally.com/zh/"},{"@type":"ListItem","position":2,"name":"SaaS 使用指南与软件选型","item":"https://producttally.com/zh/blog/"},{"@type":"ListItem","position":3,"name":"n8n","item":"https://producttally.com/zh/products/n8n/"},{"@type":"ListItem","position":4,"name":"n8n Merge 怎么保留没匹配到客户的订单？","item":"https://producttally.com/zh/blog/n8n/n8n-merge-orders-enrich-input-one/"}]}]}</script>
+  <link rel="shortcut icon" href="/favicon.ico" type="image/x-icon">
+  <link rel="icon" href="/assets/producttally-icon.png" type="image/png" sizes="192x192">
+  <link rel="stylesheet" href="/assets/vendor/webawesome/styles/webawesome.css">
+  <link rel="stylesheet" href="/assets/style-24d4cc5a2a1e.css">
+  <noscript><style>.language-control .language-fallback { display: flex; }</style></noscript>
+
+  <script type="module" src="/assets/app.js"></script>
+  <script defer src="/assets/analytics.js" data-measurement-id="G-CKVBE9XLGY" data-site-origin="https://producttally.com" data-page-type="article" data-page-language="zh" data-article-id="n8n-merge-orders-enrich-input-one" data-product-id="n8n"></script>
+</head>
+<body data-lang="zh" data-save-label="收藏产品" data-unsave-label="取消收藏" data-save-toast="已加入收藏" data-unsave-toast="已取消收藏" data-storage-error="浏览器无法保存这次更改。">
+  <a class="skip-link" href="#main">跳到正文</a>
+    <header class="site-header">
+      <div class="wrap header-inner">
+        <a class="brand" href="/zh/" aria-label="ProductTally" translate="no">
+    <img src="/assets/producttally-icon.png" alt="" width="38" height="38">
+    <span>Product<span class="brand-light">Tally</span></span>
+  </a>
+        <nav class="primary-nav" aria-label="主导航">
+          <div class="primary-links"><a href="/zh/">首页</a><a href="/zh/products/">产品广场</a><a href="/zh/blog/" aria-current="location">博客</a><a href="/zh/news/">SaaS 产品动态</a><a href="/zh/pricing/">增长服务</a></div>
+        </nav>
+        <div class="language-control">
+          <wa-dropdown data-locale placement="bottom-end" distance="8" size="s">
+            <wa-button slot="trigger" class="language-trigger" appearance="plain" with-caret>
+              <svg class="icon " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c-5 5-5 13 0 18M12 3c5 5 5 13 0 18"/></svg> <span class="visually-hidden">语言 <span translate="no">简体中文</span></span>
+              <span class="language-label" aria-hidden="true" translate="no">简体中文</span>
+            </wa-button>
+            <wa-dropdown-item href="/blog/n8n/n8n-merge-orders-enrich-input-one/" lang="en" translate="no">
+      English
+    </wa-dropdown-item><wa-dropdown-item href="/es/blog/n8n/n8n-merge-orders-enrich-input-one/" lang="es" translate="no">
+      Español
+    </wa-dropdown-item><wa-dropdown-item href="/ja/blog/n8n/n8n-merge-orders-enrich-input-one/" lang="ja" translate="no">
+      日本語
+    </wa-dropdown-item><wa-dropdown-item href="/zh/blog/n8n/n8n-merge-orders-enrich-input-one/" lang="zh-CN" translate="no" aria-current="page">
+      简体中文
+      <span slot="details"><svg class="icon " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12 4 4L19 6"/></svg></span>
+    </wa-dropdown-item>
+          </wa-dropdown>
+          <nav class="language-fallback" aria-label="语言"><a href="/blog/n8n/n8n-merge-orders-enrich-input-one/" lang="en" hreflang="en" translate="no">English</a><a href="/es/blog/n8n/n8n-merge-orders-enrich-input-one/" lang="es" hreflang="es" translate="no">Español</a><a href="/ja/blog/n8n/n8n-merge-orders-enrich-input-one/" lang="ja" hreflang="ja" translate="no">日本語</a><a href="/zh/blog/n8n/n8n-merge-orders-enrich-input-one/" lang="zh-CN" hreflang="zh-CN" translate="no">简体中文</a></nav>
+        </div>
+      </div>
+    </header>
+  <main id="main" tabindex="-1"><nav class="wrap breadcrumbs" aria-label="当前位置">
+    <ol><li><a href="/zh/">首页</a></li><li><a href="/zh/blog/">SaaS 使用指南与软件选型</a></li><li><a href="/zh/products/n8n/">n8n</a></li><li><span aria-current="page">n8n Merge 怎么保留没匹配到客户的订单？</span></li></ol>
+  </nav><article class="wrap detail guide-article guide-article-linear">
+    <header class="detail-header article-header">
+      <div class="article-intro">
+        <p class="eyebrow">工作流自动化 · 2 分钟阅读</p>
+        <h1>n8n Merge 怎么保留没匹配到客户的订单？</h1>
+        <p class="lead">用客户编号给订单补上客户分组，再用三笔订单看清楚，为什么合并后有时会多出两行。</p>
+        <p class="byline">作者 <a href="/zh/about/">Evan</a>
+          · 发布于 <time datetime="2026-12-14">2026年12月14日</time>
+          · 更新于 <time datetime="2026-12-14">2026年12月14日</time></p>
+
+
+      </div>
+      <figure class="article-hero-media">
+    <div class="article-cover"><img class="article-image"
+    src="/assets/articles/n8n-merge-orders-enrich-input-one/cover.webp" srcset="/assets/articles/n8n-merge-orders-enrich-input-one/cover-small.webp 640w, /assets/articles/n8n-merge-orders-enrich-input-one/cover.webp 1200w" sizes="(max-width: 51rem) 100vw, 49rem"
+    width="1200" height="675" alt="订单旁连接了可匹配的客户资料"
+    loading="eager" decoding="async"></div>
+
+  </figure>
+    </header>
+    <div class="article-grid">
+
+      <div class="prose">
+        <div class="article-opening" id="quick-answer">
+    <p>把订单接到 Input 1，客户资料接到 Input 2。新版 n8n 的 Merge 节点依次选择 Combine、Matching Fields 和 Enrich Input 1，两边都按客户编号匹配。这样即使客户表里查不到对应记录，订单也会保留。</p>
+    <div class="article-intro-sources"><a data-source-citation="true" href="https://docs.n8n.io/integrations/builtin/core-nodes/n8n-nodes-base.merge/">n8n Merge 节点文档</a></div>
+    <p><a class="text-link" data-product-link-location="article-intro" href="/zh/products/n8n/">n8n · 查看产品详情 <svg class="icon " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12h16M13 5l7 7-7 7"/></svg></a></p>
+  </div>
+        <section id="section-0">
+          <h2>三笔订单，客户表里只有一行</h2><p>假设 41、42 号订单都来自 C7，43 号来自 C9。客户表只记着 C7 属于工作室。订单号要单独留着，一笔交易靠它识别，客户编号则用来找资料。</p><div class="article-table"><table>
+    <caption>按这组样例应当得到的明细</caption>
+    <thead><tr><th scope="col">订单号</th><th scope="col">客户编号</th><th scope="col">客户分组</th></tr></thead>
+    <tbody><tr><th scope="row">41</th><td>C7</td><td>工作室</td></tr><tr><th scope="row">42</th><td>C7</td><td>工作室</td></tr><tr><th scope="row">43</th><td>C9</td><td>待确认</td></tr></tbody>
+  </table></div><p>“待确认”是后续可以补上的标签。没匹配上，只能说明这份客户表里缺了对应记录。可能是访客结账，也可能是客户表导出得早。</p>
+        </section><figure class="article-figure article-figure-natural"><img src="/assets/articles/n8n-merge-orders-enrich-input-one/detail.webp" width="1200" height="675"
+          alt="示意图。两笔 C7 订单共用一条客户资料。C9 没匹配到资料，订单仍留在输出中。" loading="lazy" decoding="async"><figcaption>示意图。两笔 C7 订单共用一条客户资料。C9 没匹配到资料，订单仍留在输出中。</figcaption></figure><section id="section-1">
+          <h2>如果三笔订单变成五行</h2><p>试着在客户表里再加一行 C7。选择 Include All Matches 后，前两笔订单各匹配两次，加上 C9 那笔就有五行。这时直接汇总金额会重复计算。先查客户编号有没有重复。选 Include First Match Only 会保留第一个匹配项，哪条资料排在前面就很重要。</p><ul class="article-section-sources"><li><a data-source-citation="true" href="https://docs.n8n.io/integrations/builtin/core-nodes/n8n-nodes-base.merge/">n8n Merge 节点文档</a></li></ul><p>如果明明有客户却没有匹配上，看看两边的字段类型。默认情况下，数字和写成文本的同一串数字会被区分。像 007 这样的编号，从导出开始就按文本保存，才能保住前面的零。重新跑这三笔时，既数行数，也数不同的订单号。</p><ul class="article-section-sources"><li><a data-source-citation="true" href="https://docs.n8n.io/integrations/builtin/core-nodes/n8n-nodes-base.merge/">n8n Merge 节点文档</a></li></ul>
+        </section>
+        <section class="article-next" aria-label="访问 n8n">
+
+          <div class="article-next-links"><a class="action" href="https://n8n.io/" data-product-destination="n8n">
+    <span>n8n · 访问 n8n</span> <svg class="icon " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M6 7h11v11"/></svg>
+  </a><a class="text-link" data-product-link-location="article-footer" href="/zh/products/n8n/">查看产品详情</a></div>
+        </section>
+        <section class="article-resources" aria-labelledby="related-guides">
+          <h2 id="related-guides">相关指南</h2>
+          <ul><li><a href="/zh/blog/n8n/pin-data-editor-versus-production/">n8n 固定数据怎么用？编辑器里的样例和生产运行的区别</a></li><li><a href="/zh/blog/n8n/n8n-error-workflow-actionable-alerts/">n8n 失败通知怎么写，值班人接到就知道查哪里？</a></li><li><a href="/zh/blog/n8n/n8n-schedule-trigger-timezone/">n8n 定时任务怎么按团队所在地的时间运行？</a></li><li><a href="/zh/blog/n8n/prevent-duplicate-form-submissions-with-n8n/">同一个表单发了两次，怎样让 n8n 只建一条记录？</a></li></ul>
+        </section>
+        <section class="article-resources"><h2>官方参考资料</h2>
+          <ul><li><cite><a data-source-citation="true" href="https://docs.n8n.io/integrations/builtin/core-nodes/n8n-nodes-base.merge/">n8n Merge 节点文档</a></cite></li></ul>
+        </section>
+        <nav class="article-sequence" aria-label="文章导航">
+    <div class="article-sequence-items"><a class="article-sequence-card article-sequence-previous" rel="prev" href="/zh/blog/n8n/human-approval-timeout/">
+    <span class="article-sequence-direction"><svg class="icon " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12h16M13 5l7 7-7 7"/></svg><span>上一篇文章</span></span>
+    <span class="article-sequence-title">n8n 等人工审批超时，工作流接下来该做什么？</span>
+  </a><a class="article-sequence-card article-sequence-next" rel="next" href="/zh/blog/n8n/n8n-batch-api-requests-with-wait/">
+    <span class="article-sequence-direction"><span>下一篇文章</span><svg class="icon " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12h16M13 5l7 7-7 7"/></svg></span>
+    <span class="article-sequence-title">n8n 怎么用 Loop Over Items 和 Wait 分批调用 API？</span>
+  </a></div>
+    <a class="article-sequence-back" href="/zh/products/n8n/#product-guides"><svg class="icon " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12h16M13 5l7 7-7 7"/></svg><span>n8n 的全部文章</span></a>
+  </nav>
+      </div>
+    </div>
+  </article></main>
+  <footer class="site-footer">
+    <div class="wrap footer-inner">
+      <div><a class="brand" href="/zh/" aria-label="ProductTally" translate="no">
+    <img src="/assets/producttally-icon.png" alt="" width="38" height="38">
+    <span>Product<span class="brand-light">Tally</span></span>
+  </a><p>为创作者和小团队提供产品发现与增长支持。</p>
+        <a class="footer-contact" data-contact-click="general" data-product-link-location="footer-contact" href="mailto:support@producttally.com">邮件联系 Evan</a>
+      </div>
+      <nav aria-label="页脚导航">
+        <a href="/zh/products/">产品广场</a>
+        <a href="/zh/blog/">博客</a>
+        <a href="/zh/news/">SaaS 产品动态</a>
+        <a href="/zh/about/">关于这个项目</a>
+        <a href="/zh/pricing/">增长服务</a>
+        <a href="/zh/for-agents/">站点资料</a>
+        <a href="/zh/privacy/">隐私说明</a>
+        <a href="/zh/disclaimer/">免责声明</a>
+      </nav>
+    </div>
+    <div class="wrap footer-bottom"><span>© 2026 ProductTally</span><span>独立产品刊物 · Evan 编辑</span></div>
+  </footer>
+  <wa-toast data-action-toast placement="bottom-end"></wa-toast>
+</body>
+</html>

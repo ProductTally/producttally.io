@@ -1,0 +1,158 @@
+<!doctype html>
+<html lang="ja" dir="ltr" class="wa-theme-default wa-palette-default wa-light">
+<head>
+  <meta charset="utf-8">
+
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Shopify の店舗受取で在庫移動が必要なときの準備時間を設定する — ProductTally</title>
+  <meta name="description" content="店頭にある商品と倉庫から取り寄せる商品で、購入時に伝える受取の目安を分けます。">
+  <meta name="theme-color" content="#FBF8F3">
+
+
+  <link rel="canonical" href="https://producttally.com/ja/blog/ecommerce/shopify-pickup-store-transfer-processing-time/">
+  <link rel="alternate" hreflang="en" href="https://producttally.com/blog/ecommerce/shopify-pickup-store-transfer-processing-time/">
+  <link rel="alternate" hreflang="zh-CN" href="https://producttally.com/zh/blog/ecommerce/shopify-pickup-store-transfer-processing-time/">
+  <link rel="alternate" hreflang="es" href="https://producttally.com/es/blog/ecommerce/shopify-pickup-store-transfer-processing-time/">
+  <link rel="alternate" hreflang="ja" href="https://producttally.com/ja/blog/ecommerce/shopify-pickup-store-transfer-processing-time/">
+  <link rel="alternate" hreflang="x-default" href="https://producttally.com/blog/ecommerce/shopify-pickup-store-transfer-processing-time/">
+  <meta property="og:type" content="article">
+  <meta property="og:site_name" content="ProductTally">
+  <meta property="og:title" content="Shopify の店舗受取で在庫移動が必要なときの準備時間を設定する — ProductTally">
+  <meta property="og:description" content="店頭にある商品と倉庫から取り寄せる商品で、購入時に伝える受取の目安を分けます。">
+  <meta property="og:url" content="https://producttally.com/ja/blog/ecommerce/shopify-pickup-store-transfer-processing-time/">
+  <meta property="og:image" content="https://producttally.com/assets/social/articles/shopify-pickup-store-transfer-processing-time-ja.jpg">
+  <meta property="og:image:alt" content="Shopify の店舗受取で在庫移動が必要なときの準備時間を設定する — ProductTally">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:type" content="image/jpeg">
+  <meta property="og:locale" content="ja_JP">
+  <meta property="og:locale:alternate" content="en_US">
+  <meta property="og:locale:alternate" content="zh_CN">
+  <meta property="og:locale:alternate" content="es_ES">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Shopify の店舗受取で在庫移動が必要なときの準備時間を設定する — ProductTally">
+  <meta name="twitter:description" content="店頭にある商品と倉庫から取り寄せる商品で、購入時に伝える受取の目安を分けます。">
+  <meta name="twitter:image" content="https://producttally.com/assets/social/articles/shopify-pickup-store-transfer-processing-time-ja.jpg">
+  <meta name="twitter:image:alt" content="Shopify の店舗受取で在庫移動が必要なときの準備時間を設定する — ProductTally">
+  <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Organization","@id":"https://producttally.com/#organization","name":"ProductTally","url":"https://producttally.com/","logo":"https://producttally.com/assets/producttally-icon.png"},{"@type":"WebSite","@id":"https://producttally.com/#website","name":"ProductTally","url":"https://producttally.com/","inLanguage":["en","zh-CN","es","ja"],"publisher":{"@id":"https://producttally.com/#organization"}},{"@type":"WebPage","@id":"https://producttally.com/ja/blog/ecommerce/shopify-pickup-store-transfer-processing-time/#webpage","name":"Shopify の店舗受取で在庫移動が必要なときの準備時間を設定する","description":"店頭にある商品と倉庫から取り寄せる商品で、購入時に伝える受取の目安を分けます。","url":"https://producttally.com/ja/blog/ecommerce/shopify-pickup-store-transfer-processing-time/","inLanguage":"ja","isPartOf":{"@id":"https://producttally.com/#website"},"publisher":{"@id":"https://producttally.com/#organization"},"mainEntity":{"@id":"https://producttally.com/ja/blog/ecommerce/shopify-pickup-store-transfer-processing-time/#article"},"primaryImageOfPage":{"@id":"https://producttally.com/ja/blog/ecommerce/shopify-pickup-store-transfer-processing-time/#article-image"},"breadcrumb":{"@id":"https://producttally.com/ja/blog/ecommerce/shopify-pickup-store-transfer-processing-time/#breadcrumbs"}},{"@type":"Person","@id":"https://producttally.com/about/#author","name":"Evan","url":"https://producttally.com/about/","worksFor":{"@id":"https://producttally.com/#organization"}},{"@type":"Article","@id":"https://producttally.com/ja/blog/ecommerce/shopify-pickup-store-transfer-processing-time/#article","headline":"Shopify の店舗受取で在庫移動が必要なときの準備時間を設定する","description":"店頭にある商品と倉庫から取り寄せる商品で、購入時に伝える受取の目安を分けます。","url":"https://producttally.com/ja/blog/ecommerce/shopify-pickup-store-transfer-processing-time/","inLanguage":"ja","mainEntityOfPage":{"@id":"https://producttally.com/ja/blog/ecommerce/shopify-pickup-store-transfer-processing-time/#webpage"},"author":{"@id":"https://producttally.com/about/#author"},"publisher":{"@id":"https://producttally.com/#organization"},"image":{"@type":"ImageObject","@id":"https://producttally.com/ja/blog/ecommerce/shopify-pickup-store-transfer-processing-time/#article-image","url":"https://producttally.com/assets/articles/shopify-pickup-store-transfer-processing-time/cover.webp","contentUrl":"https://producttally.com/assets/articles/shopify-pickup-store-transfer-processing-time/cover.webp","width":1200,"height":675,"caption":"倉庫から受取店舗に向かう荷物"},"datePublished":"2026-12-14","dateModified":"2026-12-14","citation":["https://help.shopify.com/en/manual/fulfillment/setup/delivery-methods/pickup-in-store"]},{"@type":"BreadcrumbList","@id":"https://producttally.com/ja/blog/ecommerce/shopify-pickup-store-transfer-processing-time/#breadcrumbs","itemListElement":[{"@type":"ListItem","position":1,"name":"ホーム","item":"https://producttally.com/ja/"},{"@type":"ListItem","position":2,"name":"SaaSの選び方と実用ガイド","item":"https://producttally.com/ja/blog/"},{"@type":"ListItem","position":3,"name":"EC運営","item":"https://producttally.com/ja/blog/ecommerce/"},{"@type":"ListItem","position":4,"name":"Shopify の店舗受取で在庫移動が必要なときの準備時間を設定する","item":"https://producttally.com/ja/blog/ecommerce/shopify-pickup-store-transfer-processing-time/"}]}]}</script>
+  <link rel="shortcut icon" href="/favicon.ico" type="image/x-icon">
+  <link rel="icon" href="/assets/producttally-icon.png" type="image/png" sizes="192x192">
+  <link rel="stylesheet" href="/assets/vendor/webawesome/styles/webawesome.css">
+  <link rel="stylesheet" href="/assets/style-24d4cc5a2a1e.css">
+  <noscript><style>.language-control .language-fallback { display: flex; }</style></noscript>
+
+  <script type="module" src="/assets/app.js"></script>
+  <script defer src="/assets/analytics.js" data-measurement-id="G-CKVBE9XLGY" data-site-origin="https://producttally.com" data-page-type="article" data-page-language="ja" data-article-id="shopify-pickup-store-transfer-processing-time" data-product-id=""></script>
+</head>
+<body data-lang="ja" data-save-label="製品の保存" data-unsave-label="製品を保存しない" data-save-toast="候補リストに保存されました" data-unsave-toast="候補リストから削除されました" data-storage-error="お使いのブラウザではこの変更を保存できませんでした。">
+  <a class="skip-link" href="#main">コンテンツにスキップ</a>
+    <header class="site-header">
+      <div class="wrap header-inner">
+        <a class="brand" href="/ja/" aria-label="ProductTally" translate="no">
+    <img src="/assets/producttally-icon.png" alt="" width="38" height="38">
+    <span>Product<span class="brand-light">Tally</span></span>
+  </a>
+        <nav class="primary-nav" aria-label="プライマリナビゲーション">
+          <div class="primary-links"><a href="/ja/">ホーム</a><a href="/ja/products/">製品</a><a href="/ja/blog/" aria-current="location">ブログ</a><a href="/ja/news/">SaaS製品ニュース</a><a href="/ja/pricing/">成長支援</a></div>
+        </nav>
+        <div class="language-control">
+          <wa-dropdown data-locale placement="bottom-end" distance="8" size="s">
+            <wa-button slot="trigger" class="language-trigger" appearance="plain" with-caret>
+              <svg class="icon " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c-5 5-5 13 0 18M12 3c5 5 5 13 0 18"/></svg> <span class="visually-hidden">言語 <span translate="no">日本語</span></span>
+              <span class="language-label" aria-hidden="true" translate="no">日本語</span>
+            </wa-button>
+            <wa-dropdown-item href="/blog/ecommerce/shopify-pickup-store-transfer-processing-time/" lang="en" translate="no">
+      English
+    </wa-dropdown-item><wa-dropdown-item href="/es/blog/ecommerce/shopify-pickup-store-transfer-processing-time/" lang="es" translate="no">
+      Español
+    </wa-dropdown-item><wa-dropdown-item href="/ja/blog/ecommerce/shopify-pickup-store-transfer-processing-time/" lang="ja" translate="no" aria-current="page">
+      日本語
+      <span slot="details"><svg class="icon " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12 4 4L19 6"/></svg></span>
+    </wa-dropdown-item><wa-dropdown-item href="/zh/blog/ecommerce/shopify-pickup-store-transfer-processing-time/" lang="zh-CN" translate="no">
+      简体中文
+    </wa-dropdown-item>
+          </wa-dropdown>
+          <nav class="language-fallback" aria-label="言語"><a href="/blog/ecommerce/shopify-pickup-store-transfer-processing-time/" lang="en" hreflang="en" translate="no">English</a><a href="/es/blog/ecommerce/shopify-pickup-store-transfer-processing-time/" lang="es" hreflang="es" translate="no">Español</a><a href="/ja/blog/ecommerce/shopify-pickup-store-transfer-processing-time/" lang="ja" hreflang="ja" translate="no">日本語</a><a href="/zh/blog/ecommerce/shopify-pickup-store-transfer-processing-time/" lang="zh-CN" hreflang="zh-CN" translate="no">简体中文</a></nav>
+        </div>
+      </div>
+    </header>
+  <main id="main" tabindex="-1"><nav class="wrap breadcrumbs" aria-label="パンくずリスト">
+    <ol><li><a href="/ja/">ホーム</a></li><li><a href="/ja/blog/">SaaSの選び方と実用ガイド</a></li><li><a href="/ja/blog/ecommerce/">EC運営</a></li><li><span aria-current="page">Shopify の店舗受取で在庫移動が必要なときの準備時間を設定する</span></li></ol>
+  </nav><article class="wrap detail guide-article guide-article-linear">
+    <header class="detail-header article-header">
+      <div class="article-intro">
+        <p class="eyebrow">電子商取引 · 2 最小読み取り</p>
+        <h1>Shopify の店舗受取で在庫移動が必要なときの準備時間を設定する</h1>
+        <p class="lead">店頭にある商品と倉庫から取り寄せる商品で、購入時に伝える受取の目安を分けます。</p>
+        <p class="byline">によって <a href="/ja/about/">Evan</a>
+          · 公開日 <time datetime="2026-12-14">2026/12/14</time>
+          · 更新日 <time datetime="2026-12-14">2026/12/14</time></p>
+
+
+      </div>
+      <figure class="article-hero-media">
+    <div class="article-cover"><img class="article-image"
+    src="/assets/articles/shopify-pickup-store-transfer-processing-time/cover.webp" srcset="/assets/articles/shopify-pickup-store-transfer-processing-time/cover-small.webp 640w, /assets/articles/shopify-pickup-store-transfer-processing-time/cover.webp 1200w" sizes="(max-width: 51rem) 100vw, 49rem"
+    width="1200" height="675" alt="倉庫から受取店舗に向かう荷物"
+    loading="eager" decoding="async"></div>
+
+  </figure>
+    </header>
+    <div class="article-grid">
+
+      <div class="prose">
+        <div class="article-opening" id="quick-answer">
+    <p>Shopify の店舗受取で受取店舗を選び、通常の準備時間を設定します。Store transfers で供給元を選び、移動が必要な場合に別の準備時間を使う設定を有効にします。チェックアウトで移動を考慮した予定を案内できます。</p>
+    <div class="article-intro-sources"><a data-source-citation="true" href="https://help.shopify.com/en/manual/fulfillment/setup/delivery-methods/pickup-in-store">Shopify の店舗受取と在庫移動の設定</a></div>
+  </div>
+        <section id="section-0">
+          <h2>青いマグは店頭、緑は郊外の倉庫</h2><p>仕事帰りに受け取りたいお客様を想像してください。青ならすぐ包めます。緑は倉庫にあり、今日の最終便は出た後です。両方に「本日午後に受取可」と出すと、緑を選んだ方は商品が届く前に来店してしまいます。</p><p>次に確実に渡せる時刻から逆算します。倉庫の締め切り、配送、店頭での検品と梱包を含めた時間を選びます。店頭在庫には短い準備時間を残しておきます。</p>
+        </section><figure class="article-figure article-figure-natural"><img src="/assets/articles/shopify-pickup-store-transfer-processing-time/detail.webp" width="1200" height="675"
+          alt="図解。A は店頭で準備でき、B は倉庫から店舗への移動を待ってから渡します。" loading="lazy" decoding="async"><figcaption>図解。A は店頭で準備でき、B は倉庫から店舗への移動を待ってから渡します。</figcaption></figure><section id="section-1">
+          <h2>2つの時間を設定する場所</h2><p>設定から「配送と配達」を開き、追加の配達方法で店舗受取を選びます。店舗で受取を有効にして、受取予定日の欄に通常の準備時間を設定します。Store transfers で倉庫を選択し、移動時の時間を設定して保存します。店舗が表示されなければオンライン注文の出荷に対応しているか、最新のチェックアウトを使用しているかを確認します。</p><ul class="article-section-sources"><li><a data-source-citation="true" href="https://help.shopify.com/en/manual/fulfillment/setup/delivery-methods/pickup-in-store">Shopify の店舗受取と在庫移動の設定</a></li></ul><p>チェックアウトのプレビューで色ごとの表示を確認します。準備完了の通知には「注文番号をご用意のうえ、横のカウンターへお越しください」などと書きます。商品が到着したときにどこで受け取れるかを伝えられます。</p>
+        </section>
+
+        <section class="article-resources" aria-labelledby="related-guides">
+          <h2 id="related-guides">関連ガイド</h2>
+          <ul><li><a href="/ja/blog/ecommerce/shopify-collate-packing-slips-order-documents/">Shopifyで納品書と請求書を注文ごとにまとめて印刷する方法</a></li><li><a href="/ja/blog/ecommerce/shopify-partial-inventory-transfer-receipt/">Shopifyの在庫移動で一部だけ届いたときの入荷処理</a></li><li><a href="/ja/blog/ecommerce/shopify-refund-to-store-credit-checkout/">Shopifyでストアクレジットに返金すると購入者はどう使う？</a></li><li><a href="/ja/blog/ecommerce/shopify-test-checkout-before-store-launch/">開店前に Shopify のチェックアウトをテストする方法</a></li></ul>
+        </section>
+        <section class="article-resources"><h2>公式参考資料</h2>
+          <ul><li><cite><a data-source-citation="true" href="https://help.shopify.com/en/manual/fulfillment/setup/delivery-methods/pickup-in-store">Shopify の店舗受取と在庫移動の設定</a></cite></li></ul>
+        </section>
+        <nav class="article-sequence" aria-label="記事ナビゲーション">
+    <div class="article-sequence-items"><a class="article-sequence-card article-sequence-previous" rel="prev" href="/ja/blog/ecommerce/shopify-discount-combinations/">
+    <span class="article-sequence-direction"><svg class="icon " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12h16M13 5l7 7-7 7"/></svg><span>前の記事</span></span>
+    <span class="article-sequence-title">Shopifyのブラックフライデーで商品割引と送料無料を併用する方法</span>
+  </a><a class="article-sequence-card article-sequence-next" rel="next" href="/ja/blog/ecommerce/shopify-collection-all-conditions-tag-price/">
+    <span class="article-sequence-direction"><span>次の記事</span><svg class="icon " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12h16M13 5l7 7-7 7"/></svg></span>
+    <span class="article-sequence-title">Shopifyのコレクションでタグと価格の両方を条件にする方法</span>
+  </a></div>
+    <a class="article-sequence-back" href="/ja/blog/ecommerce/"><svg class="icon " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12h16M13 5l7 7-7 7"/></svg><span>「EC運営」の記事一覧</span></a>
+  </nav>
+      </div>
+    </div>
+  </article></main>
+  <footer class="site-footer">
+    <div class="wrap footer-inner">
+      <div><a class="brand" href="/ja/" aria-label="ProductTally" translate="no">
+    <img src="/assets/producttally-icon.png" alt="" width="38" height="38">
+    <span>Product<span class="brand-light">Tally</span></span>
+  </a><p>クリエイターと小規模チームの製品選びと成長を支援。</p>
+        <a class="footer-contact" data-contact-click="general" data-product-link-location="footer-contact" href="mailto:support@producttally.com">Evan にメールする</a>
+      </div>
+      <nav aria-label="フッターナビゲーション">
+        <a href="/ja/products/">製品</a>
+        <a href="/ja/blog/">ブログ</a>
+        <a href="/ja/news/">SaaS製品ニュース</a>
+        <a href="/ja/about/">プロジェクトについて</a>
+        <a href="/ja/pricing/">成長支援</a>
+        <a href="/ja/for-agents/">サイト情報</a>
+        <a href="/ja/privacy/">プライバシー</a>
+        <a href="/ja/disclaimer/">免責事項</a>
+      </nav>
+    </div>
+    <div class="wrap footer-bottom"><span>© 2026 ProductTally</span><span>独立系製品メディア · 編集 Evan</span></div>
+  </footer>
+  <wa-toast data-action-toast placement="bottom-end"></wa-toast>
+</body>
+</html>

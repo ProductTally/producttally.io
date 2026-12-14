@@ -381,25 +381,25 @@
       "lang": "en",
       "route": "blog/google-shopping",
       "url": "/blog/google-shopping/",
-      "lastmod": "2026-12-10"
+      "lastmod": "2026-12-14"
     },
     {
       "lang": "en",
       "route": "blog/youtube-search-discovery",
       "url": "/blog/youtube-search-discovery/",
-      "lastmod": "2026-12-10"
+      "lastmod": "2026-12-14"
     },
     {
       "lang": "en",
       "route": "blog/search-troubleshooting",
       "url": "/blog/search-troubleshooting/",
-      "lastmod": "2026-12-10"
+      "lastmod": "2026-12-14"
     },
     {
       "lang": "en",
       "route": "blog/ecommerce",
       "url": "/blog/ecommerce/",
-      "lastmod": "2026-12-10"
+      "lastmod": "2026-12-14"
     },
     {
       "lang": "en",
@@ -484,6 +484,78 @@
       "route": "blog/ai-search-measurement",
       "url": "/blog/ai-search-measurement/",
       "lastmod": "2026-11-17"
+    },
+    {
+      "lang": "en",
+      "route": "blog/udemy/premiere-pro-interview-b-roll-keep-audio",
+      "url": "/blog/udemy/premiere-pro-interview-b-roll-keep-audio/",
+      "lastmod": "2026-12-14"
+    },
+    {
+      "lang": "en",
+      "route": "blog/udemy/excel-pivot-table-monthly-sales-share",
+      "url": "/blog/udemy/excel-pivot-table-monthly-sales-share/",
+      "lastmod": "2026-12-14"
+    },
+    {
+      "lang": "en",
+      "route": "blog/udemy/ga4-landing-page-session-source",
+      "url": "/blog/udemy/ga4-landing-page-session-source/",
+      "lastmod": "2026-12-14"
+    },
+    {
+      "lang": "en",
+      "route": "blog/payhip/payhip-pdf-stamping-workbook-layout",
+      "url": "/blog/payhip/payhip-pdf-stamping-workbook-layout/",
+      "lastmod": "2026-12-14"
+    },
+    {
+      "lang": "en",
+      "route": "blog/castos/castos-youtube-republish-back-catalog",
+      "url": "/blog/castos/castos-youtube-republish-back-catalog/",
+      "lastmod": "2026-12-14"
+    },
+    {
+      "lang": "en",
+      "route": "blog/helpcrunch/helpcrunch-pricing-page-proactive-chat",
+      "url": "/blog/helpcrunch/helpcrunch-pricing-page-proactive-chat/",
+      "lastmod": "2026-12-14"
+    },
+    {
+      "lang": "en",
+      "route": "blog/n8n/n8n-merge-orders-enrich-input-one",
+      "url": "/blog/n8n/n8n-merge-orders-enrich-input-one/",
+      "lastmod": "2026-12-14"
+    },
+    {
+      "lang": "en",
+      "route": "blog/gamma/gamma-embed-presentation-website",
+      "url": "/blog/gamma/gamma-embed-presentation-website/",
+      "lastmod": "2026-12-14"
+    },
+    {
+      "lang": "en",
+      "route": "blog/google-shopping/merchant-center-custom-labels-season-stock",
+      "url": "/blog/google-shopping/merchant-center-custom-labels-season-stock/",
+      "lastmod": "2026-12-14"
+    },
+    {
+      "lang": "en",
+      "route": "blog/youtube-search-discovery/youtube-shorts-related-video-full-tutorial",
+      "url": "/blog/youtube-search-discovery/youtube-shorts-related-video-full-tutorial/",
+      "lastmod": "2026-12-14"
+    },
+    {
+      "lang": "en",
+      "route": "blog/search-troubleshooting/google-data-nosnippet-delivery-banner",
+      "url": "/blog/search-troubleshooting/google-data-nosnippet-delivery-banner/",
+      "lastmod": "2026-12-14"
+    },
+    {
+      "lang": "en",
+      "route": "blog/ecommerce/shopify-pickup-store-transfer-processing-time",
+      "url": "/blog/ecommerce/shopify-pickup-store-transfer-processing-time/",
+      "lastmod": "2026-12-14"
     },
     {
       "lang": "en",
@@ -2832,25 +2904,25 @@
       "lang": "zh",
       "route": "blog/google-shopping",
       "url": "/zh/blog/google-shopping/",
-      "lastmod": "2026-12-10"
+      "lastmod": "2026-12-14"
     },
     {
       "lang": "zh",
       "route": "blog/youtube-search-discovery",
       "url": "/zh/blog/youtube-search-discovery/",
-      "lastmod": "2026-12-10"
+      "lastmod": "2026-12-14"
     },
     {
       "lang": "zh",
       "route": "blog/search-troubleshooting",
       "url": "/zh/blog/search-troubleshooting/",
-      "lastmod": "2026-12-10"
+      "lastmod": "2026-12-14"
     },
     {
       "lang": "zh",
       "route": "blog/ecommerce",
       "url": "/zh/blog/ecommerce/",
-      "lastmod": "2026-12-10"
+      "lastmod": "2026-12-14"
     },
     {
       "lang": "zh",
@@ -2935,6 +3007,78 @@
       "route": "blog/ai-search-measurement",
       "url": "/zh/blog/ai-search-measurement/",
       "lastmod": "2026-11-17"
+    },
+    {
+      "lang": "zh",
+      "route": "blog/udemy/premiere-pro-interview-b-roll-keep-audio",
+      "url": "/zh/blog/udemy/premiere-pro-interview-b-roll-keep-audio/",
+      "lastmod": "2026-12-14"
+    },
+    {
+      "lang": "zh",
+      "route": "blog/udemy/excel-pivot-table-monthly-sales-share",
+      "url": "/zh/blog/udemy/excel-pivot-table-monthly-sales-share/",
+      "lastmod": "2026-12-14"
+    },
+    {
+      "lang": "zh",
+      "route": "blog/udemy/ga4-landing-page-session-source",
+      "url": "/zh/blog/udemy/ga4-landing-page-session-source/",
+      "lastmod": "2026-12-14"
+    },
+    {
+      "lang": "zh",
+      "route": "blog/payhip/payhip-pdf-stamping-workbook-layout",
+      "url": "/zh/blog/payhip/payhip-pdf-stamping-workbook-layout/",
+      "lastmod": "2026-12-14"
+    },
+    {
+      "lang": "zh",
+      "route": "blog/castos/castos-youtube-republish-back-catalog",
+      "url": "/zh/blog/castos/castos-youtube-republish-back-catalog/",
+      "lastmod": "2026-12-14"
+    },
+    {
+      "lang": "zh",
+      "route": "blog/helpcrunch/helpcrunch-pricing-page-proactive-chat",
+      "url": "/zh/blog/helpcrunch/helpcrunch-pricing-page-proactive-chat/",
+      "lastmod": "2026-12-14"
+    },
+    {
+      "lang": "zh",
+      "route": "blog/n8n/n8n-merge-orders-enrich-input-one",
+      "url": "/zh/blog/n8n/n8n-merge-orders-enrich-input-one/",
+      "lastmod": "2026-12-14"
+    },
+    {
+      "lang": "zh",
+      "route": "blog/gamma/gamma-embed-presentation-website",
+      "url": "/zh/blog/gamma/gamma-embed-presentation-website/",
+      "lastmod": "2026-12-14"
+    },
+    {
+      "lang": "zh",
+      "route": "blog/google-shopping/merchant-center-custom-labels-season-stock",
+      "url": "/zh/blog/google-shopping/merchant-center-custom-labels-season-stock/",
+      "lastmod": "2026-12-14"
+    },
+    {
+      "lang": "zh",
+      "route": "blog/youtube-search-discovery/youtube-shorts-related-video-full-tutorial",
+      "url": "/zh/blog/youtube-search-discovery/youtube-shorts-related-video-full-tutorial/",
+      "lastmod": "2026-12-14"
+    },
+    {
+      "lang": "zh",
+      "route": "blog/search-troubleshooting/google-data-nosnippet-delivery-banner",
+      "url": "/zh/blog/search-troubleshooting/google-data-nosnippet-delivery-banner/",
+      "lastmod": "2026-12-14"
+    },
+    {
+      "lang": "zh",
+      "route": "blog/ecommerce/shopify-pickup-store-transfer-processing-time",
+      "url": "/zh/blog/ecommerce/shopify-pickup-store-transfer-processing-time/",
+      "lastmod": "2026-12-14"
     },
     {
       "lang": "zh",
@@ -5283,25 +5427,25 @@
       "lang": "es",
       "route": "blog/google-shopping",
       "url": "/es/blog/google-shopping/",
-      "lastmod": "2026-12-10"
+      "lastmod": "2026-12-14"
     },
     {
       "lang": "es",
       "route": "blog/youtube-search-discovery",
       "url": "/es/blog/youtube-search-discovery/",
-      "lastmod": "2026-12-10"
+      "lastmod": "2026-12-14"
     },
     {
       "lang": "es",
       "route": "blog/search-troubleshooting",
       "url": "/es/blog/search-troubleshooting/",
-      "lastmod": "2026-12-10"
+      "lastmod": "2026-12-14"
     },
     {
       "lang": "es",
       "route": "blog/ecommerce",
       "url": "/es/blog/ecommerce/",
-      "lastmod": "2026-12-10"
+      "lastmod": "2026-12-14"
     },
     {
       "lang": "es",
@@ -5386,6 +5530,78 @@
       "route": "blog/ai-search-measurement",
       "url": "/es/blog/ai-search-measurement/",
       "lastmod": "2026-11-17"
+    },
+    {
+      "lang": "es",
+      "route": "blog/udemy/premiere-pro-interview-b-roll-keep-audio",
+      "url": "/es/blog/udemy/premiere-pro-interview-b-roll-keep-audio/",
+      "lastmod": "2026-12-14"
+    },
+    {
+      "lang": "es",
+      "route": "blog/udemy/excel-pivot-table-monthly-sales-share",
+      "url": "/es/blog/udemy/excel-pivot-table-monthly-sales-share/",
+      "lastmod": "2026-12-14"
+    },
+    {
+      "lang": "es",
+      "route": "blog/udemy/ga4-landing-page-session-source",
+      "url": "/es/blog/udemy/ga4-landing-page-session-source/",
+      "lastmod": "2026-12-14"
+    },
+    {
+      "lang": "es",
+      "route": "blog/payhip/payhip-pdf-stamping-workbook-layout",
+      "url": "/es/blog/payhip/payhip-pdf-stamping-workbook-layout/",
+      "lastmod": "2026-12-14"
+    },
+    {
+      "lang": "es",
+      "route": "blog/castos/castos-youtube-republish-back-catalog",
+      "url": "/es/blog/castos/castos-youtube-republish-back-catalog/",
+      "lastmod": "2026-12-14"
+    },
+    {
+      "lang": "es",
+      "route": "blog/helpcrunch/helpcrunch-pricing-page-proactive-chat",
+      "url": "/es/blog/helpcrunch/helpcrunch-pricing-page-proactive-chat/",
+      "lastmod": "2026-12-14"
+    },
+    {
+      "lang": "es",
+      "route": "blog/n8n/n8n-merge-orders-enrich-input-one",
+      "url": "/es/blog/n8n/n8n-merge-orders-enrich-input-one/",
+      "lastmod": "2026-12-14"
+    },
+    {
+      "lang": "es",
+      "route": "blog/gamma/gamma-embed-presentation-website",
+      "url": "/es/blog/gamma/gamma-embed-presentation-website/",
+      "lastmod": "2026-12-14"
+    },
+    {
+      "lang": "es",
+      "route": "blog/google-shopping/merchant-center-custom-labels-season-stock",
+      "url": "/es/blog/google-shopping/merchant-center-custom-labels-season-stock/",
+      "lastmod": "2026-12-14"
+    },
+    {
+      "lang": "es",
+      "route": "blog/youtube-search-discovery/youtube-shorts-related-video-full-tutorial",
+      "url": "/es/blog/youtube-search-discovery/youtube-shorts-related-video-full-tutorial/",
+      "lastmod": "2026-12-14"
+    },
+    {
+      "lang": "es",
+      "route": "blog/search-troubleshooting/google-data-nosnippet-delivery-banner",
+      "url": "/es/blog/search-troubleshooting/google-data-nosnippet-delivery-banner/",
+      "lastmod": "2026-12-14"
+    },
+    {
+      "lang": "es",
+      "route": "blog/ecommerce/shopify-pickup-store-transfer-processing-time",
+      "url": "/es/blog/ecommerce/shopify-pickup-store-transfer-processing-time/",
+      "lastmod": "2026-12-14"
     },
     {
       "lang": "es",
@@ -7734,25 +7950,25 @@
       "lang": "ja",
       "route": "blog/google-shopping",
       "url": "/ja/blog/google-shopping/",
-      "lastmod": "2026-12-10"
+      "lastmod": "2026-12-14"
     },
     {
       "lang": "ja",
       "route": "blog/youtube-search-discovery",
       "url": "/ja/blog/youtube-search-discovery/",
-      "lastmod": "2026-12-10"
+      "lastmod": "2026-12-14"
     },
     {
       "lang": "ja",
       "route": "blog/search-troubleshooting",
       "url": "/ja/blog/search-troubleshooting/",
-      "lastmod": "2026-12-10"
+      "lastmod": "2026-12-14"
     },
     {
       "lang": "ja",
       "route": "blog/ecommerce",
       "url": "/ja/blog/ecommerce/",
-      "lastmod": "2026-12-10"
+      "lastmod": "2026-12-14"
     },
     {
       "lang": "ja",
@@ -7837,6 +8053,78 @@
       "route": "blog/ai-search-measurement",
       "url": "/ja/blog/ai-search-measurement/",
       "lastmod": "2026-11-17"
+    },
+    {
+      "lang": "ja",
+      "route": "blog/udemy/premiere-pro-interview-b-roll-keep-audio",
+      "url": "/ja/blog/udemy/premiere-pro-interview-b-roll-keep-audio/",
+      "lastmod": "2026-12-14"
+    },
+    {
+      "lang": "ja",
+      "route": "blog/udemy/excel-pivot-table-monthly-sales-share",
+      "url": "/ja/blog/udemy/excel-pivot-table-monthly-sales-share/",
+      "lastmod": "2026-12-14"
+    },
+    {
+      "lang": "ja",
+      "route": "blog/udemy/ga4-landing-page-session-source",
+      "url": "/ja/blog/udemy/ga4-landing-page-session-source/",
+      "lastmod": "2026-12-14"
+    },
+    {
+      "lang": "ja",
+      "route": "blog/payhip/payhip-pdf-stamping-workbook-layout",
+      "url": "/ja/blog/payhip/payhip-pdf-stamping-workbook-layout/",
+      "lastmod": "2026-12-14"
+    },
+    {
+      "lang": "ja",
+      "route": "blog/castos/castos-youtube-republish-back-catalog",
+      "url": "/ja/blog/castos/castos-youtube-republish-back-catalog/",
+      "lastmod": "2026-12-14"
+    },
+    {
+      "lang": "ja",
+      "route": "blog/helpcrunch/helpcrunch-pricing-page-proactive-chat",
+      "url": "/ja/blog/helpcrunch/helpcrunch-pricing-page-proactive-chat/",
+      "lastmod": "2026-12-14"
+    },
+    {
+      "lang": "ja",
+      "route": "blog/n8n/n8n-merge-orders-enrich-input-one",
+      "url": "/ja/blog/n8n/n8n-merge-orders-enrich-input-one/",
+      "lastmod": "2026-12-14"
+    },
+    {
+      "lang": "ja",
+      "route": "blog/gamma/gamma-embed-presentation-website",
+      "url": "/ja/blog/gamma/gamma-embed-presentation-website/",
+      "lastmod": "2026-12-14"
+    },
+    {
+      "lang": "ja",
+      "route": "blog/google-shopping/merchant-center-custom-labels-season-stock",
+      "url": "/ja/blog/google-shopping/merchant-center-custom-labels-season-stock/",
+      "lastmod": "2026-12-14"
+    },
+    {
+      "lang": "ja",
+      "route": "blog/youtube-search-discovery/youtube-shorts-related-video-full-tutorial",
+      "url": "/ja/blog/youtube-search-discovery/youtube-shorts-related-video-full-tutorial/",
+      "lastmod": "2026-12-14"
+    },
+    {
+      "lang": "ja",
+      "route": "blog/search-troubleshooting/google-data-nosnippet-delivery-banner",
+      "url": "/ja/blog/search-troubleshooting/google-data-nosnippet-delivery-banner/",
+      "lastmod": "2026-12-14"
+    },
+    {
+      "lang": "ja",
+      "route": "blog/ecommerce/shopify-pickup-store-transfer-processing-time",
+      "url": "/ja/blog/ecommerce/shopify-pickup-store-transfer-processing-time/",
+      "lastmod": "2026-12-14"
     },
     {
       "lang": "ja",
