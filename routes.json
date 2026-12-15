@@ -18,7 +18,7 @@
       "lang": "en",
       "route": "products",
       "url": "/products/",
-      "lastmod": "2026-12-14"
+      "lastmod": "2026-12-15"
     },
     {
       "lang": "en",
@@ -36,7 +36,7 @@
       "lang": "en",
       "route": "news",
       "url": "/news/",
-      "lastmod": "2026-12-14"
+      "lastmod": "2026-12-15"
     },
     {
       "lang": "en",
@@ -375,7 +375,7 @@
       "lang": "en",
       "route": "blog",
       "url": "/blog/",
-      "lastmod": "2026-12-14"
+      "lastmod": "2026-12-15"
     },
     {
       "lang": "en",
@@ -2119,6 +2119,24 @@
     },
     {
       "lang": "en",
+      "route": "news/chatgpt-skydive-mac",
+      "url": "/news/chatgpt-skydive-mac/",
+      "lastmod": "2026-12-15"
+    },
+    {
+      "lang": "en",
+      "route": "news/google-workspace-studio-gmail-label-approvals",
+      "url": "/news/google-workspace-studio-gmail-label-approvals/",
+      "lastmod": "2026-12-15"
+    },
+    {
+      "lang": "en",
+      "route": "news/shopify-forms-customer-email-verification",
+      "url": "/news/shopify-forms-customer-email-verification/",
+      "lastmod": "2026-12-15"
+    },
+    {
+      "lang": "en",
       "route": "news/github-copilot-decision-models",
       "url": "/news/github-copilot-decision-models/",
       "lastmod": "2026-12-13"
@@ -2541,7 +2559,7 @@
       "lang": "zh",
       "route": "products",
       "url": "/zh/products/",
-      "lastmod": "2026-12-14"
+      "lastmod": "2026-12-15"
     },
     {
       "lang": "zh",
@@ -2559,7 +2577,7 @@
       "lang": "zh",
       "route": "news",
       "url": "/zh/news/",
-      "lastmod": "2026-12-14"
+      "lastmod": "2026-12-15"
     },
     {
       "lang": "zh",
@@ -2898,7 +2916,7 @@
       "lang": "zh",
       "route": "blog",
       "url": "/zh/blog/",
-      "lastmod": "2026-12-14"
+      "lastmod": "2026-12-15"
     },
     {
       "lang": "zh",
@@ -4642,6 +4660,24 @@
     },
     {
       "lang": "zh",
+      "route": "news/chatgpt-skydive-mac",
+      "url": "/zh/news/chatgpt-skydive-mac/",
+      "lastmod": "2026-12-15"
+    },
+    {
+      "lang": "zh",
+      "route": "news/google-workspace-studio-gmail-label-approvals",
+      "url": "/zh/news/google-workspace-studio-gmail-label-approvals/",
+      "lastmod": "2026-12-15"
+    },
+    {
+      "lang": "zh",
+      "route": "news/shopify-forms-customer-email-verification",
+      "url": "/zh/news/shopify-forms-customer-email-verification/",
+      "lastmod": "2026-12-15"
+    },
+    {
+      "lang": "zh",
       "route": "news/github-copilot-decision-models",
       "url": "/zh/news/github-copilot-decision-models/",
       "lastmod": "2026-12-13"
@@ -5064,7 +5100,7 @@
       "lang": "es",
       "route": "products",
       "url": "/es/products/",
-      "lastmod": "2026-12-14"
+      "lastmod": "2026-12-15"
     },
     {
       "lang": "es",
@@ -5082,7 +5118,7 @@
       "lang": "es",
       "route": "news",
       "url": "/es/news/",
-      "lastmod": "2026-12-14"
+      "lastmod": "2026-12-15"
     },
     {
       "lang": "es",
@@ -5421,7 +5457,7 @@
       "lang": "es",
       "route": "blog",
       "url": "/es/blog/",
-      "lastmod": "2026-12-14"
+      "lastmod": "2026-12-15"
     },
     {
       "lang": "es",
@@ -7165,6 +7201,24 @@
     },
     {
       "lang": "es",
+      "route": "news/chatgpt-skydive-mac",
+      "url": "/es/news/chatgpt-skydive-mac/",
+      "lastmod": "2026-12-15"
+    },
+    {
+      "lang": "es",
+      "route": "news/google-workspace-studio-gmail-label-approvals",
+      "url": "/es/news/google-workspace-studio-gmail-label-approvals/",
+      "lastmod": "2026-12-15"
+    },
+    {
+      "lang": "es",
+      "route": "news/shopify-forms-customer-email-verification",
+      "url": "/es/news/shopify-forms-customer-email-verification/",
+      "lastmod": "2026-12-15"
+    },
+    {
+      "lang": "es",
       "route": "news/github-copilot-decision-models",
       "url": "/es/news/github-copilot-decision-models/",
       "lastmod": "2026-12-13"
@@ -7587,7 +7641,7 @@
       "lang": "ja",
       "route": "products",
       "url": "/ja/products/",
-      "lastmod": "2026-12-14"
+      "lastmod": "2026-12-15"
     },
     {
       "lang": "ja",
@@ -7605,7 +7659,7 @@
       "lang": "ja",
       "route": "news",
       "url": "/ja/news/",
-      "lastmod": "2026-12-14"
+      "lastmod": "2026-12-15"
     },
     {
       "lang": "ja",
@@ -7944,7 +7998,7 @@
       "lang": "ja",
       "route": "blog",
       "url": "/ja/blog/",
-      "lastmod": "2026-12-14"
+      "lastmod": "2026-12-15"
     },
     {
       "lang": "ja",
@@ -9685,6 +9739,24 @@
       "route": "blog/printful/printful-first-sample-order",
       "url": "/ja/blog/printful/printful-first-sample-order/",
       "lastmod": "2026-11-17"
+    },
+    {
+      "lang": "ja",
+      "route": "news/chatgpt-skydive-mac",
+      "url": "/ja/news/chatgpt-skydive-mac/",
+      "lastmod": "2026-12-15"
+    },
+    {
+      "lang": "ja",
+      "route": "news/google-workspace-studio-gmail-label-approvals",
+      "url": "/ja/news/google-workspace-studio-gmail-label-approvals/",
+      "lastmod": "2026-12-15"
+    },
+    {
+      "lang": "ja",
+      "route": "news/shopify-forms-customer-email-verification",
+      "url": "/ja/news/shopify-forms-customer-email-verification/",
+      "lastmod": "2026-12-15"
     },
     {
       "lang": "ja",
