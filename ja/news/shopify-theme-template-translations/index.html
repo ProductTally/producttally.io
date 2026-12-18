@@ -1,0 +1,157 @@
+<!doctype html>
+<html lang="ja" dir="ltr" class="wa-theme-default wa-palette-default wa-light">
+<head>
+  <meta charset="utf-8">
+
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Shopifyでテンプレートの翻訳を引き継ぐ方法と対象外の操作 — ProductTally</title>
+  <meta name="description" content="予約販売用のページを作るとき、返品案内の訳文はそのまま使えます。発送日を書き換えたときに、どの訳文を見直せばよいかを解説します。">
+  <meta name="theme-color" content="#FBF8F3">
+
+
+  <link rel="canonical" href="https://producttally.com/ja/news/shopify-theme-template-translations/">
+  <link rel="alternate" hreflang="en" href="https://producttally.com/news/shopify-theme-template-translations/">
+  <link rel="alternate" hreflang="zh-CN" href="https://producttally.com/zh/news/shopify-theme-template-translations/">
+  <link rel="alternate" hreflang="es" href="https://producttally.com/es/news/shopify-theme-template-translations/">
+  <link rel="alternate" hreflang="ja" href="https://producttally.com/ja/news/shopify-theme-template-translations/">
+  <link rel="alternate" hreflang="x-default" href="https://producttally.com/news/shopify-theme-template-translations/">
+  <meta property="og:type" content="article">
+  <meta property="og:site_name" content="ProductTally">
+  <meta property="og:title" content="Shopifyでテンプレートの翻訳を引き継ぐ方法と対象外の操作 — ProductTally">
+  <meta property="og:description" content="予約販売用のページを作るとき、返品案内の訳文はそのまま使えます。発送日を書き換えたときに、どの訳文を見直せばよいかを解説します。">
+  <meta property="og:url" content="https://producttally.com/ja/news/shopify-theme-template-translations/">
+  <meta property="og:image" content="https://producttally.com/assets/social/articles/shopify-theme-template-translations-ja.jpg">
+  <meta property="og:image:alt" content="Shopifyでテンプレートの翻訳を引き継ぐ方法と対象外の操作 — ProductTally">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:type" content="image/jpeg">
+  <meta property="og:locale" content="ja_JP">
+  <meta property="og:locale:alternate" content="en_US">
+  <meta property="og:locale:alternate" content="zh_CN">
+  <meta property="og:locale:alternate" content="es_ES">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Shopifyでテンプレートの翻訳を引き継ぐ方法と対象外の操作 — ProductTally">
+  <meta name="twitter:description" content="予約販売用のページを作るとき、返品案内の訳文はそのまま使えます。発送日を書き換えたときに、どの訳文を見直せばよいかを解説します。">
+  <meta name="twitter:image" content="https://producttally.com/assets/social/articles/shopify-theme-template-translations-ja.jpg">
+  <meta name="twitter:image:alt" content="Shopifyでテンプレートの翻訳を引き継ぐ方法と対象外の操作 — ProductTally">
+  <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Organization","@id":"https://producttally.com/#organization","name":"ProductTally","url":"https://producttally.com/","logo":"https://producttally.com/assets/producttally-icon.png"},{"@type":"WebSite","@id":"https://producttally.com/#website","name":"ProductTally","url":"https://producttally.com/","inLanguage":["en","zh-CN","es","ja"],"publisher":{"@id":"https://producttally.com/#organization"}},{"@type":"WebPage","@id":"https://producttally.com/ja/news/shopify-theme-template-translations/#webpage","name":"Shopifyでテンプレートの翻訳を引き継ぐ方法と対象外の操作","description":"予約販売用のページを作るとき、返品案内の訳文はそのまま使えます。発送日を書き換えたときに、どの訳文を見直せばよいかを解説します。","url":"https://producttally.com/ja/news/shopify-theme-template-translations/","inLanguage":"ja","isPartOf":{"@id":"https://producttally.com/#website"},"publisher":{"@id":"https://producttally.com/#organization"},"mainEntity":{"@id":"https://producttally.com/ja/news/shopify-theme-template-translations/#article"},"primaryImageOfPage":{"@id":"https://producttally.com/ja/news/shopify-theme-template-translations/#article-image"},"breadcrumb":{"@id":"https://producttally.com/ja/news/shopify-theme-template-translations/#breadcrumbs"}},{"@type":"Person","@id":"https://producttally.com/about/#author","name":"Evan","url":"https://producttally.com/about/","worksFor":{"@id":"https://producttally.com/#organization"}},{"@type":"NewsArticle","@id":"https://producttally.com/ja/news/shopify-theme-template-translations/#article","headline":"Shopify、テーマのテンプレートを複製すると市場別の翻訳も引き継ぎ","description":"予約販売用のページを作るとき、返品案内の訳文はそのまま使えます。発送日を書き換えたときに、どの訳文を見直せばよいかを解説します。","url":"https://producttally.com/ja/news/shopify-theme-template-translations/","inLanguage":"ja","mainEntityOfPage":{"@id":"https://producttally.com/ja/news/shopify-theme-template-translations/#webpage"},"author":{"@id":"https://producttally.com/about/#author"},"publisher":{"@id":"https://producttally.com/#organization"},"image":{"@type":"ImageObject","@id":"https://producttally.com/ja/news/shopify-theme-template-translations/#article-image","url":"https://producttally.com/assets/articles/shopify-theme-template-translations/cover.webp","contentUrl":"https://producttally.com/assets/articles/shopify-theme-template-translations/cover.webp","width":1600,"height":900,"caption":"同じスニーカーの英語、ドイツ語、日本語の商品カード"},"datePublished":"2026-12-18","dateModified":"2026-12-18","citation":["https://changelog.shopify.com/posts/keep-translations-when-duplicating-a-theme-template","https://help.shopify.com/en/manual/online-store/themes/theme-structure/templates","https://apps.shopify.com/translate-and-adapt"]},{"@type":"BreadcrumbList","@id":"https://producttally.com/ja/news/shopify-theme-template-translations/#breadcrumbs","itemListElement":[{"@type":"ListItem","position":1,"name":"ホーム","item":"https://producttally.com/ja/"},{"@type":"ListItem","position":2,"name":"SaaS製品ニュース","item":"https://producttally.com/ja/news/"},{"@type":"ListItem","position":3,"name":"Shopify、テーマのテンプレートを複製すると市場別の翻訳も引き継ぎ","item":"https://producttally.com/ja/news/shopify-theme-template-translations/"}]}]}</script>
+  <link rel="shortcut icon" href="/favicon.ico" type="image/x-icon">
+  <link rel="icon" href="/assets/producttally-icon.png" type="image/png" sizes="192x192">
+  <link rel="stylesheet" href="/assets/vendor/webawesome/styles/webawesome.css">
+  <link rel="stylesheet" href="/assets/style-24d4cc5a2a1e.css">
+  <noscript><style>.language-control .language-fallback { display: flex; }</style></noscript>
+
+  <script type="module" src="/assets/app.js"></script>
+  <script defer src="/assets/analytics.js" data-measurement-id="G-CKVBE9XLGY" data-site-origin="https://producttally.com" data-page-type="article" data-page-language="ja" data-article-id="shopify-theme-template-translations" data-product-id=""></script>
+</head>
+<body data-lang="ja" data-save-label="製品の保存" data-unsave-label="製品を保存しない" data-save-toast="候補リストに保存されました" data-unsave-toast="候補リストから削除されました" data-storage-error="お使いのブラウザではこの変更を保存できませんでした。">
+  <a class="skip-link" href="#main">コンテンツにスキップ</a>
+    <header class="site-header">
+      <div class="wrap header-inner">
+        <a class="brand" href="/ja/" aria-label="ProductTally" translate="no">
+    <img src="/assets/producttally-icon.png" alt="" width="38" height="38">
+    <span>Product<span class="brand-light">Tally</span></span>
+  </a>
+        <nav class="primary-nav" aria-label="プライマリナビゲーション">
+          <div class="primary-links"><a href="/ja/">ホーム</a><a href="/ja/products/">製品</a><a href="/ja/blog/">ブログ</a><a href="/ja/news/" aria-current="location">SaaS製品ニュース</a><a href="/ja/pricing/">成長支援</a></div>
+        </nav>
+        <div class="language-control">
+          <wa-dropdown data-locale placement="bottom-end" distance="8" size="s">
+            <wa-button slot="trigger" class="language-trigger" appearance="plain" with-caret>
+              <svg class="icon " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c-5 5-5 13 0 18M12 3c5 5 5 13 0 18"/></svg> <span class="visually-hidden">言語 <span translate="no">日本語</span></span>
+              <span class="language-label" aria-hidden="true" translate="no">日本語</span>
+            </wa-button>
+            <wa-dropdown-item href="/news/shopify-theme-template-translations/" lang="en" translate="no">
+      English
+    </wa-dropdown-item><wa-dropdown-item href="/es/news/shopify-theme-template-translations/" lang="es" translate="no">
+      Español
+    </wa-dropdown-item><wa-dropdown-item href="/ja/news/shopify-theme-template-translations/" lang="ja" translate="no" aria-current="page">
+      日本語
+      <span slot="details"><svg class="icon " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12 4 4L19 6"/></svg></span>
+    </wa-dropdown-item><wa-dropdown-item href="/zh/news/shopify-theme-template-translations/" lang="zh-CN" translate="no">
+      简体中文
+    </wa-dropdown-item>
+          </wa-dropdown>
+          <nav class="language-fallback" aria-label="言語"><a href="/news/shopify-theme-template-translations/" lang="en" hreflang="en" translate="no">English</a><a href="/es/news/shopify-theme-template-translations/" lang="es" hreflang="es" translate="no">Español</a><a href="/ja/news/shopify-theme-template-translations/" lang="ja" hreflang="ja" translate="no">日本語</a><a href="/zh/news/shopify-theme-template-translations/" lang="zh-CN" hreflang="zh-CN" translate="no">简体中文</a></nav>
+        </div>
+      </div>
+    </header>
+  <main id="main" tabindex="-1"><nav class="wrap breadcrumbs" aria-label="パンくずリスト">
+    <ol><li><a href="/ja/">ホーム</a></li><li><a href="/ja/news/">SaaS製品ニュース</a></li><li><span aria-current="page">Shopify、テーマのテンプレートを複製すると市場別の翻訳も引き継ぎ</span></li></ol>
+  </nav><article class="wrap detail guide-article guide-article-linear">
+    <header class="detail-header article-header">
+      <div class="article-intro">
+        <p class="eyebrow">SaaS製品ニュース · 2 最小読み取り</p>
+        <h1>Shopify、テーマのテンプレートを複製すると市場別の翻訳も引き継ぎ</h1>
+
+        <p class="byline">によって <a href="/ja/about/">Evan</a>
+          · 公開日 <time datetime="2026-12-18">2026/12/18</time>
+          · 更新日 <time datetime="2026-12-18">2026/12/18</time></p>
+        <p class="byline">提供元の発表日 <time datetime="2026-12-17">2026/12/17</time></p>
+        <div class="article-opening prose" id="quick-answer">
+    <p>Shopifyは2026年12月17日、テーマエディタで既存のテンプレートを基に新規作成すると、ストアに追加済みの全言語の翻訳を引き継ぐようになったと発表しました。市場ごとに調整した文言も対象で、手動翻訳と自動翻訳のどちらも元のステータスを維持します。</p>
+    <div class="article-intro-sources"><a data-source-citation="true" href="https://changelog.shopify.com/posts/keep-translations-when-duplicating-a-theme-template">Shopifyによる翻訳引き継ぎの発表</a></div>
+  </div>
+      </div>
+      <figure class="article-hero-media">
+    <div class="article-cover"><img class="article-image article-image-contain"
+    src="/assets/articles/shopify-theme-template-translations/cover.webp" srcset="/assets/articles/shopify-theme-template-translations/cover-small.webp 640w, /assets/articles/shopify-theme-template-translations/cover.webp 1600w" sizes="(max-width: 51rem) 100vw, 49rem"
+    width="1600" height="900" alt="同じスニーカーの英語、ドイツ語、日本語の商品カード"
+    loading="eager" decoding="async"></div>
+    <figcaption>Shopify Translate &amp; Adaptによる3言語の表示例。</figcaption>
+  </figure>
+    </header>
+    <div class="article-grid">
+
+      <div class="prose">
+
+        <section id="section-0">
+          <h2>予約販売する商品だけ別のテンプレートに</h2><p>元のテンプレートを直接変更すると、使用中の全ページに反映されます。1商品だけを予約販売にするなら、対応テーマの「テーマを編集」を開きます。ホームページのメニューから商品を選び、テンプレートを作成します。新しい名前を付け、英語画面の「Based on」で翻訳済みのテンプレートを指定して確定します。</p><ul class="article-section-sources"><li><a data-source-citation="true" href="https://help.shopify.com/en/manual/online-store/themes/theme-structure/templates">テーマエディタでのテンプレート作成方法</a></li><li><a data-source-citation="true" href="https://changelog.shopify.com/posts/keep-translations-when-duplicating-a-theme-template">Shopifyによる翻訳引き継ぎの発表</a></li></ul>
+        </section><section id="section-1">
+          <h2>発送日の変更で見直す箇所</h2><p>例えば「2日以内に発送」を「1月15日から順次発送」に書き換えると、該当する訳文には古くなったことを示す印が付きます。Translate &amp; Adaptで原文と市場別の訳文を並べ、発送日が合っているか確認しましょう。変更していない返品案内の訳文はそのまま使えます。</p><ul class="article-section-sources"><li><a data-source-citation="true" href="https://changelog.shopify.com/posts/keep-translations-when-duplicating-a-theme-template">Shopifyによる翻訳引き継ぎの発表</a></li><li><a data-source-citation="true" href="https://apps.shopify.com/translate-and-adapt">Shopify Translate &amp; Adaptの対訳画面</a></li></ul>
+        </section><figure class="article-figure article-figure-natural"><img src="/assets/articles/shopify-theme-template-translations/comparison.webp" width="1280" height="720"
+          alt="Shopifyの例では、英語の商品説明と日本語訳を並べて変更点を確認できます。" loading="lazy" decoding="async"><figcaption>Shopifyの例では、英語の商品説明と日本語訳を並べて変更点を確認できます。</figcaption></figure><section id="section-2">
+          <h2>制作担当者に確認しておくこと</h2><p>Shopify CLIやGitHub経由で新しいテンプレートを追加した場合は、翻訳を別途確認してください。テンプレート内のセクションやブロックだけを複製した場合も、今回の機能の対象外です。</p><ul class="article-section-sources"><li><a data-source-citation="true" href="https://changelog.shopify.com/posts/keep-translations-when-duplicating-a-theme-template">Shopifyによる翻訳引き継ぎの発表</a></li></ul>
+        </section>
+
+
+        <section class="article-resources"><h2>公式参考資料</h2>
+          <ul><li><cite><a data-source-citation="true" href="https://changelog.shopify.com/posts/keep-translations-when-duplicating-a-theme-template">Shopifyによる翻訳引き継ぎの発表</a></cite></li><li><cite><a data-source-citation="true" href="https://help.shopify.com/en/manual/online-store/themes/theme-structure/templates">テーマエディタでのテンプレート作成方法</a></cite></li><li><cite><a data-source-citation="true" href="https://apps.shopify.com/translate-and-adapt">Shopify Translate &amp; Adaptの対訳画面</a></cite></li></ul>
+        </section>
+        <nav class="article-sequence" aria-label="記事ナビゲーション">
+    <div class="article-sequence-items"><a class="article-sequence-card article-sequence-previous" rel="prev" href="/ja/news/jira-autumn-2026-agents-and-workflows/">
+    <span class="article-sequence-direction"><svg class="icon " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12h16M13 5l7 7-7 7"/></svg><span>前の記事</span></span>
+    <span class="article-sequence-title">Jira 2026年秋の更新：作業項目、エージェント、管理機能</span>
+  </a><a class="article-sequence-card article-sequence-next" rel="next" href="/ja/news/notion-custom-blocks-beta/">
+    <span class="article-sequence-direction"><span>次の記事</span><svg class="icon " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12h16M13 5l7 7-7 7"/></svg></span>
+    <span class="article-sequence-title">Notionがカスタムブロックのベータ版を公開、企画表に独自のビューを追加可能に</span>
+  </a></div>
+    <a class="article-sequence-back" href="/ja/news/"><svg class="icon " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12h16M13 5l7 7-7 7"/></svg><span>すべてのニュース</span></a>
+  </nav>
+      </div>
+    </div>
+  </article></main>
+  <footer class="site-footer">
+    <div class="wrap footer-inner">
+      <div><a class="brand" href="/ja/" aria-label="ProductTally" translate="no">
+    <img src="/assets/producttally-icon.png" alt="" width="38" height="38">
+    <span>Product<span class="brand-light">Tally</span></span>
+  </a><p>クリエイターと小規模チームの製品選びと成長を支援。</p>
+        <a class="footer-contact" data-contact-click="general" data-product-link-location="footer-contact" href="mailto:support@producttally.com">Evan にメールする</a>
+      </div>
+      <nav aria-label="フッターナビゲーション">
+        <a href="/ja/products/">製品</a>
+        <a href="/ja/blog/">ブログ</a>
+        <a href="/ja/news/">SaaS製品ニュース</a>
+        <a href="/ja/about/">プロジェクトについて</a>
+        <a href="/ja/pricing/">成長支援</a>
+        <a href="/ja/for-agents/">サイト情報</a>
+        <a href="/ja/privacy/">プライバシー</a>
+        <a href="/ja/disclaimer/">免責事項</a>
+      </nav>
+    </div>
+    <div class="wrap footer-bottom"><span>© 2026 ProductTally</span><span>独立系製品メディア · 編集 Evan</span></div>
+  </footer>
+  <wa-toast data-action-toast placement="bottom-end"></wa-toast>
+</body>
+</html>

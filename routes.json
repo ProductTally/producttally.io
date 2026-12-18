@@ -18,7 +18,7 @@
       "lang": "en",
       "route": "products",
       "url": "/products/",
-      "lastmod": "2026-12-15"
+      "lastmod": "2026-12-18"
     },
     {
       "lang": "en",
@@ -36,7 +36,7 @@
       "lang": "en",
       "route": "news",
       "url": "/news/",
-      "lastmod": "2026-12-15"
+      "lastmod": "2026-12-18"
     },
     {
       "lang": "en",
@@ -375,7 +375,7 @@
       "lang": "en",
       "route": "blog",
       "url": "/blog/",
-      "lastmod": "2026-12-15"
+      "lastmod": "2026-12-18"
     },
     {
       "lang": "en",
@@ -2119,6 +2119,18 @@
     },
     {
       "lang": "en",
+      "route": "news/shopify-theme-template-translations",
+      "url": "/news/shopify-theme-template-translations/",
+      "lastmod": "2026-12-18"
+    },
+    {
+      "lang": "en",
+      "route": "news/notion-custom-blocks-beta",
+      "url": "/news/notion-custom-blocks-beta/",
+      "lastmod": "2026-12-18"
+    },
+    {
+      "lang": "en",
       "route": "news/chatgpt-skydive-mac",
       "url": "/news/chatgpt-skydive-mac/",
       "lastmod": "2026-12-15"
@@ -2134,6 +2146,12 @@
       "route": "news/shopify-forms-customer-email-verification",
       "url": "/news/shopify-forms-customer-email-verification/",
       "lastmod": "2026-12-15"
+    },
+    {
+      "lang": "en",
+      "route": "news/gemini-live-background-tasks",
+      "url": "/news/gemini-live-background-tasks/",
+      "lastmod": "2026-12-18"
     },
     {
       "lang": "en",
@@ -2559,7 +2577,7 @@
       "lang": "zh",
       "route": "products",
       "url": "/zh/products/",
-      "lastmod": "2026-12-15"
+      "lastmod": "2026-12-18"
     },
     {
       "lang": "zh",
@@ -2577,7 +2595,7 @@
       "lang": "zh",
       "route": "news",
       "url": "/zh/news/",
-      "lastmod": "2026-12-15"
+      "lastmod": "2026-12-18"
     },
     {
       "lang": "zh",
@@ -2916,7 +2934,7 @@
       "lang": "zh",
       "route": "blog",
       "url": "/zh/blog/",
-      "lastmod": "2026-12-15"
+      "lastmod": "2026-12-18"
     },
     {
       "lang": "zh",
@@ -4660,6 +4678,18 @@
     },
     {
       "lang": "zh",
+      "route": "news/shopify-theme-template-translations",
+      "url": "/zh/news/shopify-theme-template-translations/",
+      "lastmod": "2026-12-18"
+    },
+    {
+      "lang": "zh",
+      "route": "news/notion-custom-blocks-beta",
+      "url": "/zh/news/notion-custom-blocks-beta/",
+      "lastmod": "2026-12-18"
+    },
+    {
+      "lang": "zh",
       "route": "news/chatgpt-skydive-mac",
       "url": "/zh/news/chatgpt-skydive-mac/",
       "lastmod": "2026-12-15"
@@ -4675,6 +4705,12 @@
       "route": "news/shopify-forms-customer-email-verification",
       "url": "/zh/news/shopify-forms-customer-email-verification/",
       "lastmod": "2026-12-15"
+    },
+    {
+      "lang": "zh",
+      "route": "news/gemini-live-background-tasks",
+      "url": "/zh/news/gemini-live-background-tasks/",
+      "lastmod": "2026-12-18"
     },
     {
       "lang": "zh",
@@ -5100,7 +5136,7 @@
       "lang": "es",
       "route": "products",
       "url": "/es/products/",
-      "lastmod": "2026-12-15"
+      "lastmod": "2026-12-18"
     },
     {
       "lang": "es",
@@ -5118,7 +5154,7 @@
       "lang": "es",
       "route": "news",
       "url": "/es/news/",
-      "lastmod": "2026-12-15"
+      "lastmod": "2026-12-18"
     },
     {
       "lang": "es",
@@ -5457,7 +5493,7 @@
       "lang": "es",
       "route": "blog",
       "url": "/es/blog/",
-      "lastmod": "2026-12-15"
+      "lastmod": "2026-12-18"
     },
     {
       "lang": "es",
@@ -7201,6 +7237,18 @@
     },
     {
       "lang": "es",
+      "route": "news/shopify-theme-template-translations",
+      "url": "/es/news/shopify-theme-template-translations/",
+      "lastmod": "2026-12-18"
+    },
+    {
+      "lang": "es",
+      "route": "news/notion-custom-blocks-beta",
+      "url": "/es/news/notion-custom-blocks-beta/",
+      "lastmod": "2026-12-18"
+    },
+    {
+      "lang": "es",
       "route": "news/chatgpt-skydive-mac",
       "url": "/es/news/chatgpt-skydive-mac/",
       "lastmod": "2026-12-15"
@@ -7216,6 +7264,12 @@
       "route": "news/shopify-forms-customer-email-verification",
       "url": "/es/news/shopify-forms-customer-email-verification/",
       "lastmod": "2026-12-15"
+    },
+    {
+      "lang": "es",
+      "route": "news/gemini-live-background-tasks",
+      "url": "/es/news/gemini-live-background-tasks/",
+      "lastmod": "2026-12-18"
     },
     {
       "lang": "es",
@@ -7641,7 +7695,7 @@
       "lang": "ja",
       "route": "products",
       "url": "/ja/products/",
-      "lastmod": "2026-12-15"
+      "lastmod": "2026-12-18"
     },
     {
       "lang": "ja",
@@ -7659,7 +7713,7 @@
       "lang": "ja",
       "route": "news",
       "url": "/ja/news/",
-      "lastmod": "2026-12-15"
+      "lastmod": "2026-12-18"
     },
     {
       "lang": "ja",
@@ -7998,7 +8052,7 @@
       "lang": "ja",
       "route": "blog",
       "url": "/ja/blog/",
-      "lastmod": "2026-12-15"
+      "lastmod": "2026-12-18"
     },
     {
       "lang": "ja",
@@ -9742,6 +9796,18 @@
     },
     {
       "lang": "ja",
+      "route": "news/shopify-theme-template-translations",
+      "url": "/ja/news/shopify-theme-template-translations/",
+      "lastmod": "2026-12-18"
+    },
+    {
+      "lang": "ja",
+      "route": "news/notion-custom-blocks-beta",
+      "url": "/ja/news/notion-custom-blocks-beta/",
+      "lastmod": "2026-12-18"
+    },
+    {
+      "lang": "ja",
       "route": "news/chatgpt-skydive-mac",
       "url": "/ja/news/chatgpt-skydive-mac/",
       "lastmod": "2026-12-15"
@@ -9757,6 +9823,12 @@
       "route": "news/shopify-forms-customer-email-verification",
       "url": "/ja/news/shopify-forms-customer-email-verification/",
       "lastmod": "2026-12-15"
+    },
+    {
+      "lang": "ja",
+      "route": "news/gemini-live-background-tasks",
+      "url": "/ja/news/gemini-live-background-tasks/",
+      "lastmod": "2026-12-18"
     },
     {
       "lang": "ja",
