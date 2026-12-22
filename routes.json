@@ -18,7 +18,7 @@
       "lang": "en",
       "route": "products",
       "url": "/products/",
-      "lastmod": "2026-12-18"
+      "lastmod": "2026-12-22"
     },
     {
       "lang": "en",
@@ -36,7 +36,7 @@
       "lang": "en",
       "route": "news",
       "url": "/news/",
-      "lastmod": "2026-12-18"
+      "lastmod": "2026-12-22"
     },
     {
       "lang": "en",
@@ -375,7 +375,7 @@
       "lang": "en",
       "route": "blog",
       "url": "/blog/",
-      "lastmod": "2026-12-18"
+      "lastmod": "2026-12-22"
     },
     {
       "lang": "en",
@@ -2119,6 +2119,24 @@
     },
     {
       "lang": "en",
+      "route": "news/claude-3d-builds",
+      "url": "/news/claude-3d-builds/",
+      "lastmod": "2026-12-22"
+    },
+    {
+      "lang": "en",
+      "route": "news/chatgpt-voice-live-video-screen-sharing",
+      "url": "/news/chatgpt-voice-live-video-screen-sharing/",
+      "lastmod": "2026-12-22"
+    },
+    {
+      "lang": "en",
+      "route": "news/google-vids-regional-voiceovers",
+      "url": "/news/google-vids-regional-voiceovers/",
+      "lastmod": "2026-12-22"
+    },
+    {
+      "lang": "en",
       "route": "news/shopify-theme-template-translations",
       "url": "/news/shopify-theme-template-translations/",
       "lastmod": "2026-12-18"
@@ -2577,7 +2595,7 @@
       "lang": "zh",
       "route": "products",
       "url": "/zh/products/",
-      "lastmod": "2026-12-18"
+      "lastmod": "2026-12-22"
     },
     {
       "lang": "zh",
@@ -2595,7 +2613,7 @@
       "lang": "zh",
       "route": "news",
       "url": "/zh/news/",
-      "lastmod": "2026-12-18"
+      "lastmod": "2026-12-22"
     },
     {
       "lang": "zh",
@@ -2934,7 +2952,7 @@
       "lang": "zh",
       "route": "blog",
       "url": "/zh/blog/",
-      "lastmod": "2026-12-18"
+      "lastmod": "2026-12-22"
     },
     {
       "lang": "zh",
@@ -4678,6 +4696,24 @@
     },
     {
       "lang": "zh",
+      "route": "news/claude-3d-builds",
+      "url": "/zh/news/claude-3d-builds/",
+      "lastmod": "2026-12-22"
+    },
+    {
+      "lang": "zh",
+      "route": "news/chatgpt-voice-live-video-screen-sharing",
+      "url": "/zh/news/chatgpt-voice-live-video-screen-sharing/",
+      "lastmod": "2026-12-22"
+    },
+    {
+      "lang": "zh",
+      "route": "news/google-vids-regional-voiceovers",
+      "url": "/zh/news/google-vids-regional-voiceovers/",
+      "lastmod": "2026-12-22"
+    },
+    {
+      "lang": "zh",
       "route": "news/shopify-theme-template-translations",
       "url": "/zh/news/shopify-theme-template-translations/",
       "lastmod": "2026-12-18"
@@ -5136,7 +5172,7 @@
       "lang": "es",
       "route": "products",
       "url": "/es/products/",
-      "lastmod": "2026-12-18"
+      "lastmod": "2026-12-22"
     },
     {
       "lang": "es",
@@ -5154,7 +5190,7 @@
       "lang": "es",
       "route": "news",
       "url": "/es/news/",
-      "lastmod": "2026-12-18"
+      "lastmod": "2026-12-22"
     },
     {
       "lang": "es",
@@ -5493,7 +5529,7 @@
       "lang": "es",
       "route": "blog",
       "url": "/es/blog/",
-      "lastmod": "2026-12-18"
+      "lastmod": "2026-12-22"
     },
     {
       "lang": "es",
@@ -7237,6 +7273,24 @@
     },
     {
       "lang": "es",
+      "route": "news/claude-3d-builds",
+      "url": "/es/news/claude-3d-builds/",
+      "lastmod": "2026-12-22"
+    },
+    {
+      "lang": "es",
+      "route": "news/chatgpt-voice-live-video-screen-sharing",
+      "url": "/es/news/chatgpt-voice-live-video-screen-sharing/",
+      "lastmod": "2026-12-22"
+    },
+    {
+      "lang": "es",
+      "route": "news/google-vids-regional-voiceovers",
+      "url": "/es/news/google-vids-regional-voiceovers/",
+      "lastmod": "2026-12-22"
+    },
+    {
+      "lang": "es",
       "route": "news/shopify-theme-template-translations",
       "url": "/es/news/shopify-theme-template-translations/",
       "lastmod": "2026-12-18"
@@ -7695,7 +7749,7 @@
       "lang": "ja",
       "route": "products",
       "url": "/ja/products/",
-      "lastmod": "2026-12-18"
+      "lastmod": "2026-12-22"
     },
     {
       "lang": "ja",
@@ -7713,7 +7767,7 @@
       "lang": "ja",
       "route": "news",
       "url": "/ja/news/",
-      "lastmod": "2026-12-18"
+      "lastmod": "2026-12-22"
     },
     {
       "lang": "ja",
@@ -8052,7 +8106,7 @@
       "lang": "ja",
       "route": "blog",
       "url": "/ja/blog/",
-      "lastmod": "2026-12-18"
+      "lastmod": "2026-12-22"
     },
     {
       "lang": "ja",
@@ -9793,6 +9847,24 @@
       "route": "blog/printful/printful-first-sample-order",
       "url": "/ja/blog/printful/printful-first-sample-order/",
       "lastmod": "2026-11-17"
+    },
+    {
+      "lang": "ja",
+      "route": "news/claude-3d-builds",
+      "url": "/ja/news/claude-3d-builds/",
+      "lastmod": "2026-12-22"
+    },
+    {
+      "lang": "ja",
+      "route": "news/chatgpt-voice-live-video-screen-sharing",
+      "url": "/ja/news/chatgpt-voice-live-video-screen-sharing/",
+      "lastmod": "2026-12-22"
+    },
+    {
+      "lang": "ja",
+      "route": "news/google-vids-regional-voiceovers",
+      "url": "/ja/news/google-vids-regional-voiceovers/",
+      "lastmod": "2026-12-22"
     },
     {
       "lang": "ja",

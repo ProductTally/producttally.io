@@ -1,0 +1,157 @@
+<!doctype html>
+<html lang="zh-CN" dir="ltr" class="wa-theme-default wa-palette-default wa-light">
+<head>
+  <meta charset="utf-8">
+
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Claude 3D Builds 建模后，怎么选 STL、3MF 和 STEP？ — ProductTally</title>
+  <meta name="description" content="给一块 LED 屏做外壳，先量哪几个尺寸？看懂 Claude 的拆解图，再按打印或交给设计师改图的需要选择导出格式。">
+  <meta name="theme-color" content="#FBF8F3">
+
+
+  <link rel="canonical" href="https://producttally.com/zh/news/claude-3d-builds/">
+  <link rel="alternate" hreflang="en" href="https://producttally.com/news/claude-3d-builds/">
+  <link rel="alternate" hreflang="zh-CN" href="https://producttally.com/zh/news/claude-3d-builds/">
+  <link rel="alternate" hreflang="es" href="https://producttally.com/es/news/claude-3d-builds/">
+  <link rel="alternate" hreflang="ja" href="https://producttally.com/ja/news/claude-3d-builds/">
+  <link rel="alternate" hreflang="x-default" href="https://producttally.com/news/claude-3d-builds/">
+  <meta property="og:type" content="article">
+  <meta property="og:site_name" content="ProductTally">
+  <meta property="og:title" content="Claude 3D Builds 建模后，怎么选 STL、3MF 和 STEP？ — ProductTally">
+  <meta property="og:description" content="给一块 LED 屏做外壳，先量哪几个尺寸？看懂 Claude 的拆解图，再按打印或交给设计师改图的需要选择导出格式。">
+  <meta property="og:url" content="https://producttally.com/zh/news/claude-3d-builds/">
+  <meta property="og:image" content="https://producttally.com/assets/social/articles/claude-3d-builds-zh.jpg">
+  <meta property="og:image:alt" content="Claude 3D Builds 建模后，怎么选 STL、3MF 和 STEP？ — ProductTally">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:type" content="image/jpeg">
+  <meta property="og:locale" content="zh_CN">
+  <meta property="og:locale:alternate" content="en_US">
+  <meta property="og:locale:alternate" content="es_ES">
+  <meta property="og:locale:alternate" content="ja_JP">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Claude 3D Builds 建模后，怎么选 STL、3MF 和 STEP？ — ProductTally">
+  <meta name="twitter:description" content="给一块 LED 屏做外壳，先量哪几个尺寸？看懂 Claude 的拆解图，再按打印或交给设计师改图的需要选择导出格式。">
+  <meta name="twitter:image" content="https://producttally.com/assets/social/articles/claude-3d-builds-zh.jpg">
+  <meta name="twitter:image:alt" content="Claude 3D Builds 建模后，怎么选 STL、3MF 和 STEP？ — ProductTally">
+  <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Organization","@id":"https://producttally.com/#organization","name":"ProductTally","url":"https://producttally.com/","logo":"https://producttally.com/assets/producttally-icon.png"},{"@type":"WebSite","@id":"https://producttally.com/#website","name":"ProductTally","url":"https://producttally.com/","inLanguage":["en","zh-CN","es","ja"],"publisher":{"@id":"https://producttally.com/#organization"}},{"@type":"WebPage","@id":"https://producttally.com/zh/news/claude-3d-builds/#webpage","name":"Claude 3D Builds 建模后，怎么选 STL、3MF 和 STEP？","description":"给一块 LED 屏做外壳，先量哪几个尺寸？看懂 Claude 的拆解图，再按打印或交给设计师改图的需要选择导出格式。","url":"https://producttally.com/zh/news/claude-3d-builds/","inLanguage":"zh-CN","isPartOf":{"@id":"https://producttally.com/#website"},"publisher":{"@id":"https://producttally.com/#organization"},"mainEntity":{"@id":"https://producttally.com/zh/news/claude-3d-builds/#article"},"primaryImageOfPage":{"@id":"https://producttally.com/zh/news/claude-3d-builds/#article-image"},"breadcrumb":{"@id":"https://producttally.com/zh/news/claude-3d-builds/#breadcrumbs"}},{"@type":"Person","@id":"https://producttally.com/about/#author","name":"Evan","url":"https://producttally.com/about/","worksFor":{"@id":"https://producttally.com/#organization"}},{"@type":"NewsArticle","@id":"https://producttally.com/zh/news/claude-3d-builds/#article","headline":"Claude 3D Builds 开放测试，从草图生成可打印的三维模型","description":"给一块 LED 屏做外壳，先量哪几个尺寸？看懂 Claude 的拆解图，再按打印或交给设计师改图的需要选择导出格式。","url":"https://producttally.com/zh/news/claude-3d-builds/","inLanguage":"zh-CN","mainEntityOfPage":{"@id":"https://producttally.com/zh/news/claude-3d-builds/#webpage"},"author":{"@id":"https://producttally.com/about/#author"},"publisher":{"@id":"https://producttally.com/#organization"},"image":{"@type":"ImageObject","@id":"https://producttally.com/zh/news/claude-3d-builds/#article-image","url":"https://producttally.com/assets/articles/claude-3d-builds/cover.webp","contentUrl":"https://producttally.com/assets/articles/claude-3d-builds/cover.webp","width":1600,"height":900,"caption":"Claude 3D 编辑器里带有齿轮和轮子的独角兽玩具"},"datePublished":"2026-12-22","dateModified":"2026-12-22","citation":["https://claude.com/changelog/design-3d-parts-in-claude","https://support.claude.com/en/articles/19151300-get-started-with-claude-3d-builds","https://claude.com/resources/articles/claude-3d-builds"]},{"@type":"BreadcrumbList","@id":"https://producttally.com/zh/news/claude-3d-builds/#breadcrumbs","itemListElement":[{"@type":"ListItem","position":1,"name":"首页","item":"https://producttally.com/zh/"},{"@type":"ListItem","position":2,"name":"SaaS 产品动态","item":"https://producttally.com/zh/news/"},{"@type":"ListItem","position":3,"name":"Claude 3D Builds 开放测试，从草图生成可打印的三维模型","item":"https://producttally.com/zh/news/claude-3d-builds/"}]}]}</script>
+  <link rel="shortcut icon" href="/favicon.ico" type="image/x-icon">
+  <link rel="icon" href="/assets/producttally-icon.png" type="image/png" sizes="192x192">
+  <link rel="stylesheet" href="/assets/vendor/webawesome/styles/webawesome.css">
+  <link rel="stylesheet" href="/assets/style-24d4cc5a2a1e.css">
+  <noscript><style>.language-control .language-fallback { display: flex; }</style></noscript>
+
+  <script type="module" src="/assets/app.js"></script>
+  <script defer src="/assets/analytics.js" data-measurement-id="G-CKVBE9XLGY" data-site-origin="https://producttally.com" data-page-type="article" data-page-language="zh" data-article-id="claude-3d-builds" data-product-id=""></script>
+</head>
+<body data-lang="zh" data-save-label="收藏产品" data-unsave-label="取消收藏" data-save-toast="已加入收藏" data-unsave-toast="已取消收藏" data-storage-error="浏览器无法保存这次更改。">
+  <a class="skip-link" href="#main">跳到正文</a>
+    <header class="site-header">
+      <div class="wrap header-inner">
+        <a class="brand" href="/zh/" aria-label="ProductTally" translate="no">
+    <img src="/assets/producttally-icon.png" alt="" width="38" height="38">
+    <span>Product<span class="brand-light">Tally</span></span>
+  </a>
+        <nav class="primary-nav" aria-label="主导航">
+          <div class="primary-links"><a href="/zh/">首页</a><a href="/zh/products/">产品广场</a><a href="/zh/blog/">博客</a><a href="/zh/news/" aria-current="location">SaaS 产品动态</a><a href="/zh/pricing/">增长服务</a></div>
+        </nav>
+        <div class="language-control">
+          <wa-dropdown data-locale placement="bottom-end" distance="8" size="s">
+            <wa-button slot="trigger" class="language-trigger" appearance="plain" with-caret>
+              <svg class="icon " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c-5 5-5 13 0 18M12 3c5 5 5 13 0 18"/></svg> <span class="visually-hidden">语言 <span translate="no">简体中文</span></span>
+              <span class="language-label" aria-hidden="true" translate="no">简体中文</span>
+            </wa-button>
+            <wa-dropdown-item href="/news/claude-3d-builds/" lang="en" translate="no">
+      English
+    </wa-dropdown-item><wa-dropdown-item href="/es/news/claude-3d-builds/" lang="es" translate="no">
+      Español
+    </wa-dropdown-item><wa-dropdown-item href="/ja/news/claude-3d-builds/" lang="ja" translate="no">
+      日本語
+    </wa-dropdown-item><wa-dropdown-item href="/zh/news/claude-3d-builds/" lang="zh-CN" translate="no" aria-current="page">
+      简体中文
+      <span slot="details"><svg class="icon " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12 4 4L19 6"/></svg></span>
+    </wa-dropdown-item>
+          </wa-dropdown>
+          <nav class="language-fallback" aria-label="语言"><a href="/news/claude-3d-builds/" lang="en" hreflang="en" translate="no">English</a><a href="/es/news/claude-3d-builds/" lang="es" hreflang="es" translate="no">Español</a><a href="/ja/news/claude-3d-builds/" lang="ja" hreflang="ja" translate="no">日本語</a><a href="/zh/news/claude-3d-builds/" lang="zh-CN" hreflang="zh-CN" translate="no">简体中文</a></nav>
+        </div>
+      </div>
+    </header>
+  <main id="main" tabindex="-1"><nav class="wrap breadcrumbs" aria-label="当前位置">
+    <ol><li><a href="/zh/">首页</a></li><li><a href="/zh/news/">SaaS 产品动态</a></li><li><span aria-current="page">Claude 3D Builds 开放测试，从草图生成可打印的三维模型</span></li></ol>
+  </nav><article class="wrap detail guide-article guide-article-linear">
+    <header class="detail-header article-header">
+      <div class="article-intro">
+        <p class="eyebrow">SaaS 产品资讯 · 2 分钟阅读</p>
+        <h1>Claude 3D Builds 开放测试，从草图生成可打印的三维模型</h1>
+
+        <p class="byline">作者 <a href="/zh/about/">Evan</a>
+          · 发布于 <time datetime="2026-12-22">2026年12月22日</time>
+          · 更新于 <time datetime="2026-12-22">2026年12月22日</time></p>
+        <p class="byline">厂商公告 <time datetime="2026-12-21">2026年12月21日</time></p>
+        <div class="article-opening prose" id="quick-answer">
+    <p>Anthropic 于 2026 年 12 月 21 日向 Pro、Max 和 Ultra 用户开放 Claude 3D Builds 测试版。在对话中描述物件、附上草图和尺寸，就能得到可调整的三维模型。准备打印可以导出 STL 或 3MF，想在其他 CAD 软件里接着改，可以选 STEP。</p>
+    <div class="article-intro-sources"><a data-source-citation="true" href="https://claude.com/changelog/design-3d-parts-in-claude">Anthropic 发布 Claude 3D Builds 测试版</a> · <a data-source-citation="true" href="https://support.claude.com/en/articles/19151300-get-started-with-claude-3d-builds">Claude 帮助中心的建模、测试与导出说明</a></div>
+  </div>
+      </div>
+      <figure class="article-hero-media">
+    <div class="article-cover"><img class="article-image article-image-contain"
+    src="/assets/articles/claude-3d-builds/cover.webp" srcset="/assets/articles/claude-3d-builds/cover-small.webp 640w, /assets/articles/claude-3d-builds/cover.webp 1600w" sizes="(max-width: 51rem) 100vw, 49rem"
+    width="1600" height="900" alt="Claude 3D 编辑器里带有齿轮和轮子的独角兽玩具"
+    loading="eager" decoding="async"></div>
+    <figcaption>Anthropic 在 Claude 3D Builds 英文界面中展示的玩具设计。</figcaption>
+  </figure>
+    </header>
+    <div class="article-grid">
+
+      <div class="prose">
+
+        <section id="section-0">
+          <h2>做一个外壳，先量插头能不能穿过去</h2><p>Anthropic 用壁挂式 LED 屏外壳演示了零件怎样装在一起。假设你也要给工作室的屏幕做外壳，除了屏幕长宽和厚度，再量一下插头最宽的地方。把这些尺寸、出线方向和制作方式写进消息，明确请 Claude 用 3D Builds 建模。若无法开始，在 Settings 的 Capabilities 里检查是否已允许执行云端代码和创建文件。</p><ul class="article-section-sources"><li><a data-source-citation="true" href="https://claude.com/resources/articles/claude-3d-builds">Anthropic 的 LED 屏外壳设计示例</a></li><li><a data-source-citation="true" href="https://support.claude.com/en/articles/19151300-get-started-with-claude-3d-builds">Claude 帮助中心的建模、测试与导出说明</a></li></ul>
+        </section><figure class="article-figure article-figure-natural"><img src="/assets/articles/claude-3d-builds/led-case.webp" width="1920" height="1652"
+          alt="Anthropic 的英文示例展示了 LED 屏外壳的装配效果、零件拆解图和受力模拟。" loading="lazy" decoding="async"><figcaption>Anthropic 的英文示例展示了 LED 屏外壳的装配效果、零件拆解图和受力模拟。</figcaption></figure><section id="section-1">
+          <h2>看清内部，再改一个尺寸</h2><p>在模型里用 Explode 拆开零件，或用 Section 查看截面。比如背板挡住插头，可以用 Change 圈出开口，说明要往哪边移。要精确调整宽度，在 Parts 里选中零件输入数值，再用 Measure 复核。应力测试一次只估算一个零件，接合处和突然的撞击都不在模拟范围内，承重设计仍需专业复核和实物测试。</p><ul class="article-section-sources"><li><a data-source-citation="true" href="https://support.claude.com/en/articles/19151300-get-started-with-claude-3d-builds">Claude 帮助中心的建模、测试与导出说明</a></li><li><a data-source-citation="true" href="https://claude.com/resources/articles/claude-3d-builds">Anthropic 的 LED 屏外壳设计示例</a></li></ul>
+        </section><section id="section-2">
+          <h2>交给打印店还是交给设计师？</h2><p>从 Share 进入 Export。打印店只需要形状时选 STL，需要一并传递颜色和打印设置时选 3MF。设计师若要用 CAD 继续调整，STEP 会保留几何形状，但不会带上建模步骤。扫描件等网格模型无法导出为 STEP，交付前先问清对方需要什么文件。</p><ul class="article-section-sources"><li><a data-source-citation="true" href="https://support.claude.com/en/articles/19151300-get-started-with-claude-3d-builds">Claude 帮助中心的建模、测试与导出说明</a></li></ul>
+        </section>
+
+
+        <section class="article-resources"><h2>官方参考资料</h2>
+          <ul><li><cite><a data-source-citation="true" href="https://claude.com/changelog/design-3d-parts-in-claude">Anthropic 发布 Claude 3D Builds 测试版</a></cite></li><li><cite><a data-source-citation="true" href="https://support.claude.com/en/articles/19151300-get-started-with-claude-3d-builds">Claude 帮助中心的建模、测试与导出说明</a></cite></li><li><cite><a data-source-citation="true" href="https://claude.com/resources/articles/claude-3d-builds">Anthropic 的 LED 屏外壳设计示例</a></cite></li></ul>
+        </section>
+        <nav class="article-sequence" aria-label="文章导航">
+    <div class="article-sequence-items"><a class="article-sequence-card article-sequence-previous" rel="prev" href="/zh/news/jira-autumn-2026-agents-and-workflows/">
+    <span class="article-sequence-direction"><svg class="icon " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12h16M13 5l7 7-7 7"/></svg><span>上一篇文章</span></span>
+    <span class="article-sequence-title">Jira 2026 秋季更新：工作项、智能体与管理员控制</span>
+  </a><a class="article-sequence-card article-sequence-next" rel="next" href="/zh/news/chatgpt-voice-live-video-screen-sharing/">
+    <span class="article-sequence-direction"><span>下一篇文章</span><svg class="icon " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12h16M13 5l7 7-7 7"/></svg></span>
+    <span class="article-sequence-title">ChatGPT 语音升级，手机上可以边聊边共享屏幕或相机画面</span>
+  </a></div>
+    <a class="article-sequence-back" href="/zh/news/"><svg class="icon " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12h16M13 5l7 7-7 7"/></svg><span>全部动态</span></a>
+  </nav>
+      </div>
+    </div>
+  </article></main>
+  <footer class="site-footer">
+    <div class="wrap footer-inner">
+      <div><a class="brand" href="/zh/" aria-label="ProductTally" translate="no">
+    <img src="/assets/producttally-icon.png" alt="" width="38" height="38">
+    <span>Product<span class="brand-light">Tally</span></span>
+  </a><p>为创作者和小团队提供产品发现与增长支持。</p>
+        <a class="footer-contact" data-contact-click="general" data-product-link-location="footer-contact" href="mailto:support@producttally.com">邮件联系 Evan</a>
+      </div>
+      <nav aria-label="页脚导航">
+        <a href="/zh/products/">产品广场</a>
+        <a href="/zh/blog/">博客</a>
+        <a href="/zh/news/">SaaS 产品动态</a>
+        <a href="/zh/about/">关于这个项目</a>
+        <a href="/zh/pricing/">增长服务</a>
+        <a href="/zh/for-agents/">站点资料</a>
+        <a href="/zh/privacy/">隐私说明</a>
+        <a href="/zh/disclaimer/">免责声明</a>
+      </nav>
+    </div>
+    <div class="wrap footer-bottom"><span>© 2026 ProductTally</span><span>独立产品刊物 · Evan 编辑</span></div>
+  </footer>
+  <wa-toast data-action-toast placement="bottom-end"></wa-toast>
+</body>
+</html>
