@@ -1,0 +1,170 @@
+<!doctype html>
+<html lang="es" dir="ltr" class="wa-theme-default wa-palette-default wa-light">
+<head>
+  <meta charset="utf-8">
+
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Combinar archivos CSV con Power Query — ProductTally</title>
+  <meta name="description" content="Reúne 12 archivos mensuales en Power BI Desktop, excluye el resumen anual y localiza el CSV de cada pedido con la columna Source.Name.">
+  <meta name="theme-color" content="#FBF8F3">
+
+
+  <link rel="canonical" href="https://producttally.com/es/blog/udemy/power-query-combine-monthly-csv-folder/">
+  <link rel="alternate" hreflang="en" href="https://producttally.com/blog/udemy/power-query-combine-monthly-csv-folder/">
+  <link rel="alternate" hreflang="zh-CN" href="https://producttally.com/zh/blog/udemy/power-query-combine-monthly-csv-folder/">
+  <link rel="alternate" hreflang="es" href="https://producttally.com/es/blog/udemy/power-query-combine-monthly-csv-folder/">
+  <link rel="alternate" hreflang="ja" href="https://producttally.com/ja/blog/udemy/power-query-combine-monthly-csv-folder/">
+  <link rel="alternate" hreflang="x-default" href="https://producttally.com/blog/udemy/power-query-combine-monthly-csv-folder/">
+  <meta property="og:type" content="article">
+  <meta property="og:site_name" content="ProductTally">
+  <meta property="og:title" content="Combinar archivos CSV con Power Query — ProductTally">
+  <meta property="og:description" content="Reúne 12 archivos mensuales en Power BI Desktop, excluye el resumen anual y localiza el CSV de cada pedido con la columna Source.Name.">
+  <meta property="og:url" content="https://producttally.com/es/blog/udemy/power-query-combine-monthly-csv-folder/">
+  <meta property="og:image" content="https://producttally.com/assets/social/articles/power-query-combine-monthly-csv-folder-es.jpg">
+  <meta property="og:image:alt" content="Combinar archivos CSV con Power Query — ProductTally">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:type" content="image/jpeg">
+  <meta property="og:locale" content="es_ES">
+  <meta property="og:locale:alternate" content="en_US">
+  <meta property="og:locale:alternate" content="zh_CN">
+  <meta property="og:locale:alternate" content="ja_JP">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Combinar archivos CSV con Power Query — ProductTally">
+  <meta name="twitter:description" content="Reúne 12 archivos mensuales en Power BI Desktop, excluye el resumen anual y localiza el CSV de cada pedido con la columna Source.Name.">
+  <meta name="twitter:image" content="https://producttally.com/assets/social/articles/power-query-combine-monthly-csv-folder-es.jpg">
+  <meta name="twitter:image:alt" content="Combinar archivos CSV con Power Query — ProductTally">
+  <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Organization","@id":"https://producttally.com/#organization","name":"ProductTally","url":"https://producttally.com/","logo":"https://producttally.com/assets/producttally-icon.png"},{"@type":"WebSite","@id":"https://producttally.com/#website","name":"ProductTally","url":"https://producttally.com/","inLanguage":["en","zh-CN","es","ja"],"publisher":{"@id":"https://producttally.com/#organization"}},{"@type":"WebPage","@id":"https://producttally.com/es/blog/udemy/power-query-combine-monthly-csv-folder/#webpage","name":"Combinar archivos CSV con Power Query","description":"Reúne 12 archivos mensuales en Power BI Desktop, excluye el resumen anual y localiza el CSV de cada pedido con la columna Source.Name.","url":"https://producttally.com/es/blog/udemy/power-query-combine-monthly-csv-folder/","inLanguage":"es","isPartOf":{"@id":"https://producttally.com/#website"},"publisher":{"@id":"https://producttally.com/#organization"},"mainEntity":{"@id":"https://producttally.com/es/blog/udemy/power-query-combine-monthly-csv-folder/#article"},"primaryImageOfPage":{"@id":"https://producttally.com/es/blog/udemy/power-query-combine-monthly-csv-folder/#article-image"},"breadcrumb":{"@id":"https://producttally.com/es/blog/udemy/power-query-combine-monthly-csv-folder/#breadcrumbs"}},{"@type":"Person","@id":"https://producttally.com/about/#author","name":"Evan","url":"https://producttally.com/about/","worksFor":{"@id":"https://producttally.com/#organization"}},{"@type":"Article","@id":"https://producttally.com/es/blog/udemy/power-query-combine-monthly-csv-folder/#article","headline":"Combinar archivos CSV con Power Query","description":"Reúne 12 archivos mensuales en Power BI Desktop, excluye el resumen anual y localiza el CSV de cada pedido con la columna Source.Name.","url":"https://producttally.com/es/blog/udemy/power-query-combine-monthly-csv-folder/","inLanguage":"es","mainEntityOfPage":{"@id":"https://producttally.com/es/blog/udemy/power-query-combine-monthly-csv-folder/#webpage"},"author":{"@id":"https://producttally.com/about/#author"},"publisher":{"@id":"https://producttally.com/#organization"},"image":{"@type":"ImageObject","@id":"https://producttally.com/es/blog/udemy/power-query-combine-monthly-csv-folder/#article-image","url":"https://producttally.com/assets/articles/power-query-combine-monthly-csv-folder/cover.webp","contentUrl":"https://producttally.com/assets/articles/power-query-combine-monthly-csv-folder/cover.webp","width":1200,"height":675,"caption":"Carpeta con doce archivos de pedidos mensuales"},"about":[{"@id":"https://producttally.com/products/udemy/#software"}],"datePublished":"2026-12-26","dateModified":"2026-12-26","citation":["https://www.udemy.com/course/70-778-analyzing-and-visualizing-data-with-power-bi/","https://learn.microsoft.com/en-us/power-query/combine-files-overview","https://learn.microsoft.com/en-us/power-query/combine-files-csv"]},{"@type":"SoftwareApplication","@id":"https://producttally.com/products/udemy/#software","name":"Udemy","url":"https://www.udemy.com/"},{"@type":"BreadcrumbList","@id":"https://producttally.com/es/blog/udemy/power-query-combine-monthly-csv-folder/#breadcrumbs","itemListElement":[{"@type":"ListItem","position":1,"name":"Inicio","item":"https://producttally.com/es/"},{"@type":"ListItem","position":2,"name":"Guías de uso y selección de software","item":"https://producttally.com/es/blog/"},{"@type":"ListItem","position":3,"name":"Udemy","item":"https://producttally.com/es/products/udemy/"},{"@type":"ListItem","position":4,"name":"Cómo combinar archivos CSV de una carpeta con Power Query","item":"https://producttally.com/es/blog/udemy/power-query-combine-monthly-csv-folder/"}]}]}</script>
+  <link rel="shortcut icon" href="/favicon.ico" type="image/x-icon">
+  <link rel="icon" href="/assets/producttally-icon.png" type="image/png" sizes="192x192">
+  <link rel="stylesheet" href="/assets/vendor/webawesome/styles/webawesome.css">
+  <link rel="stylesheet" href="/assets/style-24d4cc5a2a1e.css">
+  <noscript><style>.language-control .language-fallback { display: flex; }</style></noscript>
+
+  <script type="module" src="/assets/app.js"></script>
+  <script defer src="/assets/analytics.js" data-measurement-id="G-CKVBE9XLGY" data-site-origin="https://producttally.com" data-page-type="article" data-page-language="es" data-article-id="power-query-combine-monthly-csv-folder" data-product-id="udemy"></script>
+</head>
+<body data-lang="es" data-save-label="Guardar producto" data-unsave-label="Quitar de guardados" data-save-toast="Añadido a la selección" data-unsave-toast="Eliminado de la selección" data-storage-error="Tu navegador no pudo guardar el cambio.">
+  <a class="skip-link" href="#main">Saltar al contenido</a>
+    <header class="site-header">
+      <div class="wrap header-inner">
+        <a class="brand" href="/es/" aria-label="ProductTally" translate="no">
+    <img src="/assets/producttally-icon.png" alt="" width="38" height="38">
+    <span>Product<span class="brand-light">Tally</span></span>
+  </a>
+        <nav class="primary-nav" aria-label="Navegación principal">
+          <div class="primary-links"><a href="/es/">Inicio</a><a href="/es/products/">Productos</a><a href="/es/blog/" aria-current="location">Blog</a><a href="/es/news/">Novedades SaaS</a><a href="/es/pricing/">Servicios</a></div>
+        </nav>
+        <div class="language-control">
+          <wa-dropdown data-locale placement="bottom-end" distance="8" size="s">
+            <wa-button slot="trigger" class="language-trigger" appearance="plain" with-caret>
+              <svg class="icon " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c-5 5-5 13 0 18M12 3c5 5 5 13 0 18"/></svg> <span class="visually-hidden">Idioma <span translate="no">Español</span></span>
+              <span class="language-label" aria-hidden="true" translate="no">Español</span>
+            </wa-button>
+            <wa-dropdown-item href="/blog/udemy/power-query-combine-monthly-csv-folder/" lang="en" translate="no">
+      English
+    </wa-dropdown-item><wa-dropdown-item href="/es/blog/udemy/power-query-combine-monthly-csv-folder/" lang="es" translate="no" aria-current="page">
+      Español
+      <span slot="details"><svg class="icon " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12 4 4L19 6"/></svg></span>
+    </wa-dropdown-item><wa-dropdown-item href="/ja/blog/udemy/power-query-combine-monthly-csv-folder/" lang="ja" translate="no">
+      日本語
+    </wa-dropdown-item><wa-dropdown-item href="/zh/blog/udemy/power-query-combine-monthly-csv-folder/" lang="zh-CN" translate="no">
+      简体中文
+    </wa-dropdown-item>
+          </wa-dropdown>
+          <nav class="language-fallback" aria-label="Idioma"><a href="/blog/udemy/power-query-combine-monthly-csv-folder/" lang="en" hreflang="en" translate="no">English</a><a href="/es/blog/udemy/power-query-combine-monthly-csv-folder/" lang="es" hreflang="es" translate="no">Español</a><a href="/ja/blog/udemy/power-query-combine-monthly-csv-folder/" lang="ja" hreflang="ja" translate="no">日本語</a><a href="/zh/blog/udemy/power-query-combine-monthly-csv-folder/" lang="zh-CN" hreflang="zh-CN" translate="no">简体中文</a></nav>
+        </div>
+      </div>
+    </header>
+  <main id="main" tabindex="-1"><nav class="wrap breadcrumbs" aria-label="Ruta de navegación">
+    <ol><li><a href="/es/">Inicio</a></li><li><a href="/es/blog/">Guías de uso y selección de software</a></li><li><a href="/es/products/udemy/">Udemy</a></li><li><span aria-current="page">Cómo combinar archivos CSV de una carpeta con Power Query</span></li></ol>
+  </nav><article class="wrap detail guide-article guide-article-linear">
+    <header class="detail-header article-header">
+      <div class="article-intro">
+        <p class="eyebrow">Aprendizaje en línea · 3 min de lectura</p>
+        <h1>Udemy: Cómo combinar archivos CSV de una carpeta con Power Query</h1>
+        <p class="lead">Reúne 12 archivos mensuales en Power BI Desktop, excluye el resumen anual y localiza el CSV de cada pedido con la columna Source.Name.</p>
+        <p class="byline">Por <a href="/es/about/">Evan</a>
+          · Publicado <time datetime="2026-12-26">26 dic 2026</time>
+          · Actualizado <time datetime="2026-12-26">26 dic 2026</time></p>
+
+
+      </div>
+      <figure class="article-hero-media">
+    <div class="article-cover"><img class="article-image"
+    src="/assets/articles/power-query-combine-monthly-csv-folder/cover.webp" srcset="/assets/articles/power-query-combine-monthly-csv-folder/cover-small.webp 640w, /assets/articles/power-query-combine-monthly-csv-folder/cover.webp 1200w" sizes="(max-width: 51rem) 100vw, 49rem"
+    width="1200" height="675" alt="Carpeta con doce archivos de pedidos mensuales"
+    loading="eager" decoding="async"></div>
+
+  </figure>
+    </header>
+    <div class="article-grid">
+
+      <div class="prose">
+        <div class="article-opening" id="quick-answer">
+    <p>Si la carpeta contiene 12 CSV mensuales y un resumen anual, deja el resumen fuera de la importación. En Power BI Desktop, usa el conector Carpeta y elige Transformar datos (Transform data). Filtra la lista en Power Query antes de combinar los CSV y conserva la columna Source.Name para localizar el archivo de cada pedido.</p>
+    <p class="affiliate-disclosure">ProductTally puede recibir una comisión si compras a través de estos enlaces.</p><div class="article-intro-sources"><a data-source-citation="true" href="https://learn.microsoft.com/en-us/power-query/combine-files-overview">Guía de Microsoft para combinar archivos</a> · <a data-source-citation="true" href="https://learn.microsoft.com/en-us/power-query/combine-files-csv">Ejemplo de CSV de Microsoft</a></div>
+    <p><a class="text-link" data-product-link-location="article-intro" href="/es/products/udemy/">Udemy · Ver detalles del producto <svg class="icon " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12h16M13 5l7 7-7 7"/></svg></a></p>
+  </div>
+        <section id="section-0">
+          <h2>Por qué el filtro .csv todavía deja 13 archivos</h2><p>Imagina que una tienda exporta un archivo al mes, desde orders-01.csv hasta orders-12.csv. Cada pedido ocupa una fila con las columnas OrderID y Amount. El equipo de contabilidad también guarda el total del año en annual.csv. Si sumas ese importe a los pedidos mensuales, contarás las ventas dos veces.</p><p>En la vista previa de la carpeta, elige Transformar datos. Filtra por Folder Path para seleccionar la carpeta y por Extension para conservar los archivos .csv. En Name, selecciona solo los 12 nombres mensuales. Comprueba que cada mes aparezca una sola vez y que los archivos compartan las mismas columnas y estructura.</p><ul class="article-section-sources"><li><a data-source-citation="true" href="https://learn.microsoft.com/en-us/power-query/combine-files-overview">Guía de Microsoft para combinar archivos</a></li></ul>
+        </section><figure class="article-figure article-figure-natural"><img src="/assets/articles/power-query-combine-monthly-csv-folder/detail.webp" width="1200" height="675"
+          alt="Ilustración. La columna de origen permite localizar el pedido T-318 en el archivo de marzo." loading="lazy" decoding="async"><figcaption>Ilustración. La columna de origen permite localizar el pedido T-318 en el archivo de marzo.</figcaption></figure><section id="section-1">
+          <h2>Revisa la primera fila del archivo de ejemplo</h2><p>Pulsa el icono Combinar archivos (Combine files) en el encabezado de Content. De forma predeterminada, Power Query toma como ejemplo el primer archivo de la lista. Revisa el delimitador y la vista previa. En este ejercicio, OrderID y Amount deben aparecer en columnas separadas con el primer pedido justo debajo. Si la vista previa es correcta, confirma la importación.</p><ul class="article-section-sources"><li><a data-source-citation="true" href="https://learn.microsoft.com/en-us/power-query/combine-files-overview">Guía de Microsoft para combinar archivos</a></li><li><a data-source-citation="true" href="https://learn.microsoft.com/en-us/power-query/combine-files-csv">Ejemplo de CSV de Microsoft</a></li></ul><p>Los CSV de ejemplo de Microsoft tienen cuatro filas introductorias antes de los nombres de columna. El tutorial las elimina en la consulta Transform Sample file y usa la fila siguiente como encabezado. Power Query aplica esos pasos a cada archivo. Si tus encabezados ya están en la primera fila, omite la eliminación.</p><ul class="article-section-sources"><li><a data-source-citation="true" href="https://learn.microsoft.com/en-us/power-query/combine-files-csv">Ejemplo de CSV de Microsoft</a></li></ul>
+        </section><section id="section-2">
+          <h2>Busca un pedido en el archivo de marzo</h2><p>Conserva la columna Source.Name en la tabla combinada. Abre el filtro y comprueba que figuren los 12 archivos. Si la lista está incompleta, pulsa Cargar más (Load more). Verifica que no aparezca annual.csv.</p><ul class="article-section-sources"><li><a data-source-citation="true" href="https://learn.microsoft.com/en-us/power-query/combine-files-csv">Ejemplo de CSV de Microsoft</a></li></ul><div class="article-table"><table>
+    <caption>Tres pedidos de ejemplo con importes en euros</caption>
+    <thead><tr><th scope="col">Source.Name</th><th scope="col">OrderID</th><th scope="col">Amount</th></tr></thead>
+    <tbody><tr><th scope="row">orders-02.csv</th><td>T-214</td><td>36</td></tr><tr><th scope="row">orders-03.csv</th><td>T-318</td><td>48</td></tr><tr><th scope="row">orders-04.csv</th><td>T-407</td><td>72</td></tr></tbody>
+  </table></div><p>Busca el pedido T-318 en orders-03.csv y comprueba si su importe coincide con el 48 de la tabla. Para revisar el año entero, agrupa las filas por Source.Name y compara el número de pedidos y el importe total de cada mes con su archivo original. Usa annual.csv por separado para comprobar el total anual.</p><p>El curso de Power BI para PL-300 de Udemy incluye la combinación de varios archivos de una carpeta. Para practicar, añade una copia del CSV de marzo a tu carpeta de prueba y comprueba si el filtro por nombre mantiene intacto el total de marzo.</p><ul class="article-section-sources"><li><a data-source-citation="true" href="https://trk.udemy.com/c/8189052/3193860/39854?u=https%3A%2F%2Fwww.udemy.com%2Fcourse%2F70-778-analyzing-and-visualizing-data-with-power-bi%2F" data-affiliate-click="udemy" data-affiliate-link-type="citation" target="_blank" rel="noopener">Temario de PL-300 en Udemy</a></li></ul>
+        </section>
+        <section class="article-next" aria-label="Ver el curso de Power BI">
+          <p class="affiliate-disclosure">ProductTally puede recibir una comisión si compras a través de estos enlaces.</p>
+          <div class="article-next-links"><a class="action" href="https://trk.udemy.com/c/8189052/3193860/39854?u=https%3A%2F%2Fwww.udemy.com%2Fcourse%2F70-778-analyzing-and-visualizing-data-with-power-bi%2F" data-product-destination="udemy" data-affiliate-click="udemy" data-affiliate-link-type="deep_link" target="_blank" rel="noopener">
+    <span>Udemy · Ver el curso de Power BI</span> <svg class="icon " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M6 7h11v11"/></svg>
+  </a><a class="text-link" data-product-link-location="article-footer" href="/es/products/udemy/">Ver detalles del producto</a></div>
+        </section>
+        <section class="article-resources" aria-labelledby="related-guides">
+          <h2 id="related-guides">Guías relacionadas</h2>
+          <ul><li><a href="/es/blog/udemy/personal-plan-expiry-progress-certificates/">¿Qué pasa con tus certificados al vencer el Plan Personal de Udemy?</a></li><li><a href="/es/blog/udemy/premiere-pro-interview-b-roll-keep-audio/">Cómo poner planos de recurso en Premiere Pro sin perder la voz</a></li><li><a href="/es/blog/udemy/excel-pivot-table-monthly-sales-share/">Ventas y porcentaje mensual en una tabla dinámica de Excel</a></li><li><a href="/es/blog/udemy/ga4-landing-page-session-source/">¿Qué artículos atraen visitas? Lee las páginas de destino en GA4</a></li></ul>
+        </section>
+        <section class="article-resources"><h2>Referencias oficiales</h2>
+          <p class="affiliate-disclosure">ProductTally puede recibir una comisión si compras a través de estos enlaces.</p><ul><li><cite><a data-source-citation="true" href="https://trk.udemy.com/c/8189052/3193860/39854?u=https%3A%2F%2Fwww.udemy.com%2Fcourse%2F70-778-analyzing-and-visualizing-data-with-power-bi%2F" data-affiliate-click="udemy" data-affiliate-link-type="citation" target="_blank" rel="noopener">Temario de PL-300 en Udemy</a></cite></li><li><cite><a data-source-citation="true" href="https://learn.microsoft.com/en-us/power-query/combine-files-overview">Guía de Microsoft para combinar archivos</a></cite></li><li><cite><a data-source-citation="true" href="https://learn.microsoft.com/en-us/power-query/combine-files-csv">Ejemplo de CSV de Microsoft</a></cite></li></ul>
+        </section>
+        <nav class="article-sequence" aria-label="Navegación de artículos">
+    <div class="article-sequence-items"><a class="article-sequence-card article-sequence-previous" rel="prev" href="/es/blog/udemy/photoshop-smart-object-replace-packaging-art/">
+    <span class="article-sequence-direction"><svg class="icon " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12h16M13 5l7 7-7 7"/></svg><span>Artículo anterior</span></span>
+    <span class="article-sequence-title">Cómo editar un objeto inteligente en Photoshop sin perder la perspectiva</span>
+  </a><a class="article-sequence-card article-sequence-next" rel="next" href="/es/blog/udemy/git-revert-one-pushed-commit/">
+    <span class="article-sequence-direction"><span>Artículo siguiente</span><svg class="icon " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12h16M13 5l7 7-7 7"/></svg></span>
+    <span class="article-sequence-title">Cómo revertir un commit ya subido con Git sin perder otros cambios</span>
+  </a></div>
+    <a class="article-sequence-back" href="/es/products/udemy/#product-guides"><svg class="icon " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12h16M13 5l7 7-7 7"/></svg><span>Todos los artículos sobre Udemy</span></a>
+  </nav>
+      </div>
+    </div>
+  </article></main>
+  <footer class="site-footer">
+    <div class="wrap footer-inner">
+      <div><a class="brand" href="/es/" aria-label="ProductTally" translate="no">
+    <img src="/assets/producttally-icon.png" alt="" width="38" height="38">
+    <span>Product<span class="brand-light">Tally</span></span>
+  </a><p>Descubrimiento de productos y apoyo al crecimiento para creadores y equipos pequeños.</p>
+        <a class="footer-contact" data-contact-click="general" data-product-link-location="footer-contact" href="mailto:support@producttally.com">Escribir a Evan</a>
+      </div>
+      <nav aria-label="Navegación del pie de página">
+        <a href="/es/products/">Productos</a>
+        <a href="/es/blog/">Blog</a>
+        <a href="/es/news/">Novedades SaaS</a>
+        <a href="/es/about/">Sobre el proyecto</a>
+        <a href="/es/pricing/">Servicios</a>
+        <a href="/es/for-agents/">Sobre el sitio</a>
+        <a href="/es/privacy/">Privacidad</a>
+        <a href="/es/disclaimer/">Aviso legal</a>
+      </nav>
+    </div>
+    <div class="wrap footer-bottom"><span>© 2026 ProductTally</span><span>Una publicación independiente · Editada por Evan</span></div>
+  </footer>
+  <wa-toast data-action-toast placement="bottom-end"></wa-toast>
+</body>
+</html>

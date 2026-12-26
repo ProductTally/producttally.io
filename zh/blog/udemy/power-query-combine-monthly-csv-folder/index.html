@@ -1,0 +1,170 @@
+<!doctype html>
+<html lang="zh-CN" dir="ltr" class="wa-theme-default wa-palette-default wa-light">
+<head>
+  <meta charset="utf-8">
+
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Power Query 合并月度 CSV 并保留来源 — ProductTally</title>
+  <meta name="description" content="用 Power BI Desktop 合并每月订单，先排除全年汇总，再通过 Source.Name 找到一笔订单的原始文件，核对金额。">
+  <meta name="theme-color" content="#FBF8F3">
+
+
+  <link rel="canonical" href="https://producttally.com/zh/blog/udemy/power-query-combine-monthly-csv-folder/">
+  <link rel="alternate" hreflang="en" href="https://producttally.com/blog/udemy/power-query-combine-monthly-csv-folder/">
+  <link rel="alternate" hreflang="zh-CN" href="https://producttally.com/zh/blog/udemy/power-query-combine-monthly-csv-folder/">
+  <link rel="alternate" hreflang="es" href="https://producttally.com/es/blog/udemy/power-query-combine-monthly-csv-folder/">
+  <link rel="alternate" hreflang="ja" href="https://producttally.com/ja/blog/udemy/power-query-combine-monthly-csv-folder/">
+  <link rel="alternate" hreflang="x-default" href="https://producttally.com/blog/udemy/power-query-combine-monthly-csv-folder/">
+  <meta property="og:type" content="article">
+  <meta property="og:site_name" content="ProductTally">
+  <meta property="og:title" content="Power Query 合并月度 CSV 并保留来源 — ProductTally">
+  <meta property="og:description" content="用 Power BI Desktop 合并每月订单，先排除全年汇总，再通过 Source.Name 找到一笔订单的原始文件，核对金额。">
+  <meta property="og:url" content="https://producttally.com/zh/blog/udemy/power-query-combine-monthly-csv-folder/">
+  <meta property="og:image" content="https://producttally.com/assets/social/articles/power-query-combine-monthly-csv-folder-zh.jpg">
+  <meta property="og:image:alt" content="Power Query 合并月度 CSV 并保留来源 — ProductTally">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:type" content="image/jpeg">
+  <meta property="og:locale" content="zh_CN">
+  <meta property="og:locale:alternate" content="en_US">
+  <meta property="og:locale:alternate" content="es_ES">
+  <meta property="og:locale:alternate" content="ja_JP">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Power Query 合并月度 CSV 并保留来源 — ProductTally">
+  <meta name="twitter:description" content="用 Power BI Desktop 合并每月订单，先排除全年汇总，再通过 Source.Name 找到一笔订单的原始文件，核对金额。">
+  <meta name="twitter:image" content="https://producttally.com/assets/social/articles/power-query-combine-monthly-csv-folder-zh.jpg">
+  <meta name="twitter:image:alt" content="Power Query 合并月度 CSV 并保留来源 — ProductTally">
+  <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Organization","@id":"https://producttally.com/#organization","name":"ProductTally","url":"https://producttally.com/","logo":"https://producttally.com/assets/producttally-icon.png"},{"@type":"WebSite","@id":"https://producttally.com/#website","name":"ProductTally","url":"https://producttally.com/","inLanguage":["en","zh-CN","es","ja"],"publisher":{"@id":"https://producttally.com/#organization"}},{"@type":"WebPage","@id":"https://producttally.com/zh/blog/udemy/power-query-combine-monthly-csv-folder/#webpage","name":"Power Query 合并月度 CSV 并保留来源","description":"用 Power BI Desktop 合并每月订单，先排除全年汇总，再通过 Source.Name 找到一笔订单的原始文件，核对金额。","url":"https://producttally.com/zh/blog/udemy/power-query-combine-monthly-csv-folder/","inLanguage":"zh-CN","isPartOf":{"@id":"https://producttally.com/#website"},"publisher":{"@id":"https://producttally.com/#organization"},"mainEntity":{"@id":"https://producttally.com/zh/blog/udemy/power-query-combine-monthly-csv-folder/#article"},"primaryImageOfPage":{"@id":"https://producttally.com/zh/blog/udemy/power-query-combine-monthly-csv-folder/#article-image"},"breadcrumb":{"@id":"https://producttally.com/zh/blog/udemy/power-query-combine-monthly-csv-folder/#breadcrumbs"}},{"@type":"Person","@id":"https://producttally.com/about/#author","name":"Evan","url":"https://producttally.com/about/","worksFor":{"@id":"https://producttally.com/#organization"}},{"@type":"Article","@id":"https://producttally.com/zh/blog/udemy/power-query-combine-monthly-csv-folder/#article","headline":"Power Query 合并月度 CSV 并保留来源","description":"用 Power BI Desktop 合并每月订单，先排除全年汇总，再通过 Source.Name 找到一笔订单的原始文件，核对金额。","url":"https://producttally.com/zh/blog/udemy/power-query-combine-monthly-csv-folder/","inLanguage":"zh-CN","mainEntityOfPage":{"@id":"https://producttally.com/zh/blog/udemy/power-query-combine-monthly-csv-folder/#webpage"},"author":{"@id":"https://producttally.com/about/#author"},"publisher":{"@id":"https://producttally.com/#organization"},"image":{"@type":"ImageObject","@id":"https://producttally.com/zh/blog/udemy/power-query-combine-monthly-csv-folder/#article-image","url":"https://producttally.com/assets/articles/power-query-combine-monthly-csv-folder/cover.webp","contentUrl":"https://producttally.com/assets/articles/power-query-combine-monthly-csv-folder/cover.webp","width":1200,"height":675,"caption":"订单文件夹内的十二份月报"},"about":[{"@id":"https://producttally.com/products/udemy/#software"}],"datePublished":"2026-12-26","dateModified":"2026-12-26","citation":["https://www.udemy.com/course/70-778-analyzing-and-visualizing-data-with-power-bi/","https://learn.microsoft.com/en-us/power-query/combine-files-overview","https://learn.microsoft.com/en-us/power-query/combine-files-csv"]},{"@type":"SoftwareApplication","@id":"https://producttally.com/products/udemy/#software","name":"Udemy","url":"https://www.udemy.com/"},{"@type":"BreadcrumbList","@id":"https://producttally.com/zh/blog/udemy/power-query-combine-monthly-csv-folder/#breadcrumbs","itemListElement":[{"@type":"ListItem","position":1,"name":"首页","item":"https://producttally.com/zh/"},{"@type":"ListItem","position":2,"name":"SaaS 使用指南与软件选型","item":"https://producttally.com/zh/blog/"},{"@type":"ListItem","position":3,"name":"Udemy","item":"https://producttally.com/zh/products/udemy/"},{"@type":"ListItem","position":4,"name":"Power Query 怎么合并文件夹里的 12 份月度 CSV，保留订单来源？","item":"https://producttally.com/zh/blog/udemy/power-query-combine-monthly-csv-folder/"}]}]}</script>
+  <link rel="shortcut icon" href="/favicon.ico" type="image/x-icon">
+  <link rel="icon" href="/assets/producttally-icon.png" type="image/png" sizes="192x192">
+  <link rel="stylesheet" href="/assets/vendor/webawesome/styles/webawesome.css">
+  <link rel="stylesheet" href="/assets/style-24d4cc5a2a1e.css">
+  <noscript><style>.language-control .language-fallback { display: flex; }</style></noscript>
+
+  <script type="module" src="/assets/app.js"></script>
+  <script defer src="/assets/analytics.js" data-measurement-id="G-CKVBE9XLGY" data-site-origin="https://producttally.com" data-page-type="article" data-page-language="zh" data-article-id="power-query-combine-monthly-csv-folder" data-product-id="udemy"></script>
+</head>
+<body data-lang="zh" data-save-label="收藏产品" data-unsave-label="取消收藏" data-save-toast="已加入收藏" data-unsave-toast="已取消收藏" data-storage-error="浏览器无法保存这次更改。">
+  <a class="skip-link" href="#main">跳到正文</a>
+    <header class="site-header">
+      <div class="wrap header-inner">
+        <a class="brand" href="/zh/" aria-label="ProductTally" translate="no">
+    <img src="/assets/producttally-icon.png" alt="" width="38" height="38">
+    <span>Product<span class="brand-light">Tally</span></span>
+  </a>
+        <nav class="primary-nav" aria-label="主导航">
+          <div class="primary-links"><a href="/zh/">首页</a><a href="/zh/products/">产品广场</a><a href="/zh/blog/" aria-current="location">博客</a><a href="/zh/news/">SaaS 产品动态</a><a href="/zh/pricing/">增长服务</a></div>
+        </nav>
+        <div class="language-control">
+          <wa-dropdown data-locale placement="bottom-end" distance="8" size="s">
+            <wa-button slot="trigger" class="language-trigger" appearance="plain" with-caret>
+              <svg class="icon " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c-5 5-5 13 0 18M12 3c5 5 5 13 0 18"/></svg> <span class="visually-hidden">语言 <span translate="no">简体中文</span></span>
+              <span class="language-label" aria-hidden="true" translate="no">简体中文</span>
+            </wa-button>
+            <wa-dropdown-item href="/blog/udemy/power-query-combine-monthly-csv-folder/" lang="en" translate="no">
+      English
+    </wa-dropdown-item><wa-dropdown-item href="/es/blog/udemy/power-query-combine-monthly-csv-folder/" lang="es" translate="no">
+      Español
+    </wa-dropdown-item><wa-dropdown-item href="/ja/blog/udemy/power-query-combine-monthly-csv-folder/" lang="ja" translate="no">
+      日本語
+    </wa-dropdown-item><wa-dropdown-item href="/zh/blog/udemy/power-query-combine-monthly-csv-folder/" lang="zh-CN" translate="no" aria-current="page">
+      简体中文
+      <span slot="details"><svg class="icon " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12 4 4L19 6"/></svg></span>
+    </wa-dropdown-item>
+          </wa-dropdown>
+          <nav class="language-fallback" aria-label="语言"><a href="/blog/udemy/power-query-combine-monthly-csv-folder/" lang="en" hreflang="en" translate="no">English</a><a href="/es/blog/udemy/power-query-combine-monthly-csv-folder/" lang="es" hreflang="es" translate="no">Español</a><a href="/ja/blog/udemy/power-query-combine-monthly-csv-folder/" lang="ja" hreflang="ja" translate="no">日本語</a><a href="/zh/blog/udemy/power-query-combine-monthly-csv-folder/" lang="zh-CN" hreflang="zh-CN" translate="no">简体中文</a></nav>
+        </div>
+      </div>
+    </header>
+  <main id="main" tabindex="-1"><nav class="wrap breadcrumbs" aria-label="当前位置">
+    <ol><li><a href="/zh/">首页</a></li><li><a href="/zh/blog/">SaaS 使用指南与软件选型</a></li><li><a href="/zh/products/udemy/">Udemy</a></li><li><span aria-current="page">Power Query 怎么合并文件夹里的 12 份月度 CSV，保留订单来源？</span></li></ol>
+  </nav><article class="wrap detail guide-article guide-article-linear">
+    <header class="detail-header article-header">
+      <div class="article-intro">
+        <p class="eyebrow">在线学习 · 3 分钟阅读</p>
+        <h1>Udemy: Power Query 怎么合并文件夹里的 12 份月度 CSV，保留订单来源？</h1>
+        <p class="lead">用 Power BI Desktop 合并每月订单，先排除全年汇总，再通过 Source.Name 找到一笔订单的原始文件，核对金额。</p>
+        <p class="byline">作者 <a href="/zh/about/">Evan</a>
+          · 发布于 <time datetime="2026-12-26">2026年12月26日</time>
+          · 更新于 <time datetime="2026-12-26">2026年12月26日</time></p>
+
+
+      </div>
+      <figure class="article-hero-media">
+    <div class="article-cover"><img class="article-image"
+    src="/assets/articles/power-query-combine-monthly-csv-folder/cover.webp" srcset="/assets/articles/power-query-combine-monthly-csv-folder/cover-small.webp 640w, /assets/articles/power-query-combine-monthly-csv-folder/cover.webp 1200w" sizes="(max-width: 51rem) 100vw, 49rem"
+    width="1200" height="675" alt="订单文件夹内的十二份月报"
+    loading="eager" decoding="async"></div>
+
+  </figure>
+    </header>
+    <div class="article-grid">
+
+      <div class="prose">
+        <div class="article-opening" id="quick-answer">
+    <p>文件夹里有 12 份月度 CSV 和一份全年汇总时，导入订单前先排除汇总表。在 Power BI Desktop 里用“文件夹”连接器，选择“转换数据”（Transform data），在 Power Query 里筛选文件后再合并。保留 Source.Name 列，就能查到每笔订单来自哪个文件。</p>
+    <p class="affiliate-disclosure">如果你通过这些链接购买，ProductTally 可能获得佣金。</p><div class="article-intro-sources"><a data-source-citation="true" href="https://learn.microsoft.com/en-us/power-query/combine-files-overview">微软的文件合并指南</a> · <a data-source-citation="true" href="https://learn.microsoft.com/en-us/power-query/combine-files-csv">微软的 CSV 合并示例</a></div>
+    <p><a class="text-link" data-product-link-location="article-intro" href="/zh/products/udemy/">Udemy · 查看产品详情 <svg class="icon " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12h16M13 5l7 7-7 7"/></svg></a></p>
+  </div>
+        <section id="section-0">
+          <h2>为什么按 .csv 筛选，还有 13 份文件？</h2><p>假设一家店每月导出一份订单明细，从 orders-01.csv 到 orders-12.csv，每笔订单占一行，列名是 OrderID 和 Amount。会计还把全年销售总额存成了 annual.csv。如果把这笔金额和每月的明细一起相加，同一批销售额就算了两遍。</p><p>在文件夹预览中选“转换数据”。先按 Folder Path 限定目录，再把 Extension 筛选为 .csv。接着用 Name 列只保留这 12 个月的文件名。按月份核对，看看有没有漏掉某个月，或者多选了副本。12 份文件的列名和布局应当一致。</p><ul class="article-section-sources"><li><a data-source-citation="true" href="https://learn.microsoft.com/en-us/power-query/combine-files-overview">微软的文件合并指南</a></li></ul>
+        </section><figure class="article-figure article-figure-natural"><img src="/assets/articles/power-query-combine-monthly-csv-folder/detail.webp" width="1200" height="675"
+          alt="示意图。在合并表中找到 T-318，来源列指向 3 月的文件。" loading="lazy" decoding="async"><figcaption>示意图。在合并表中找到 T-318，来源列指向 3 月的文件。</figcaption></figure><section id="section-1">
+          <h2>先看示例文件的表头在哪一行</h2><p>点击 Content 列标题上的“合并文件”（Combine files）图标。Power Query 默认用列表中的第一份文件作示例。检查分隔符和预览，确认 OrderID 和 Amount 分成了两列，表头下面紧跟着第一笔订单。预览无误后再确认导入。</p><ul class="article-section-sources"><li><a data-source-citation="true" href="https://learn.microsoft.com/en-us/power-query/combine-files-overview">微软的文件合并指南</a></li><li><a data-source-citation="true" href="https://learn.microsoft.com/en-us/power-query/combine-files-csv">微软的 CSV 合并示例</a></li></ul><p>微软提供的示例 CSV 在列名前有 4 行说明，所以教程先在 Transform Sample file 查询里删除前 4 行，再把下一行用作表头。Power Query 会对每份文件执行同样的步骤。如果你的列名就在第一行，跳过删除操作。</p><ul class="article-section-sources"><li><a data-source-citation="true" href="https://learn.microsoft.com/en-us/power-query/combine-files-csv">微软的 CSV 合并示例</a></li></ul>
+        </section><section id="section-2">
+          <h2>回到 3 月的原文件，查一笔订单</h2><p>在合并后的表里保留 Source.Name 列。打开这一列的筛选菜单，核对 12 个月的文件名。列表显示不全时，点“加载更多”（Load more）。确认其中没有 annual.csv。</p><ul class="article-section-sources"><li><a data-source-citation="true" href="https://learn.microsoft.com/en-us/power-query/combine-files-csv">微软的 CSV 合并示例</a></li></ul><div class="article-table"><table>
+    <caption>合并表中的三笔示例订单，金额单位为欧元</caption>
+    <thead><tr><th scope="col">Source.Name</th><th scope="col">OrderID</th><th scope="col">Amount</th></tr></thead>
+    <tbody><tr><th scope="row">orders-02.csv</th><td>T-214</td><td>36</td></tr><tr><th scope="row">orders-03.csv</th><td>T-318</td><td>48</td></tr><tr><th scope="row">orders-04.csv</th><td>T-407</td><td>72</td></tr></tbody>
+  </table></div><p>打开 orders-03.csv，找到订单 T-318，看看金额是否和合并表里的 48 一致。要核对全年数据，可以按 Source.Name 分组，逐月比对订单数和金额合计。最后再拿 annual.csv 单独核对全年总额。</p><p>Udemy 的 PL-300 Power BI 课程包含从文件夹合并多个文件的内容。学到这里，可以在练习文件夹里多放一份 3 月文件的副本，再看看按文件名筛选后，3 月的合计金额有没有变化。</p><ul class="article-section-sources"><li><a data-source-citation="true" href="https://trk.udemy.com/c/8189052/3193860/39854?u=https%3A%2F%2Fwww.udemy.com%2Fcourse%2F70-778-analyzing-and-visualizing-data-with-power-bi%2F" data-affiliate-click="udemy" data-affiliate-link-type="citation" target="_blank" rel="noopener">Udemy PL-300 课纲</a></li></ul>
+        </section>
+        <section class="article-next" aria-label="查看 Power BI 课程大纲">
+          <p class="affiliate-disclosure">如果你通过这些链接购买，ProductTally 可能获得佣金。</p>
+          <div class="article-next-links"><a class="action" href="https://trk.udemy.com/c/8189052/3193860/39854?u=https%3A%2F%2Fwww.udemy.com%2Fcourse%2F70-778-analyzing-and-visualizing-data-with-power-bi%2F" data-product-destination="udemy" data-affiliate-click="udemy" data-affiliate-link-type="deep_link" target="_blank" rel="noopener">
+    <span>Udemy · 查看 Power BI 课程大纲</span> <svg class="icon " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M6 7h11v11"/></svg>
+  </a><a class="text-link" data-product-link-location="article-footer" href="/zh/products/udemy/">查看产品详情</a></div>
+        </section>
+        <section class="article-resources" aria-labelledby="related-guides">
+          <h2 id="related-guides">相关指南</h2>
+          <ul><li><a href="/zh/blog/udemy/personal-plan-expiry-progress-certificates/">Udemy 年订阅到期，没学完的课和结课证书怎么办？</a></li><li><a href="/zh/blog/udemy/premiere-pro-interview-b-roll-keep-audio/">Premiere Pro 剪访谈，怎么插入特写又保留原声？</a></li><li><a href="/zh/blog/udemy/excel-pivot-table-monthly-sales-share/">Excel 数据透视表怎么同时显示销售额和当月占比？</a></li><li><a href="/zh/blog/udemy/ga4-landing-page-session-source/">哪些文章把读者带进了网站？用 GA4 着陆页报告查来源</a></li></ul>
+        </section>
+        <section class="article-resources"><h2>官方参考资料</h2>
+          <p class="affiliate-disclosure">如果你通过这些链接购买，ProductTally 可能获得佣金。</p><ul><li><cite><a data-source-citation="true" href="https://trk.udemy.com/c/8189052/3193860/39854?u=https%3A%2F%2Fwww.udemy.com%2Fcourse%2F70-778-analyzing-and-visualizing-data-with-power-bi%2F" data-affiliate-click="udemy" data-affiliate-link-type="citation" target="_blank" rel="noopener">Udemy PL-300 课纲</a></cite></li><li><cite><a data-source-citation="true" href="https://learn.microsoft.com/en-us/power-query/combine-files-overview">微软的文件合并指南</a></cite></li><li><cite><a data-source-citation="true" href="https://learn.microsoft.com/en-us/power-query/combine-files-csv">微软的 CSV 合并示例</a></cite></li></ul>
+        </section>
+        <nav class="article-sequence" aria-label="文章导航">
+    <div class="article-sequence-items"><a class="article-sequence-card article-sequence-previous" rel="prev" href="/zh/blog/udemy/photoshop-smart-object-replace-packaging-art/">
+    <span class="article-sequence-direction"><svg class="icon " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12h16M13 5l7 7-7 7"/></svg><span>上一篇文章</span></span>
+    <span class="article-sequence-title">Photoshop 智能对象怎么编辑和换图？保留包装样机的透视</span>
+  </a><a class="article-sequence-card article-sequence-next" rel="next" href="/zh/blog/udemy/git-revert-one-pushed-commit/">
+    <span class="article-sequence-direction"><span>下一篇文章</span><svg class="icon " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12h16M13 5l7 7-7 7"/></svg></span>
+    <span class="article-sequence-title">Git 已经 push 了，怎么只撤回自己的那次提交？</span>
+  </a></div>
+    <a class="article-sequence-back" href="/zh/products/udemy/#product-guides"><svg class="icon " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12h16M13 5l7 7-7 7"/></svg><span>Udemy 的全部文章</span></a>
+  </nav>
+      </div>
+    </div>
+  </article></main>
+  <footer class="site-footer">
+    <div class="wrap footer-inner">
+      <div><a class="brand" href="/zh/" aria-label="ProductTally" translate="no">
+    <img src="/assets/producttally-icon.png" alt="" width="38" height="38">
+    <span>Product<span class="brand-light">Tally</span></span>
+  </a><p>为创作者和小团队提供产品发现与增长支持。</p>
+        <a class="footer-contact" data-contact-click="general" data-product-link-location="footer-contact" href="mailto:support@producttally.com">邮件联系 Evan</a>
+      </div>
+      <nav aria-label="页脚导航">
+        <a href="/zh/products/">产品广场</a>
+        <a href="/zh/blog/">博客</a>
+        <a href="/zh/news/">SaaS 产品动态</a>
+        <a href="/zh/about/">关于这个项目</a>
+        <a href="/zh/pricing/">增长服务</a>
+        <a href="/zh/for-agents/">站点资料</a>
+        <a href="/zh/privacy/">隐私说明</a>
+        <a href="/zh/disclaimer/">免责声明</a>
+      </nav>
+    </div>
+    <div class="wrap footer-bottom"><span>© 2026 ProductTally</span><span>独立产品刊物 · Evan 编辑</span></div>
+  </footer>
+  <wa-toast data-action-toast placement="bottom-end"></wa-toast>
+</body>
+</html>

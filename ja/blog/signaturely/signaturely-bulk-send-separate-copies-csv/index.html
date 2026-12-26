@@ -1,0 +1,169 @@
+<!doctype html>
+<html lang="ja" dir="ltr" class="wa-theme-default wa-palette-default wa-light">
+<head>
+  <meta charset="utf-8">
+
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>SignaturelyでCSVから署名を一括依頼 — ProductTally</title>
+  <meta name="description" content="講師がそれぞれ自分の確認書に署名できるよう、テンプレートの役割とCSVの列を設定します。送信先が1人多く表示されたときの確認方法も紹介します。">
+  <meta name="theme-color" content="#FBF8F3">
+
+
+  <link rel="canonical" href="https://producttally.com/ja/blog/signaturely/signaturely-bulk-send-separate-copies-csv/">
+  <link rel="alternate" hreflang="en" href="https://producttally.com/blog/signaturely/signaturely-bulk-send-separate-copies-csv/">
+  <link rel="alternate" hreflang="zh-CN" href="https://producttally.com/zh/blog/signaturely/signaturely-bulk-send-separate-copies-csv/">
+  <link rel="alternate" hreflang="es" href="https://producttally.com/es/blog/signaturely/signaturely-bulk-send-separate-copies-csv/">
+  <link rel="alternate" hreflang="ja" href="https://producttally.com/ja/blog/signaturely/signaturely-bulk-send-separate-copies-csv/">
+  <link rel="alternate" hreflang="x-default" href="https://producttally.com/blog/signaturely/signaturely-bulk-send-separate-copies-csv/">
+  <meta property="og:type" content="article">
+  <meta property="og:site_name" content="ProductTally">
+  <meta property="og:title" content="SignaturelyでCSVから署名を一括依頼 — ProductTally">
+  <meta property="og:description" content="講師がそれぞれ自分の確認書に署名できるよう、テンプレートの役割とCSVの列を設定します。送信先が1人多く表示されたときの確認方法も紹介します。">
+  <meta property="og:url" content="https://producttally.com/ja/blog/signaturely/signaturely-bulk-send-separate-copies-csv/">
+  <meta property="og:image" content="https://producttally.com/assets/social/articles/signaturely-bulk-send-separate-copies-csv-ja.jpg">
+  <meta property="og:image:alt" content="SignaturelyでCSVから署名を一括依頼 — ProductTally">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:type" content="image/jpeg">
+  <meta property="og:locale" content="ja_JP">
+  <meta property="og:locale:alternate" content="en_US">
+  <meta property="og:locale:alternate" content="zh_CN">
+  <meta property="og:locale:alternate" content="es_ES">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="SignaturelyでCSVから署名を一括依頼 — ProductTally">
+  <meta name="twitter:description" content="講師がそれぞれ自分の確認書に署名できるよう、テンプレートの役割とCSVの列を設定します。送信先が1人多く表示されたときの確認方法も紹介します。">
+  <meta name="twitter:image" content="https://producttally.com/assets/social/articles/signaturely-bulk-send-separate-copies-csv-ja.jpg">
+  <meta name="twitter:image:alt" content="SignaturelyでCSVから署名を一括依頼 — ProductTally">
+  <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Organization","@id":"https://producttally.com/#organization","name":"ProductTally","url":"https://producttally.com/","logo":"https://producttally.com/assets/producttally-icon.png"},{"@type":"WebSite","@id":"https://producttally.com/#website","name":"ProductTally","url":"https://producttally.com/","inLanguage":["en","zh-CN","es","ja"],"publisher":{"@id":"https://producttally.com/#organization"}},{"@type":"WebPage","@id":"https://producttally.com/ja/blog/signaturely/signaturely-bulk-send-separate-copies-csv/#webpage","name":"SignaturelyでCSVから署名を一括依頼","description":"講師がそれぞれ自分の確認書に署名できるよう、テンプレートの役割とCSVの列を設定します。送信先が1人多く表示されたときの確認方法も紹介します。","url":"https://producttally.com/ja/blog/signaturely/signaturely-bulk-send-separate-copies-csv/","inLanguage":"ja","isPartOf":{"@id":"https://producttally.com/#website"},"publisher":{"@id":"https://producttally.com/#organization"},"mainEntity":{"@id":"https://producttally.com/ja/blog/signaturely/signaturely-bulk-send-separate-copies-csv/#article"},"primaryImageOfPage":{"@id":"https://producttally.com/ja/blog/signaturely/signaturely-bulk-send-separate-copies-csv/#article-image"},"breadcrumb":{"@id":"https://producttally.com/ja/blog/signaturely/signaturely-bulk-send-separate-copies-csv/#breadcrumbs"}},{"@type":"Person","@id":"https://producttally.com/about/#author","name":"Evan","url":"https://producttally.com/about/","worksFor":{"@id":"https://producttally.com/#organization"}},{"@type":"Article","@id":"https://producttally.com/ja/blog/signaturely/signaturely-bulk-send-separate-copies-csv/#article","headline":"SignaturelyでCSVから署名を一括依頼","description":"講師がそれぞれ自分の確認書に署名できるよう、テンプレートの役割とCSVの列を設定します。送信先が1人多く表示されたときの確認方法も紹介します。","url":"https://producttally.com/ja/blog/signaturely/signaturely-bulk-send-separate-copies-csv/","inLanguage":"ja","mainEntityOfPage":{"@id":"https://producttally.com/ja/blog/signaturely/signaturely-bulk-send-separate-copies-csv/#webpage"},"author":{"@id":"https://producttally.com/about/#author"},"publisher":{"@id":"https://producttally.com/#organization"},"image":{"@type":"ImageObject","@id":"https://producttally.com/ja/blog/signaturely/signaturely-bulk-send-separate-copies-csv/#article-image","url":"https://producttally.com/assets/articles/signaturely-bulk-send-separate-copies-csv/cover.webp","contentUrl":"https://producttally.com/assets/articles/signaturely-bulk-send-separate-copies-csv/cover.webp","width":1200,"height":675,"caption":"宛先ごとに分かれた署名依頼"},"about":[{"@id":"https://producttally.com/products/signaturely/#software"}],"datePublished":"2026-12-26","dateModified":"2026-12-26","citation":["https://help.signaturely.com/article/29-how-do-i-request-signatures-in-bulk","https://signaturely.com/pricing/"]},{"@type":"SoftwareApplication","@id":"https://producttally.com/products/signaturely/#software","name":"Signaturely","url":"https://signaturely.com/"},{"@type":"BreadcrumbList","@id":"https://producttally.com/ja/blog/signaturely/signaturely-bulk-send-separate-copies-csv/#breadcrumbs","itemListElement":[{"@type":"ListItem","position":1,"name":"ホーム","item":"https://producttally.com/ja/"},{"@type":"ListItem","position":2,"name":"SaaSの選び方と実用ガイド","item":"https://producttally.com/ja/blog/"},{"@type":"ListItem","position":3,"name":"Signaturely","item":"https://producttally.com/ja/products/signaturely/"},{"@type":"ListItem","position":4,"name":"Signaturelyで講師20人に個別の署名依頼をCSVで一括送信する方法","item":"https://producttally.com/ja/blog/signaturely/signaturely-bulk-send-separate-copies-csv/"}]}]}</script>
+  <link rel="shortcut icon" href="/favicon.ico" type="image/x-icon">
+  <link rel="icon" href="/assets/producttally-icon.png" type="image/png" sizes="192x192">
+  <link rel="stylesheet" href="/assets/vendor/webawesome/styles/webawesome.css">
+  <link rel="stylesheet" href="/assets/style-24d4cc5a2a1e.css">
+  <noscript><style>.language-control .language-fallback { display: flex; }</style></noscript>
+
+  <script type="module" src="/assets/app.js"></script>
+  <script defer src="/assets/analytics.js" data-measurement-id="G-CKVBE9XLGY" data-site-origin="https://producttally.com" data-page-type="article" data-page-language="ja" data-article-id="signaturely-bulk-send-separate-copies-csv" data-product-id="signaturely"></script>
+</head>
+<body data-lang="ja" data-save-label="製品の保存" data-unsave-label="製品を保存しない" data-save-toast="候補リストに保存されました" data-unsave-toast="候補リストから削除されました" data-storage-error="お使いのブラウザではこの変更を保存できませんでした。">
+  <a class="skip-link" href="#main">コンテンツにスキップ</a>
+    <header class="site-header">
+      <div class="wrap header-inner">
+        <a class="brand" href="/ja/" aria-label="ProductTally" translate="no">
+    <img src="/assets/producttally-icon.png" alt="" width="38" height="38">
+    <span>Product<span class="brand-light">Tally</span></span>
+  </a>
+        <nav class="primary-nav" aria-label="プライマリナビゲーション">
+          <div class="primary-links"><a href="/ja/">ホーム</a><a href="/ja/products/">製品</a><a href="/ja/blog/" aria-current="location">ブログ</a><a href="/ja/news/">SaaS製品ニュース</a><a href="/ja/pricing/">成長支援</a></div>
+        </nav>
+        <div class="language-control">
+          <wa-dropdown data-locale placement="bottom-end" distance="8" size="s">
+            <wa-button slot="trigger" class="language-trigger" appearance="plain" with-caret>
+              <svg class="icon " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c-5 5-5 13 0 18M12 3c5 5 5 13 0 18"/></svg> <span class="visually-hidden">言語 <span translate="no">日本語</span></span>
+              <span class="language-label" aria-hidden="true" translate="no">日本語</span>
+            </wa-button>
+            <wa-dropdown-item href="/blog/signaturely/signaturely-bulk-send-separate-copies-csv/" lang="en" translate="no">
+      English
+    </wa-dropdown-item><wa-dropdown-item href="/es/blog/signaturely/signaturely-bulk-send-separate-copies-csv/" lang="es" translate="no">
+      Español
+    </wa-dropdown-item><wa-dropdown-item href="/ja/blog/signaturely/signaturely-bulk-send-separate-copies-csv/" lang="ja" translate="no" aria-current="page">
+      日本語
+      <span slot="details"><svg class="icon " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12 4 4L19 6"/></svg></span>
+    </wa-dropdown-item><wa-dropdown-item href="/zh/blog/signaturely/signaturely-bulk-send-separate-copies-csv/" lang="zh-CN" translate="no">
+      简体中文
+    </wa-dropdown-item>
+          </wa-dropdown>
+          <nav class="language-fallback" aria-label="言語"><a href="/blog/signaturely/signaturely-bulk-send-separate-copies-csv/" lang="en" hreflang="en" translate="no">English</a><a href="/es/blog/signaturely/signaturely-bulk-send-separate-copies-csv/" lang="es" hreflang="es" translate="no">Español</a><a href="/ja/blog/signaturely/signaturely-bulk-send-separate-copies-csv/" lang="ja" hreflang="ja" translate="no">日本語</a><a href="/zh/blog/signaturely/signaturely-bulk-send-separate-copies-csv/" lang="zh-CN" hreflang="zh-CN" translate="no">简体中文</a></nav>
+        </div>
+      </div>
+    </header>
+  <main id="main" tabindex="-1"><nav class="wrap breadcrumbs" aria-label="パンくずリスト">
+    <ol><li><a href="/ja/">ホーム</a></li><li><a href="/ja/blog/">SaaSの選び方と実用ガイド</a></li><li><a href="/ja/products/signaturely/">Signaturely</a></li><li><span aria-current="page">Signaturelyで講師20人に個別の署名依頼をCSVで一括送信する方法</span></li></ol>
+  </nav><article class="wrap detail guide-article guide-article-linear">
+    <header class="detail-header article-header">
+      <div class="article-intro">
+        <p class="eyebrow">ファイルと文書 · 2 最小読み取り</p>
+        <h1>Signaturelyで講師20人に個別の署名依頼をCSVで一括送信する方法</h1>
+        <p class="lead">講師がそれぞれ自分の確認書に署名できるよう、テンプレートの役割とCSVの列を設定します。送信先が1人多く表示されたときの確認方法も紹介します。</p>
+        <p class="byline">によって <a href="/ja/about/">Evan</a>
+          · 公開日 <time datetime="2026-12-26">2026/12/26</time>
+          · 更新日 <time datetime="2026-12-26">2026/12/26</time></p>
+
+
+      </div>
+      <figure class="article-hero-media">
+    <div class="article-cover"><img class="article-image"
+    src="/assets/articles/signaturely-bulk-send-separate-copies-csv/cover.webp" srcset="/assets/articles/signaturely-bulk-send-separate-copies-csv/cover-small.webp 640w, /assets/articles/signaturely-bulk-send-separate-copies-csv/cover.webp 1200w" sizes="(max-width: 51rem) 100vw, 49rem"
+    width="1200" height="675" alt="宛先ごとに分かれた署名依頼"
+    loading="eager" decoding="async"></div>
+
+  </figure>
+    </header>
+    <div class="article-grid">
+
+      <div class="prose">
+        <div class="article-opening" id="quick-answer">
+    <p>SignaturelyでBulk Sendを利用できるアカウントなら、20人分の署名依頼を一括送信できます。Me (Now) 以外の署名者の役割が1つだけの有効なテンプレートを選び、講師1人につき1行のCSVをアップロードします。各講師には署名用の文書が個別に届きます。</p>
+    <p class="affiliate-disclosure">これらのリンクから購入すると、ProductTally が紹介手数料を受け取る場合があります。</p><div class="article-intro-sources"><a data-source-citation="true" href="https://help.signaturely.com/article/29-how-do-i-request-signatures-in-bulk?fpr=evan-8c57ef" data-affiliate-click="signaturely" data-affiliate-link-type="citation" target="_blank" rel="noopener">Signaturelyの一括送信ガイド</a></div>
+    <p><a class="text-link" data-product-link-location="article-intro" href="/ja/products/signaturely/">Signaturely · 製品の詳細を見る <svg class="icon " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12h16M13 5l7 7-7 7"/></svg></a></p>
+  </div>
+        <section id="section-0">
+          <h2>テンプレートに設定する講師の役割は1つ</h2><p>ワークショップの講師全員に、スタジオの入退室ルールを読んだことを署名で確認してもらうとします。共通のルールをテンプレートに記載して、署名欄を講師の役割に割り当てます。20人の氏名はCSVに入力します。テンプレートが見つからないときは、まず有効になっているか確認してください。署名者の役割が複数あるテンプレートやAPI用テンプレートは、Bulk Sendの選択画面に表示されません。</p><ul class="article-section-sources"><li><a data-source-citation="true" href="https://help.signaturely.com/article/29-how-do-i-request-signatures-in-bulk?fpr=evan-8c57ef" data-affiliate-click="signaturely" data-affiliate-link-type="citation" target="_blank" rel="noopener">Signaturelyの一括送信ガイド</a></li></ul><p>Signを開いて、Bulk Sendがあるか確認してください。Signaturelyの料金ページには、プランごとの署名依頼件数とテンプレート数が掲載されています。Bulk Sendの対象プランは明記されていないため、ワークショップで使うアカウントで確認しましょう。</p><ul class="article-section-sources"><li><a data-source-citation="true" href="https://help.signaturely.com/article/29-how-do-i-request-signatures-in-bulk?fpr=evan-8c57ef" data-affiliate-click="signaturely" data-affiliate-link-type="citation" target="_blank" rel="noopener">Signaturelyの一括送信ガイド</a></li><li><a data-source-citation="true" href="https://signaturely.com/pricing/?fpr=evan-8c57ef" data-affiliate-click="signaturely" data-affiliate-link-type="citation" target="_blank" rel="noopener">Signaturelyのプラン</a></li></ul>
+        </section><section id="section-1">
+          <h2>氏名とメールアドレスの組み合わせを確認する</h2><p>講師名簿から氏名とメールアドレスの2列を用意します。架空の講師3人を例にしたCSVの一部です。角括弧とその中の文字を、各講師のメールアドレスに置き換えてください。</p><ul class="article-section-sources"><li><a data-source-citation="true" href="https://help.signaturely.com/article/29-how-do-i-request-signatures-in-bulk?fpr=evan-8c57ef" data-affiliate-click="signaturely" data-affiliate-link-type="citation" target="_blank" rel="noopener">Signaturelyの一括送信ガイド</a></li></ul><pre class="article-code" dir="ltr"><code translate="no">Name,Email
+Ari Chen,[ari_email]
+Bea Soto,[bea_email]
+Kai Mori,[kai_email]</code></pre><p>CSVを保存する前に、元の名簿と1行ずつ照らし合わせてください。氏名の列だけを並べ替えると、メールアドレスが20件そろっていても、名前と宛先がずれることがあります。</p><p>Bulk SendでChoose a Templateを押し、入退室ルールの確認書を選びます。Upload CSVで全員分の名簿を読み込み、Titleにワークショップ名を入力します。署名の締め切りは必要に応じてMessage for Signersに記載できます。Select Columnsを押し、Nameには氏名の列、Emailにはメールアドレスの列を指定します。</p><ul class="article-section-sources"><li><a data-source-citation="true" href="https://help.signaturely.com/article/29-how-do-i-request-signatures-in-bulk?fpr=evan-8c57ef" data-affiliate-click="signaturely" data-affiliate-link-type="citation" target="_blank" rel="noopener">Signaturelyの一括送信ガイド</a></li></ul>
+        </section><figure class="article-figure article-figure-natural"><img src="/assets/articles/signaturely-bulk-send-separate-copies-csv/detail.webp" width="1200" height="675"
+          alt="図解。20人のはずが21件なら、送信前にCSVの空行を探します。" loading="lazy" decoding="async"><figcaption>図解。20人のはずが21件なら、送信前にCSVの空行を探します。</figcaption></figure><section id="section-2">
+          <h2>送信先が21人と表示されたら？</h2><p>講師は20人なのに送信先が21人と表示された場合は、CSVの末尾まで空行がないか確認します。空行を削除して、修正したファイルをもう一度アップロードしてください。</p><ul class="article-section-sources"><li><a data-source-citation="true" href="https://help.signaturely.com/article/29-how-do-i-request-signatures-in-bulk?fpr=evan-8c57ef" data-affiliate-click="signaturely" data-affiliate-link-type="citation" target="_blank" rel="noopener">Signaturelyの一括送信ガイド</a></li></ul><p>選択した列と宛先の件数を再確認し、名簿と一致したらRequest Signaturesを押します。続いて開くDocumentsで文書ごとの状況を確認すると、まだ署名していない講師がわかります。</p><ul class="article-section-sources"><li><a data-source-citation="true" href="https://help.signaturely.com/article/29-how-do-i-request-signatures-in-bulk?fpr=evan-8c57ef" data-affiliate-click="signaturely" data-affiliate-link-type="citation" target="_blank" rel="noopener">Signaturelyの一括送信ガイド</a></li></ul>
+        </section>
+        <section class="article-next" aria-label="一括送信の手順を見る">
+          <p class="affiliate-disclosure">これらのリンクから購入すると、ProductTally が紹介手数料を受け取る場合があります。</p>
+          <div class="article-next-links"><a class="action" href="https://help.signaturely.com/article/29-how-do-i-request-signatures-in-bulk?fpr=evan-8c57ef" data-product-destination="signaturely" data-affiliate-click="signaturely" data-affiliate-link-type="deep_link" target="_blank" rel="noopener">
+    <span>Signaturely · 一括送信の手順を見る</span> <svg class="icon " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M6 7h11v11"/></svg>
+  </a><a class="text-link" data-product-link-location="article-footer" href="/ja/products/signaturely/">製品の詳細を見る</a></div>
+        </section>
+        <section class="article-resources" aria-labelledby="related-guides">
+          <h2 id="related-guides">関連ガイド</h2>
+          <ul><li><a href="/ja/blog/signaturely/signaturely-signing-invitation-not-received/">Signaturelyの署名依頼が届かない。次に署名するのは誰？</a></li></ul>
+        </section>
+        <section class="article-resources"><h2>公式参考資料</h2>
+          <p class="affiliate-disclosure">これらのリンクから購入すると、ProductTally が紹介手数料を受け取る場合があります。</p><ul><li><cite><a data-source-citation="true" href="https://help.signaturely.com/article/29-how-do-i-request-signatures-in-bulk?fpr=evan-8c57ef" data-affiliate-click="signaturely" data-affiliate-link-type="citation" target="_blank" rel="noopener">Signaturelyの一括送信ガイド</a></cite></li><li><cite><a data-source-citation="true" href="https://signaturely.com/pricing/?fpr=evan-8c57ef" data-affiliate-click="signaturely" data-affiliate-link-type="citation" target="_blank" rel="noopener">Signaturelyのプラン</a></cite></li></ul>
+        </section>
+        <nav class="article-sequence" aria-label="記事ナビゲーション">
+    <div class="article-sequence-items"><a class="article-sequence-card article-sequence-previous" rel="prev" href="/ja/blog/signaturely/signaturely-reusable-signing-template-fields/">
+    <span class="article-sequence-direction"><svg class="icon " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12h16M13 5l7 7-7 7"/></svg><span>前の記事</span></span>
+    <span class="article-sequence-title">毎週出す見積書。Signaturelyで何をテンプレートに残す？</span>
+  </a><a class="article-sequence-card article-sequence-next" rel="next" href="/ja/blog/signaturely/signaturely-client-first-custom-signing-order/">
+    <span class="article-sequence-direction"><span>次の記事</span><svg class="icon " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12h16M13 5l7 7-7 7"/></svg></span>
+    <span class="article-sequence-title">Signaturely で顧客を先、社内の署名者を後に設定する</span>
+  </a></div>
+    <a class="article-sequence-back" href="/ja/products/signaturely/#product-guides"><svg class="icon " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12h16M13 5l7 7-7 7"/></svg><span>Signaturelyの記事一覧</span></a>
+  </nav>
+      </div>
+    </div>
+  </article></main>
+  <footer class="site-footer">
+    <div class="wrap footer-inner">
+      <div><a class="brand" href="/ja/" aria-label="ProductTally" translate="no">
+    <img src="/assets/producttally-icon.png" alt="" width="38" height="38">
+    <span>Product<span class="brand-light">Tally</span></span>
+  </a><p>クリエイターと小規模チームの製品選びと成長を支援。</p>
+        <a class="footer-contact" data-contact-click="general" data-product-link-location="footer-contact" href="mailto:support@producttally.com">Evan にメールする</a>
+      </div>
+      <nav aria-label="フッターナビゲーション">
+        <a href="/ja/products/">製品</a>
+        <a href="/ja/blog/">ブログ</a>
+        <a href="/ja/news/">SaaS製品ニュース</a>
+        <a href="/ja/about/">プロジェクトについて</a>
+        <a href="/ja/pricing/">成長支援</a>
+        <a href="/ja/for-agents/">サイト情報</a>
+        <a href="/ja/privacy/">プライバシー</a>
+        <a href="/ja/disclaimer/">免責事項</a>
+      </nav>
+    </div>
+    <div class="wrap footer-bottom"><span>© 2026 ProductTally</span><span>独立系製品メディア · 編集 Evan</span></div>
+  </footer>
+  <wa-toast data-action-toast placement="bottom-end"></wa-toast>
+</body>
+</html>

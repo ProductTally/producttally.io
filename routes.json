@@ -487,6 +487,78 @@
     },
     {
       "lang": "en",
+      "route": "blog/udemy/personal-plan-expiry-progress-certificates",
+      "url": "/blog/udemy/personal-plan-expiry-progress-certificates/",
+      "lastmod": "2026-12-26"
+    },
+    {
+      "lang": "en",
+      "route": "blog/payhip/payhip-fees-per-sale-digital-download",
+      "url": "/blog/payhip/payhip-fees-per-sale-digital-download/",
+      "lastmod": "2026-12-26"
+    },
+    {
+      "lang": "en",
+      "route": "blog/udemy/photoshop-smart-object-replace-packaging-art",
+      "url": "/blog/udemy/photoshop-smart-object-replace-packaging-art/",
+      "lastmod": "2026-12-26"
+    },
+    {
+      "lang": "en",
+      "route": "blog/udemy/power-query-combine-monthly-csv-folder",
+      "url": "/blog/udemy/power-query-combine-monthly-csv-folder/",
+      "lastmod": "2026-12-26"
+    },
+    {
+      "lang": "en",
+      "route": "blog/signaturely/signaturely-bulk-send-separate-copies-csv",
+      "url": "/blog/signaturely/signaturely-bulk-send-separate-copies-csv/",
+      "lastmod": "2026-12-26"
+    },
+    {
+      "lang": "en",
+      "route": "blog/udemy/git-revert-one-pushed-commit",
+      "url": "/blog/udemy/git-revert-one-pushed-commit/",
+      "lastmod": "2026-12-26"
+    },
+    {
+      "lang": "en",
+      "route": "blog/printful/printful-dtg-t-shirt-transparent-png",
+      "url": "/blog/printful/printful-dtg-t-shirt-transparent-png/",
+      "lastmod": "2026-12-26"
+    },
+    {
+      "lang": "en",
+      "route": "blog/sked-social/sked-social-december-client-report",
+      "url": "/blog/sked-social/sked-social-december-client-report/",
+      "lastmod": "2026-12-26"
+    },
+    {
+      "lang": "en",
+      "route": "blog/windsor-ai/windsor-ai-instagram-organic-google-sheets",
+      "url": "/blog/windsor-ai/windsor-ai-instagram-organic-google-sheets/",
+      "lastmod": "2026-12-26"
+    },
+    {
+      "lang": "en",
+      "route": "blog/castos/castos-auto-updating-podcast-playlist",
+      "url": "/blog/castos/castos-auto-updating-podcast-playlist/",
+      "lastmod": "2026-12-26"
+    },
+    {
+      "lang": "en",
+      "route": "blog/restream/restream-chat-obs-dock-overlay",
+      "url": "/blog/restream/restream-chat-obs-dock-overlay/",
+      "lastmod": "2026-12-26"
+    },
+    {
+      "lang": "en",
+      "route": "blog/pcloud/pcloud-file-request-guest-uploads-deadline",
+      "url": "/blog/pcloud/pcloud-file-request-guest-uploads-deadline/",
+      "lastmod": "2026-12-26"
+    },
+    {
+      "lang": "en",
       "route": "blog/udemy/premiere-pro-interview-b-roll-keep-audio",
       "url": "/blog/udemy/premiere-pro-interview-b-roll-keep-audio/",
       "lastmod": "2026-12-14"
@@ -3079,6 +3151,78 @@
       "route": "blog/ai-search-measurement",
       "url": "/zh/blog/ai-search-measurement/",
       "lastmod": "2026-11-17"
+    },
+    {
+      "lang": "zh",
+      "route": "blog/udemy/personal-plan-expiry-progress-certificates",
+      "url": "/zh/blog/udemy/personal-plan-expiry-progress-certificates/",
+      "lastmod": "2026-12-26"
+    },
+    {
+      "lang": "zh",
+      "route": "blog/payhip/payhip-fees-per-sale-digital-download",
+      "url": "/zh/blog/payhip/payhip-fees-per-sale-digital-download/",
+      "lastmod": "2026-12-26"
+    },
+    {
+      "lang": "zh",
+      "route": "blog/udemy/photoshop-smart-object-replace-packaging-art",
+      "url": "/zh/blog/udemy/photoshop-smart-object-replace-packaging-art/",
+      "lastmod": "2026-12-26"
+    },
+    {
+      "lang": "zh",
+      "route": "blog/udemy/power-query-combine-monthly-csv-folder",
+      "url": "/zh/blog/udemy/power-query-combine-monthly-csv-folder/",
+      "lastmod": "2026-12-26"
+    },
+    {
+      "lang": "zh",
+      "route": "blog/signaturely/signaturely-bulk-send-separate-copies-csv",
+      "url": "/zh/blog/signaturely/signaturely-bulk-send-separate-copies-csv/",
+      "lastmod": "2026-12-26"
+    },
+    {
+      "lang": "zh",
+      "route": "blog/udemy/git-revert-one-pushed-commit",
+      "url": "/zh/blog/udemy/git-revert-one-pushed-commit/",
+      "lastmod": "2026-12-26"
+    },
+    {
+      "lang": "zh",
+      "route": "blog/printful/printful-dtg-t-shirt-transparent-png",
+      "url": "/zh/blog/printful/printful-dtg-t-shirt-transparent-png/",
+      "lastmod": "2026-12-26"
+    },
+    {
+      "lang": "zh",
+      "route": "blog/sked-social/sked-social-december-client-report",
+      "url": "/zh/blog/sked-social/sked-social-december-client-report/",
+      "lastmod": "2026-12-26"
+    },
+    {
+      "lang": "zh",
+      "route": "blog/windsor-ai/windsor-ai-instagram-organic-google-sheets",
+      "url": "/zh/blog/windsor-ai/windsor-ai-instagram-organic-google-sheets/",
+      "lastmod": "2026-12-26"
+    },
+    {
+      "lang": "zh",
+      "route": "blog/castos/castos-auto-updating-podcast-playlist",
+      "url": "/zh/blog/castos/castos-auto-updating-podcast-playlist/",
+      "lastmod": "2026-12-26"
+    },
+    {
+      "lang": "zh",
+      "route": "blog/restream/restream-chat-obs-dock-overlay",
+      "url": "/zh/blog/restream/restream-chat-obs-dock-overlay/",
+      "lastmod": "2026-12-26"
+    },
+    {
+      "lang": "zh",
+      "route": "blog/pcloud/pcloud-file-request-guest-uploads-deadline",
+      "url": "/zh/blog/pcloud/pcloud-file-request-guest-uploads-deadline/",
+      "lastmod": "2026-12-26"
     },
     {
       "lang": "zh",
@@ -5677,6 +5821,78 @@
     },
     {
       "lang": "es",
+      "route": "blog/udemy/personal-plan-expiry-progress-certificates",
+      "url": "/es/blog/udemy/personal-plan-expiry-progress-certificates/",
+      "lastmod": "2026-12-26"
+    },
+    {
+      "lang": "es",
+      "route": "blog/payhip/payhip-fees-per-sale-digital-download",
+      "url": "/es/blog/payhip/payhip-fees-per-sale-digital-download/",
+      "lastmod": "2026-12-26"
+    },
+    {
+      "lang": "es",
+      "route": "blog/udemy/photoshop-smart-object-replace-packaging-art",
+      "url": "/es/blog/udemy/photoshop-smart-object-replace-packaging-art/",
+      "lastmod": "2026-12-26"
+    },
+    {
+      "lang": "es",
+      "route": "blog/udemy/power-query-combine-monthly-csv-folder",
+      "url": "/es/blog/udemy/power-query-combine-monthly-csv-folder/",
+      "lastmod": "2026-12-26"
+    },
+    {
+      "lang": "es",
+      "route": "blog/signaturely/signaturely-bulk-send-separate-copies-csv",
+      "url": "/es/blog/signaturely/signaturely-bulk-send-separate-copies-csv/",
+      "lastmod": "2026-12-26"
+    },
+    {
+      "lang": "es",
+      "route": "blog/udemy/git-revert-one-pushed-commit",
+      "url": "/es/blog/udemy/git-revert-one-pushed-commit/",
+      "lastmod": "2026-12-26"
+    },
+    {
+      "lang": "es",
+      "route": "blog/printful/printful-dtg-t-shirt-transparent-png",
+      "url": "/es/blog/printful/printful-dtg-t-shirt-transparent-png/",
+      "lastmod": "2026-12-26"
+    },
+    {
+      "lang": "es",
+      "route": "blog/sked-social/sked-social-december-client-report",
+      "url": "/es/blog/sked-social/sked-social-december-client-report/",
+      "lastmod": "2026-12-26"
+    },
+    {
+      "lang": "es",
+      "route": "blog/windsor-ai/windsor-ai-instagram-organic-google-sheets",
+      "url": "/es/blog/windsor-ai/windsor-ai-instagram-organic-google-sheets/",
+      "lastmod": "2026-12-26"
+    },
+    {
+      "lang": "es",
+      "route": "blog/castos/castos-auto-updating-podcast-playlist",
+      "url": "/es/blog/castos/castos-auto-updating-podcast-playlist/",
+      "lastmod": "2026-12-26"
+    },
+    {
+      "lang": "es",
+      "route": "blog/restream/restream-chat-obs-dock-overlay",
+      "url": "/es/blog/restream/restream-chat-obs-dock-overlay/",
+      "lastmod": "2026-12-26"
+    },
+    {
+      "lang": "es",
+      "route": "blog/pcloud/pcloud-file-request-guest-uploads-deadline",
+      "url": "/es/blog/pcloud/pcloud-file-request-guest-uploads-deadline/",
+      "lastmod": "2026-12-26"
+    },
+    {
+      "lang": "es",
       "route": "blog/udemy/premiere-pro-interview-b-roll-keep-audio",
       "url": "/es/blog/udemy/premiere-pro-interview-b-roll-keep-audio/",
       "lastmod": "2026-12-14"
@@ -8269,6 +8485,78 @@
       "route": "blog/ai-search-measurement",
       "url": "/ja/blog/ai-search-measurement/",
       "lastmod": "2026-11-17"
+    },
+    {
+      "lang": "ja",
+      "route": "blog/udemy/personal-plan-expiry-progress-certificates",
+      "url": "/ja/blog/udemy/personal-plan-expiry-progress-certificates/",
+      "lastmod": "2026-12-26"
+    },
+    {
+      "lang": "ja",
+      "route": "blog/payhip/payhip-fees-per-sale-digital-download",
+      "url": "/ja/blog/payhip/payhip-fees-per-sale-digital-download/",
+      "lastmod": "2026-12-26"
+    },
+    {
+      "lang": "ja",
+      "route": "blog/udemy/photoshop-smart-object-replace-packaging-art",
+      "url": "/ja/blog/udemy/photoshop-smart-object-replace-packaging-art/",
+      "lastmod": "2026-12-26"
+    },
+    {
+      "lang": "ja",
+      "route": "blog/udemy/power-query-combine-monthly-csv-folder",
+      "url": "/ja/blog/udemy/power-query-combine-monthly-csv-folder/",
+      "lastmod": "2026-12-26"
+    },
+    {
+      "lang": "ja",
+      "route": "blog/signaturely/signaturely-bulk-send-separate-copies-csv",
+      "url": "/ja/blog/signaturely/signaturely-bulk-send-separate-copies-csv/",
+      "lastmod": "2026-12-26"
+    },
+    {
+      "lang": "ja",
+      "route": "blog/udemy/git-revert-one-pushed-commit",
+      "url": "/ja/blog/udemy/git-revert-one-pushed-commit/",
+      "lastmod": "2026-12-26"
+    },
+    {
+      "lang": "ja",
+      "route": "blog/printful/printful-dtg-t-shirt-transparent-png",
+      "url": "/ja/blog/printful/printful-dtg-t-shirt-transparent-png/",
+      "lastmod": "2026-12-26"
+    },
+    {
+      "lang": "ja",
+      "route": "blog/sked-social/sked-social-december-client-report",
+      "url": "/ja/blog/sked-social/sked-social-december-client-report/",
+      "lastmod": "2026-12-26"
+    },
+    {
+      "lang": "ja",
+      "route": "blog/windsor-ai/windsor-ai-instagram-organic-google-sheets",
+      "url": "/ja/blog/windsor-ai/windsor-ai-instagram-organic-google-sheets/",
+      "lastmod": "2026-12-26"
+    },
+    {
+      "lang": "ja",
+      "route": "blog/castos/castos-auto-updating-podcast-playlist",
+      "url": "/ja/blog/castos/castos-auto-updating-podcast-playlist/",
+      "lastmod": "2026-12-26"
+    },
+    {
+      "lang": "ja",
+      "route": "blog/restream/restream-chat-obs-dock-overlay",
+      "url": "/ja/blog/restream/restream-chat-obs-dock-overlay/",
+      "lastmod": "2026-12-26"
+    },
+    {
+      "lang": "ja",
+      "route": "blog/pcloud/pcloud-file-request-guest-uploads-deadline",
+      "url": "/ja/blog/pcloud/pcloud-file-request-guest-uploads-deadline/",
+      "lastmod": "2026-12-26"
     },
     {
       "lang": "ja",

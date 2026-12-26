@@ -1,0 +1,169 @@
+<!doctype html>
+<html lang="zh-CN" dir="ltr" class="wa-theme-default wa-palette-default wa-light">
+<head>
+  <meta charset="utf-8">
+
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Signaturely 如何用 CSV 批量发送签署请求 — ProductTally</title>
+  <meta name="description" content="用一份模板和一张 CSV 名单给每位讲师发送独立的签署文件。核对姓名和邮箱，再查清收件人数为什么多出一人。">
+  <meta name="theme-color" content="#FBF8F3">
+
+
+  <link rel="canonical" href="https://producttally.com/zh/blog/signaturely/signaturely-bulk-send-separate-copies-csv/">
+  <link rel="alternate" hreflang="en" href="https://producttally.com/blog/signaturely/signaturely-bulk-send-separate-copies-csv/">
+  <link rel="alternate" hreflang="zh-CN" href="https://producttally.com/zh/blog/signaturely/signaturely-bulk-send-separate-copies-csv/">
+  <link rel="alternate" hreflang="es" href="https://producttally.com/es/blog/signaturely/signaturely-bulk-send-separate-copies-csv/">
+  <link rel="alternate" hreflang="ja" href="https://producttally.com/ja/blog/signaturely/signaturely-bulk-send-separate-copies-csv/">
+  <link rel="alternate" hreflang="x-default" href="https://producttally.com/blog/signaturely/signaturely-bulk-send-separate-copies-csv/">
+  <meta property="og:type" content="article">
+  <meta property="og:site_name" content="ProductTally">
+  <meta property="og:title" content="Signaturely 如何用 CSV 批量发送签署请求 — ProductTally">
+  <meta property="og:description" content="用一份模板和一张 CSV 名单给每位讲师发送独立的签署文件。核对姓名和邮箱，再查清收件人数为什么多出一人。">
+  <meta property="og:url" content="https://producttally.com/zh/blog/signaturely/signaturely-bulk-send-separate-copies-csv/">
+  <meta property="og:image" content="https://producttally.com/assets/social/articles/signaturely-bulk-send-separate-copies-csv-zh.jpg">
+  <meta property="og:image:alt" content="Signaturely 如何用 CSV 批量发送签署请求 — ProductTally">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:type" content="image/jpeg">
+  <meta property="og:locale" content="zh_CN">
+  <meta property="og:locale:alternate" content="en_US">
+  <meta property="og:locale:alternate" content="es_ES">
+  <meta property="og:locale:alternate" content="ja_JP">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Signaturely 如何用 CSV 批量发送签署请求 — ProductTally">
+  <meta name="twitter:description" content="用一份模板和一张 CSV 名单给每位讲师发送独立的签署文件。核对姓名和邮箱，再查清收件人数为什么多出一人。">
+  <meta name="twitter:image" content="https://producttally.com/assets/social/articles/signaturely-bulk-send-separate-copies-csv-zh.jpg">
+  <meta name="twitter:image:alt" content="Signaturely 如何用 CSV 批量发送签署请求 — ProductTally">
+  <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Organization","@id":"https://producttally.com/#organization","name":"ProductTally","url":"https://producttally.com/","logo":"https://producttally.com/assets/producttally-icon.png"},{"@type":"WebSite","@id":"https://producttally.com/#website","name":"ProductTally","url":"https://producttally.com/","inLanguage":["en","zh-CN","es","ja"],"publisher":{"@id":"https://producttally.com/#organization"}},{"@type":"WebPage","@id":"https://producttally.com/zh/blog/signaturely/signaturely-bulk-send-separate-copies-csv/#webpage","name":"Signaturely 如何用 CSV 批量发送签署请求","description":"用一份模板和一张 CSV 名单给每位讲师发送独立的签署文件。核对姓名和邮箱，再查清收件人数为什么多出一人。","url":"https://producttally.com/zh/blog/signaturely/signaturely-bulk-send-separate-copies-csv/","inLanguage":"zh-CN","isPartOf":{"@id":"https://producttally.com/#website"},"publisher":{"@id":"https://producttally.com/#organization"},"mainEntity":{"@id":"https://producttally.com/zh/blog/signaturely/signaturely-bulk-send-separate-copies-csv/#article"},"primaryImageOfPage":{"@id":"https://producttally.com/zh/blog/signaturely/signaturely-bulk-send-separate-copies-csv/#article-image"},"breadcrumb":{"@id":"https://producttally.com/zh/blog/signaturely/signaturely-bulk-send-separate-copies-csv/#breadcrumbs"}},{"@type":"Person","@id":"https://producttally.com/about/#author","name":"Evan","url":"https://producttally.com/about/","worksFor":{"@id":"https://producttally.com/#organization"}},{"@type":"Article","@id":"https://producttally.com/zh/blog/signaturely/signaturely-bulk-send-separate-copies-csv/#article","headline":"Signaturely 如何用 CSV 批量发送签署请求","description":"用一份模板和一张 CSV 名单给每位讲师发送独立的签署文件。核对姓名和邮箱，再查清收件人数为什么多出一人。","url":"https://producttally.com/zh/blog/signaturely/signaturely-bulk-send-separate-copies-csv/","inLanguage":"zh-CN","mainEntityOfPage":{"@id":"https://producttally.com/zh/blog/signaturely/signaturely-bulk-send-separate-copies-csv/#webpage"},"author":{"@id":"https://producttally.com/about/#author"},"publisher":{"@id":"https://producttally.com/#organization"},"image":{"@type":"ImageObject","@id":"https://producttally.com/zh/blog/signaturely/signaturely-bulk-send-separate-copies-csv/#article-image","url":"https://producttally.com/assets/articles/signaturely-bulk-send-separate-copies-csv/cover.webp","contentUrl":"https://producttally.com/assets/articles/signaturely-bulk-send-separate-copies-csv/cover.webp","width":1200,"height":675,"caption":"寄给不同收件人的独立签署文件"},"about":[{"@id":"https://producttally.com/products/signaturely/#software"}],"datePublished":"2026-12-26","dateModified":"2026-12-26","citation":["https://help.signaturely.com/article/29-how-do-i-request-signatures-in-bulk","https://signaturely.com/pricing/"]},{"@type":"SoftwareApplication","@id":"https://producttally.com/products/signaturely/#software","name":"Signaturely","url":"https://signaturely.com/"},{"@type":"BreadcrumbList","@id":"https://producttally.com/zh/blog/signaturely/signaturely-bulk-send-separate-copies-csv/#breadcrumbs","itemListElement":[{"@type":"ListItem","position":1,"name":"首页","item":"https://producttally.com/zh/"},{"@type":"ListItem","position":2,"name":"SaaS 使用指南与软件选型","item":"https://producttally.com/zh/blog/"},{"@type":"ListItem","position":3,"name":"Signaturely","item":"https://producttally.com/zh/products/signaturely/"},{"@type":"ListItem","position":4,"name":"20 位讲师各签一份确认书，怎么用 Signaturely 批量发送？","item":"https://producttally.com/zh/blog/signaturely/signaturely-bulk-send-separate-copies-csv/"}]}]}</script>
+  <link rel="shortcut icon" href="/favicon.ico" type="image/x-icon">
+  <link rel="icon" href="/assets/producttally-icon.png" type="image/png" sizes="192x192">
+  <link rel="stylesheet" href="/assets/vendor/webawesome/styles/webawesome.css">
+  <link rel="stylesheet" href="/assets/style-24d4cc5a2a1e.css">
+  <noscript><style>.language-control .language-fallback { display: flex; }</style></noscript>
+
+  <script type="module" src="/assets/app.js"></script>
+  <script defer src="/assets/analytics.js" data-measurement-id="G-CKVBE9XLGY" data-site-origin="https://producttally.com" data-page-type="article" data-page-language="zh" data-article-id="signaturely-bulk-send-separate-copies-csv" data-product-id="signaturely"></script>
+</head>
+<body data-lang="zh" data-save-label="收藏产品" data-unsave-label="取消收藏" data-save-toast="已加入收藏" data-unsave-toast="已取消收藏" data-storage-error="浏览器无法保存这次更改。">
+  <a class="skip-link" href="#main">跳到正文</a>
+    <header class="site-header">
+      <div class="wrap header-inner">
+        <a class="brand" href="/zh/" aria-label="ProductTally" translate="no">
+    <img src="/assets/producttally-icon.png" alt="" width="38" height="38">
+    <span>Product<span class="brand-light">Tally</span></span>
+  </a>
+        <nav class="primary-nav" aria-label="主导航">
+          <div class="primary-links"><a href="/zh/">首页</a><a href="/zh/products/">产品广场</a><a href="/zh/blog/" aria-current="location">博客</a><a href="/zh/news/">SaaS 产品动态</a><a href="/zh/pricing/">增长服务</a></div>
+        </nav>
+        <div class="language-control">
+          <wa-dropdown data-locale placement="bottom-end" distance="8" size="s">
+            <wa-button slot="trigger" class="language-trigger" appearance="plain" with-caret>
+              <svg class="icon " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c-5 5-5 13 0 18M12 3c5 5 5 13 0 18"/></svg> <span class="visually-hidden">语言 <span translate="no">简体中文</span></span>
+              <span class="language-label" aria-hidden="true" translate="no">简体中文</span>
+            </wa-button>
+            <wa-dropdown-item href="/blog/signaturely/signaturely-bulk-send-separate-copies-csv/" lang="en" translate="no">
+      English
+    </wa-dropdown-item><wa-dropdown-item href="/es/blog/signaturely/signaturely-bulk-send-separate-copies-csv/" lang="es" translate="no">
+      Español
+    </wa-dropdown-item><wa-dropdown-item href="/ja/blog/signaturely/signaturely-bulk-send-separate-copies-csv/" lang="ja" translate="no">
+      日本語
+    </wa-dropdown-item><wa-dropdown-item href="/zh/blog/signaturely/signaturely-bulk-send-separate-copies-csv/" lang="zh-CN" translate="no" aria-current="page">
+      简体中文
+      <span slot="details"><svg class="icon " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12 4 4L19 6"/></svg></span>
+    </wa-dropdown-item>
+          </wa-dropdown>
+          <nav class="language-fallback" aria-label="语言"><a href="/blog/signaturely/signaturely-bulk-send-separate-copies-csv/" lang="en" hreflang="en" translate="no">English</a><a href="/es/blog/signaturely/signaturely-bulk-send-separate-copies-csv/" lang="es" hreflang="es" translate="no">Español</a><a href="/ja/blog/signaturely/signaturely-bulk-send-separate-copies-csv/" lang="ja" hreflang="ja" translate="no">日本語</a><a href="/zh/blog/signaturely/signaturely-bulk-send-separate-copies-csv/" lang="zh-CN" hreflang="zh-CN" translate="no">简体中文</a></nav>
+        </div>
+      </div>
+    </header>
+  <main id="main" tabindex="-1"><nav class="wrap breadcrumbs" aria-label="当前位置">
+    <ol><li><a href="/zh/">首页</a></li><li><a href="/zh/blog/">SaaS 使用指南与软件选型</a></li><li><a href="/zh/products/signaturely/">Signaturely</a></li><li><span aria-current="page">20 位讲师各签一份确认书，怎么用 Signaturely 批量发送？</span></li></ol>
+  </nav><article class="wrap detail guide-article guide-article-linear">
+    <header class="detail-header article-header">
+      <div class="article-intro">
+        <p class="eyebrow">文件与文档 · 2 分钟阅读</p>
+        <h1>20 位讲师各签一份确认书，怎么用 Signaturely 批量发送？</h1>
+        <p class="lead">用一份模板和一张 CSV 名单给每位讲师发送独立的签署文件。核对姓名和邮箱，再查清收件人数为什么多出一人。</p>
+        <p class="byline">作者 <a href="/zh/about/">Evan</a>
+          · 发布于 <time datetime="2026-12-26">2026年12月26日</time>
+          · 更新于 <time datetime="2026-12-26">2026年12月26日</time></p>
+
+
+      </div>
+      <figure class="article-hero-media">
+    <div class="article-cover"><img class="article-image"
+    src="/assets/articles/signaturely-bulk-send-separate-copies-csv/cover.webp" srcset="/assets/articles/signaturely-bulk-send-separate-copies-csv/cover-small.webp 640w, /assets/articles/signaturely-bulk-send-separate-copies-csv/cover.webp 1200w" sizes="(max-width: 51rem) 100vw, 49rem"
+    width="1200" height="675" alt="寄给不同收件人的独立签署文件"
+    loading="eager" decoding="async"></div>
+
+  </figure>
+    </header>
+    <div class="article-grid">
+
+      <div class="prose">
+        <div class="article-opening" id="quick-answer">
+    <p>如果你的 Signaturely 账号已开通 Bulk Send，就能一次发出 20 份独立的签署请求。选择一份已启用的模板，除 Me (Now) 外只设一个签署角色，再上传 CSV 名单，每位讲师占一行。每人都会收到自己要签的那份文件。</p>
+    <p class="affiliate-disclosure">如果你通过这些链接购买，ProductTally 可能获得佣金。</p><div class="article-intro-sources"><a data-source-citation="true" href="https://help.signaturely.com/article/29-how-do-i-request-signatures-in-bulk?fpr=evan-8c57ef" data-affiliate-click="signaturely" data-affiliate-link-type="citation" target="_blank" rel="noopener">Signaturely 批量发送指南</a></div>
+    <p><a class="text-link" data-product-link-location="article-intro" href="/zh/products/signaturely/">Signaturely · 查看产品详情 <svg class="icon " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12h16M13 5l7 7-7 7"/></svg></a></p>
+  </div>
+        <section id="section-0">
+          <h2>模板里只需一个讲师角色</h2><p>假设工作坊的讲师都要签字确认自己已阅读同一份场地出入须知。把须知放进模板，将签名栏分配给讲师角色，20 位讲师的姓名则填在 CSV 里。找不到模板时先确认它已启用。Bulk Send 的列表中不显示 API 模板和设有多个签署角色的模板。</p><ul class="article-section-sources"><li><a data-source-citation="true" href="https://help.signaturely.com/article/29-how-do-i-request-signatures-in-bulk?fpr=evan-8c57ef" data-affiliate-click="signaturely" data-affiliate-link-type="citation" target="_blank" rel="noopener">Signaturely 批量发送指南</a></li></ul><p>打开 Sign，看看有没有 Bulk Send。Signaturely 定价页列出了签署请求和模板的额度，未说明哪些方案包含批量发送。先用负责这场工作坊的账号确认能否使用该功能。</p><ul class="article-section-sources"><li><a data-source-citation="true" href="https://help.signaturely.com/article/29-how-do-i-request-signatures-in-bulk?fpr=evan-8c57ef" data-affiliate-click="signaturely" data-affiliate-link-type="citation" target="_blank" rel="noopener">Signaturely 批量发送指南</a></li><li><a data-source-citation="true" href="https://signaturely.com/pricing/?fpr=evan-8c57ef" data-affiliate-click="signaturely" data-affiliate-link-type="citation" target="_blank" rel="noopener">Signaturely 套餐</a></li></ul>
+        </section><section id="section-1">
+          <h2>把姓名和邮箱逐行对上</h2><p>从讲师名单中整理出姓名和邮箱两列。下面用三位虚构的讲师示范 CSV 的写法。上传前，将每个方括号连同里面的文字替换为对应讲师的邮箱。</p><ul class="article-section-sources"><li><a data-source-citation="true" href="https://help.signaturely.com/article/29-how-do-i-request-signatures-in-bulk?fpr=evan-8c57ef" data-affiliate-click="signaturely" data-affiliate-link-type="citation" target="_blank" rel="noopener">Signaturely 批量发送指南</a></li></ul><pre class="article-code" dir="ltr"><code translate="no">Name,Email
+Ari Chen,[ari_email]
+Bea Soto,[bea_email]
+Kai Mori,[kai_email]</code></pre><p>保存 CSV 前，拿原名单逐行核对姓名和邮箱。要是有人只给姓名列排过序，20 个邮箱可能一个都没少，姓名和邮箱却错了位。</p><p>在 Bulk Send 里点击 Choose a Template，选中场地出入确认书。用 Upload CSV 上传完整名单，在 Title 里写明工作坊名称。需要指定签署期限时，可以写在 Message for Signers 里。点击 Select Columns，给 Name 选姓名列，给 Email 选邮箱列。</p><ul class="article-section-sources"><li><a data-source-citation="true" href="https://help.signaturely.com/article/29-how-do-i-request-signatures-in-bulk?fpr=evan-8c57ef" data-affiliate-click="signaturely" data-affiliate-link-type="citation" target="_blank" rel="noopener">Signaturely 批量发送指南</a></li></ul>
+        </section><figure class="article-figure article-figure-natural"><img src="/assets/articles/signaturely-bulk-send-separate-copies-csv/detail.webp" width="1200" height="675"
+          alt="示意图。邀请 20 人却显示 21 时，发送前检查 CSV 是否多出空行。" loading="lazy" decoding="async"><figcaption>示意图。邀请 20 人却显示 21 时，发送前检查 CSV 是否多出空行。</figcaption></figure><section id="section-2">
+          <h2>名单上只有 20 人，为什么界面显示 21 人？</h2><p>如果界面显示有 21 位收件人，检查 CSV 里是否多了空行，尤其别漏掉文件末尾。删掉空行，保存后重新上传。</p><ul class="article-section-sources"><li><a data-source-citation="true" href="https://help.signaturely.com/article/29-how-do-i-request-signatures-in-bulk?fpr=evan-8c57ef" data-affiliate-click="signaturely" data-affiliate-link-type="citation" target="_blank" rel="noopener">Signaturely 批量发送指南</a></li></ul><p>再核对一遍两列的对应关系和收件人数。与原名单一致后，点击 Request Signatures。Signaturely 随后会打开 Documents，你可以逐份查看文件状态，确认还有哪些讲师没签。</p><ul class="article-section-sources"><li><a data-source-citation="true" href="https://help.signaturely.com/article/29-how-do-i-request-signatures-in-bulk?fpr=evan-8c57ef" data-affiliate-click="signaturely" data-affiliate-link-type="citation" target="_blank" rel="noopener">Signaturely 批量发送指南</a></li></ul>
+        </section>
+        <section class="article-next" aria-label="查看批量签署步骤">
+          <p class="affiliate-disclosure">如果你通过这些链接购买，ProductTally 可能获得佣金。</p>
+          <div class="article-next-links"><a class="action" href="https://help.signaturely.com/article/29-how-do-i-request-signatures-in-bulk?fpr=evan-8c57ef" data-product-destination="signaturely" data-affiliate-click="signaturely" data-affiliate-link-type="deep_link" target="_blank" rel="noopener">
+    <span>Signaturely · 查看批量签署步骤</span> <svg class="icon " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M6 7h11v11"/></svg>
+  </a><a class="text-link" data-product-link-location="article-footer" href="/zh/products/signaturely/">查看产品详情</a></div>
+        </section>
+        <section class="article-resources" aria-labelledby="related-guides">
+          <h2 id="related-guides">相关指南</h2>
+          <ul><li><a href="/zh/blog/signaturely/signaturely-signing-invitation-not-received/">客户说没收到 Signaturely 邀请，先查谁正在签</a></li></ul>
+        </section>
+        <section class="article-resources"><h2>官方参考资料</h2>
+          <p class="affiliate-disclosure">如果你通过这些链接购买，ProductTally 可能获得佣金。</p><ul><li><cite><a data-source-citation="true" href="https://help.signaturely.com/article/29-how-do-i-request-signatures-in-bulk?fpr=evan-8c57ef" data-affiliate-click="signaturely" data-affiliate-link-type="citation" target="_blank" rel="noopener">Signaturely 批量发送指南</a></cite></li><li><cite><a data-source-citation="true" href="https://signaturely.com/pricing/?fpr=evan-8c57ef" data-affiliate-click="signaturely" data-affiliate-link-type="citation" target="_blank" rel="noopener">Signaturely 套餐</a></cite></li></ul>
+        </section>
+        <nav class="article-sequence" aria-label="文章导航">
+    <div class="article-sequence-items"><a class="article-sequence-card article-sequence-previous" rel="prev" href="/zh/blog/signaturely/signaturely-reusable-signing-template-fields/">
+    <span class="article-sequence-direction"><svg class="icon " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12h16M13 5l7 7-7 7"/></svg><span>上一篇文章</span></span>
+    <span class="article-sequence-title">每周都发报价单，Signaturely 模板固定什么才省时间？</span>
+  </a><a class="article-sequence-card article-sequence-next" rel="next" href="/zh/blog/signaturely/signaturely-client-first-custom-signing-order/">
+    <span class="article-sequence-direction"><span>下一篇文章</span><svg class="icon " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12h16M13 5l7 7-7 7"/></svg></span>
+    <span class="article-sequence-title">合同需要客户先签、公司后签，怎么用 Signaturely 设置签署顺序？</span>
+  </a></div>
+    <a class="article-sequence-back" href="/zh/products/signaturely/#product-guides"><svg class="icon " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12h16M13 5l7 7-7 7"/></svg><span>Signaturely 的全部文章</span></a>
+  </nav>
+      </div>
+    </div>
+  </article></main>
+  <footer class="site-footer">
+    <div class="wrap footer-inner">
+      <div><a class="brand" href="/zh/" aria-label="ProductTally" translate="no">
+    <img src="/assets/producttally-icon.png" alt="" width="38" height="38">
+    <span>Product<span class="brand-light">Tally</span></span>
+  </a><p>为创作者和小团队提供产品发现与增长支持。</p>
+        <a class="footer-contact" data-contact-click="general" data-product-link-location="footer-contact" href="mailto:support@producttally.com">邮件联系 Evan</a>
+      </div>
+      <nav aria-label="页脚导航">
+        <a href="/zh/products/">产品广场</a>
+        <a href="/zh/blog/">博客</a>
+        <a href="/zh/news/">SaaS 产品动态</a>
+        <a href="/zh/about/">关于这个项目</a>
+        <a href="/zh/pricing/">增长服务</a>
+        <a href="/zh/for-agents/">站点资料</a>
+        <a href="/zh/privacy/">隐私说明</a>
+        <a href="/zh/disclaimer/">免责声明</a>
+      </nav>
+    </div>
+    <div class="wrap footer-bottom"><span>© 2026 ProductTally</span><span>独立产品刊物 · Evan 编辑</span></div>
+  </footer>
+  <wa-toast data-action-toast placement="bottom-end"></wa-toast>
+</body>
+</html>

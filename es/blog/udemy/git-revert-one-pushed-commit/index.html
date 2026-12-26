@@ -1,0 +1,167 @@
+<!doctype html>
+<html lang="es" dir="ltr" class="wa-theme-default wa-palette-default wa-light">
+<head>
+  <meta charset="utf-8">
+
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Cómo revertir un commit ya subido con Git — ProductTally</title>
+  <meta name="description" content="Localiza el commit que cambió la fecha de una campaña, usa git revert y comprueba que siga funcionando el enlace que corrigió otra persona.">
+  <meta name="theme-color" content="#FBF8F3">
+
+
+  <link rel="canonical" href="https://producttally.com/es/blog/udemy/git-revert-one-pushed-commit/">
+  <link rel="alternate" hreflang="en" href="https://producttally.com/blog/udemy/git-revert-one-pushed-commit/">
+  <link rel="alternate" hreflang="zh-CN" href="https://producttally.com/zh/blog/udemy/git-revert-one-pushed-commit/">
+  <link rel="alternate" hreflang="es" href="https://producttally.com/es/blog/udemy/git-revert-one-pushed-commit/">
+  <link rel="alternate" hreflang="ja" href="https://producttally.com/ja/blog/udemy/git-revert-one-pushed-commit/">
+  <link rel="alternate" hreflang="x-default" href="https://producttally.com/blog/udemy/git-revert-one-pushed-commit/">
+  <meta property="og:type" content="article">
+  <meta property="og:site_name" content="ProductTally">
+  <meta property="og:title" content="Cómo revertir un commit ya subido con Git — ProductTally">
+  <meta property="og:description" content="Localiza el commit que cambió la fecha de una campaña, usa git revert y comprueba que siga funcionando el enlace que corrigió otra persona.">
+  <meta property="og:url" content="https://producttally.com/es/blog/udemy/git-revert-one-pushed-commit/">
+  <meta property="og:image" content="https://producttally.com/assets/social/articles/git-revert-one-pushed-commit-es.jpg">
+  <meta property="og:image:alt" content="Cómo revertir un commit ya subido con Git — ProductTally">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:type" content="image/jpeg">
+  <meta property="og:locale" content="es_ES">
+  <meta property="og:locale:alternate" content="en_US">
+  <meta property="og:locale:alternate" content="zh_CN">
+  <meta property="og:locale:alternate" content="ja_JP">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Cómo revertir un commit ya subido con Git — ProductTally">
+  <meta name="twitter:description" content="Localiza el commit que cambió la fecha de una campaña, usa git revert y comprueba que siga funcionando el enlace que corrigió otra persona.">
+  <meta name="twitter:image" content="https://producttally.com/assets/social/articles/git-revert-one-pushed-commit-es.jpg">
+  <meta name="twitter:image:alt" content="Cómo revertir un commit ya subido con Git — ProductTally">
+  <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Organization","@id":"https://producttally.com/#organization","name":"ProductTally","url":"https://producttally.com/","logo":"https://producttally.com/assets/producttally-icon.png"},{"@type":"WebSite","@id":"https://producttally.com/#website","name":"ProductTally","url":"https://producttally.com/","inLanguage":["en","zh-CN","es","ja"],"publisher":{"@id":"https://producttally.com/#organization"}},{"@type":"WebPage","@id":"https://producttally.com/es/blog/udemy/git-revert-one-pushed-commit/#webpage","name":"Cómo revertir un commit ya subido con Git","description":"Localiza el commit que cambió la fecha de una campaña, usa git revert y comprueba que siga funcionando el enlace que corrigió otra persona.","url":"https://producttally.com/es/blog/udemy/git-revert-one-pushed-commit/","inLanguage":"es","isPartOf":{"@id":"https://producttally.com/#website"},"publisher":{"@id":"https://producttally.com/#organization"},"mainEntity":{"@id":"https://producttally.com/es/blog/udemy/git-revert-one-pushed-commit/#article"},"primaryImageOfPage":{"@id":"https://producttally.com/es/blog/udemy/git-revert-one-pushed-commit/#article-image"},"breadcrumb":{"@id":"https://producttally.com/es/blog/udemy/git-revert-one-pushed-commit/#breadcrumbs"}},{"@type":"Person","@id":"https://producttally.com/about/#author","name":"Evan","url":"https://producttally.com/about/","worksFor":{"@id":"https://producttally.com/#organization"}},{"@type":"Article","@id":"https://producttally.com/es/blog/udemy/git-revert-one-pushed-commit/#article","headline":"Cómo revertir un commit ya subido con Git","description":"Localiza el commit que cambió la fecha de una campaña, usa git revert y comprueba que siga funcionando el enlace que corrigió otra persona.","url":"https://producttally.com/es/blog/udemy/git-revert-one-pushed-commit/","inLanguage":"es","mainEntityOfPage":{"@id":"https://producttally.com/es/blog/udemy/git-revert-one-pushed-commit/#webpage"},"author":{"@id":"https://producttally.com/about/#author"},"publisher":{"@id":"https://producttally.com/#organization"},"image":{"@type":"ImageObject","@id":"https://producttally.com/es/blog/udemy/git-revert-one-pushed-commit/#article-image","url":"https://producttally.com/assets/articles/git-revert-one-pushed-commit/cover.webp","contentUrl":"https://producttally.com/assets/articles/git-revert-one-pushed-commit/cover.webp","width":1200,"height":675,"caption":"Rama con cuatro commits y un arco que señala B"},"about":[{"@id":"https://producttally.com/products/udemy/#software"}],"datePublished":"2026-12-26","dateModified":"2026-12-26","citation":["https://www.udemy.com/course/git-github-practical-guide/","https://git-scm.com/docs/git-revert"]},{"@type":"SoftwareApplication","@id":"https://producttally.com/products/udemy/#software","name":"Udemy","url":"https://www.udemy.com/"},{"@type":"BreadcrumbList","@id":"https://producttally.com/es/blog/udemy/git-revert-one-pushed-commit/#breadcrumbs","itemListElement":[{"@type":"ListItem","position":1,"name":"Inicio","item":"https://producttally.com/es/"},{"@type":"ListItem","position":2,"name":"Guías de uso y selección de software","item":"https://producttally.com/es/blog/"},{"@type":"ListItem","position":3,"name":"Udemy","item":"https://producttally.com/es/products/udemy/"},{"@type":"ListItem","position":4,"name":"Cómo revertir un commit ya subido con Git sin perder otros cambios","item":"https://producttally.com/es/blog/udemy/git-revert-one-pushed-commit/"}]}]}</script>
+  <link rel="shortcut icon" href="/favicon.ico" type="image/x-icon">
+  <link rel="icon" href="/assets/producttally-icon.png" type="image/png" sizes="192x192">
+  <link rel="stylesheet" href="/assets/vendor/webawesome/styles/webawesome.css">
+  <link rel="stylesheet" href="/assets/style-24d4cc5a2a1e.css">
+  <noscript><style>.language-control .language-fallback { display: flex; }</style></noscript>
+
+  <script type="module" src="/assets/app.js"></script>
+  <script defer src="/assets/analytics.js" data-measurement-id="G-CKVBE9XLGY" data-site-origin="https://producttally.com" data-page-type="article" data-page-language="es" data-article-id="git-revert-one-pushed-commit" data-product-id="udemy"></script>
+</head>
+<body data-lang="es" data-save-label="Guardar producto" data-unsave-label="Quitar de guardados" data-save-toast="Añadido a la selección" data-unsave-toast="Eliminado de la selección" data-storage-error="Tu navegador no pudo guardar el cambio.">
+  <a class="skip-link" href="#main">Saltar al contenido</a>
+    <header class="site-header">
+      <div class="wrap header-inner">
+        <a class="brand" href="/es/" aria-label="ProductTally" translate="no">
+    <img src="/assets/producttally-icon.png" alt="" width="38" height="38">
+    <span>Product<span class="brand-light">Tally</span></span>
+  </a>
+        <nav class="primary-nav" aria-label="Navegación principal">
+          <div class="primary-links"><a href="/es/">Inicio</a><a href="/es/products/">Productos</a><a href="/es/blog/" aria-current="location">Blog</a><a href="/es/news/">Novedades SaaS</a><a href="/es/pricing/">Servicios</a></div>
+        </nav>
+        <div class="language-control">
+          <wa-dropdown data-locale placement="bottom-end" distance="8" size="s">
+            <wa-button slot="trigger" class="language-trigger" appearance="plain" with-caret>
+              <svg class="icon " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c-5 5-5 13 0 18M12 3c5 5 5 13 0 18"/></svg> <span class="visually-hidden">Idioma <span translate="no">Español</span></span>
+              <span class="language-label" aria-hidden="true" translate="no">Español</span>
+            </wa-button>
+            <wa-dropdown-item href="/blog/udemy/git-revert-one-pushed-commit/" lang="en" translate="no">
+      English
+    </wa-dropdown-item><wa-dropdown-item href="/es/blog/udemy/git-revert-one-pushed-commit/" lang="es" translate="no" aria-current="page">
+      Español
+      <span slot="details"><svg class="icon " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12 4 4L19 6"/></svg></span>
+    </wa-dropdown-item><wa-dropdown-item href="/ja/blog/udemy/git-revert-one-pushed-commit/" lang="ja" translate="no">
+      日本語
+    </wa-dropdown-item><wa-dropdown-item href="/zh/blog/udemy/git-revert-one-pushed-commit/" lang="zh-CN" translate="no">
+      简体中文
+    </wa-dropdown-item>
+          </wa-dropdown>
+          <nav class="language-fallback" aria-label="Idioma"><a href="/blog/udemy/git-revert-one-pushed-commit/" lang="en" hreflang="en" translate="no">English</a><a href="/es/blog/udemy/git-revert-one-pushed-commit/" lang="es" hreflang="es" translate="no">Español</a><a href="/ja/blog/udemy/git-revert-one-pushed-commit/" lang="ja" hreflang="ja" translate="no">日本語</a><a href="/zh/blog/udemy/git-revert-one-pushed-commit/" lang="zh-CN" hreflang="zh-CN" translate="no">简体中文</a></nav>
+        </div>
+      </div>
+    </header>
+  <main id="main" tabindex="-1"><nav class="wrap breadcrumbs" aria-label="Ruta de navegación">
+    <ol><li><a href="/es/">Inicio</a></li><li><a href="/es/blog/">Guías de uso y selección de software</a></li><li><a href="/es/products/udemy/">Udemy</a></li><li><span aria-current="page">Cómo revertir un commit ya subido con Git sin perder otros cambios</span></li></ol>
+  </nav><article class="wrap detail guide-article guide-article-linear">
+    <header class="detail-header article-header">
+      <div class="article-intro">
+        <p class="eyebrow">Aprendizaje en línea · 3 min de lectura</p>
+        <h1>Udemy: Cómo revertir un commit ya subido con Git sin perder otros cambios</h1>
+        <p class="lead">Localiza el commit que cambió la fecha de una campaña, usa git revert y comprueba que siga funcionando el enlace que corrigió otra persona.</p>
+        <p class="byline">Por <a href="/es/about/">Evan</a>
+          · Publicado <time datetime="2026-12-26">26 dic 2026</time>
+          · Actualizado <time datetime="2026-12-26">26 dic 2026</time></p>
+
+
+      </div>
+      <figure class="article-hero-media">
+    <div class="article-cover"><img class="article-image"
+    src="/assets/articles/git-revert-one-pushed-commit/cover.webp" srcset="/assets/articles/git-revert-one-pushed-commit/cover-small.webp 640w, /assets/articles/git-revert-one-pushed-commit/cover.webp 1200w" sizes="(max-width: 51rem) 100vw, 49rem"
+    width="1200" height="675" alt="Rama con cuatro commits y un arco que señala B"
+    loading="eager" decoding="async"></div>
+
+  </figure>
+    </header>
+    <div class="article-grid">
+
+      <div class="prose">
+        <div class="article-opening" id="quick-answer">
+    <p>Para revertir un commit ordinario que ya subiste a una rama compartida, comprueba que el árbol de trabajo esté limpio y ejecuta git revert seguido del identificador del commit. Git crea un commit que deshace ese cambio. El original y los posteriores permanecen en el historial. Para revertir un commit de fusión también hay que elegir el padre que se tomará como referencia.</p>
+    <p class="affiliate-disclosure">ProductTally puede recibir una comisión si compras a través de estos enlaces.</p><div class="article-intro-sources"><a data-source-citation="true" href="https://git-scm.com/docs/git-revert">Manual de git revert</a></div>
+    <p><a class="text-link" data-product-link-location="article-intro" href="/es/products/udemy/">Udemy · Ver detalles del producto <svg class="icon " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12h16M13 5l7 7-7 7"/></svg></a></p>
+  </div>
+        <section id="section-0">
+          <h2>¿Qué commit cambió la fecha de la campaña?</h2><p>Imagina que la rama compartida partía de A. En B, pasaste el lanzamiento de la campaña del viernes al lunes. En C, una compañera corrigió un enlace de la página de ayuda. El lanzamiento vuelve al viernes. Ahora HEAD apunta a C, así que revertir HEAD desharía la corrección del enlace.</p><p>Crea una rama de revisión a partir del último commit de la rama compartida. Comprueba el estado del árbol de trabajo y busca los dos cambios. Si tienes cambios pendientes, estén o no en el área de preparación, guárdalos aparte antes de continuar.</p><ul class="article-section-sources"><li><a data-source-citation="true" href="https://git-scm.com/docs/git-revert">Manual de git revert</a></li></ul><pre class="article-code" dir="ltr"><code translate="no">git status
+git log --oneline</code></pre><p>Copia el identificador del commit de la campaña. Ejecuta git show seguido de ese identificador y comprueba que solo cambió la fecha. Al revertir B se deshacen todos los cambios incluidos en B.</p><ul class="article-section-sources"><li><a data-source-citation="true" href="https://git-scm.com/docs/git-revert">Manual de git revert</a></li></ul>
+        </section><figure class="article-figure article-figure-natural"><img src="/assets/articles/git-revert-one-pushed-commit/detail.webp" width="1200" height="675"
+          alt="Ilustración. D deshace B. El cambio posterior de la página de ayuda, C, sigue en el historial." loading="lazy" decoding="async"><figcaption>Ilustración. D deshace B. El cambio posterior de la página de ayuda, C, sigue en el historial.</figcaption></figure><section id="section-1">
+          <h2>Revierte B en la rama de revisión</h2><p>Sustituye COMMIT_ID por el identificador que acabas de comprobar. Si Git abre un editor, explica por qué se recupera la fecha original, guarda el mensaje y cierra el editor.</p><ul class="article-section-sources"><li><a data-source-citation="true" href="https://git-scm.com/docs/git-revert">Manual de git revert</a></li></ul><pre class="article-code" dir="ltr"><code translate="no">git revert COMMIT_ID</code></pre><p>Si alguien modificó después la misma línea, Git puede detenerse por un conflicto. Mientras la operación siga en curso, puedes ejecutar git revert --abort para volver al estado anterior. Acuerda el texto definitivo con la otra persona antes de volver a intentarlo.</p><ul class="article-section-sources"><li><a data-source-citation="true" href="https://git-scm.com/docs/git-revert">Manual de git revert</a></li></ul>
+        </section><section id="section-2">
+          <h2>¿Qué debería ver quien revise el cambio?</h2><p>Cuando termine la operación, ejecuta git show HEAD para revisar el nuevo commit D. Solo debería cambiar el lunes por el viernes y dejar intacta la página de ayuda. Abre ambas páginas y prueba el enlace corregido. Si algún cambio posterior depende de la fecha, conviene revisarlo aunque Git no haya detectado conflictos.</p><ul class="article-section-sources"><li><a data-source-citation="true" href="https://git-scm.com/docs/git-revert">Manual de git revert</a></li></ul><p>Sube la rama de revisión de la forma habitual y sigue el proceso de fusión del equipo. No hace falta forzar el envío. Indica en la solicitud qué commit corresponde a B y por qué debe conservarse la corrección de C.</p><p>Para practicar la lectura del historial, el curso de Git y GitHub de Udemy incluye git log, cómo deshacer cambios dentro y fuera del área de preparación y las pull requests. Prueba a localizar B en un repositorio de práctica antes de trabajar con la rama compartida.</p><ul class="article-section-sources"><li><a data-source-citation="true" href="https://trk.udemy.com/c/8189052/3193860/39854?u=https%3A%2F%2Fwww.udemy.com%2Fcourse%2Fgit-github-practical-guide%2F" data-affiliate-click="udemy" data-affiliate-link-type="citation" target="_blank" rel="noopener">Curso de Git y GitHub en Udemy</a></li></ul>
+        </section>
+        <section class="article-next" aria-label="Ver el curso de Git y GitHub">
+          <p class="affiliate-disclosure">ProductTally puede recibir una comisión si compras a través de estos enlaces.</p>
+          <div class="article-next-links"><a class="action" href="https://trk.udemy.com/c/8189052/3193860/39854?u=https%3A%2F%2Fwww.udemy.com%2Fcourse%2Fgit-github-practical-guide%2F" data-product-destination="udemy" data-affiliate-click="udemy" data-affiliate-link-type="deep_link" target="_blank" rel="noopener">
+    <span>Udemy · Ver el curso de Git y GitHub</span> <svg class="icon " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M6 7h11v11"/></svg>
+  </a><a class="text-link" data-product-link-location="article-footer" href="/es/products/udemy/">Ver detalles del producto</a></div>
+        </section>
+        <section class="article-resources" aria-labelledby="related-guides">
+          <h2 id="related-guides">Guías relacionadas</h2>
+          <ul><li><a href="/es/blog/udemy/personal-plan-expiry-progress-certificates/">¿Qué pasa con tus certificados al vencer el Plan Personal de Udemy?</a></li><li><a href="/es/blog/udemy/photoshop-smart-object-replace-packaging-art/">Cómo editar un objeto inteligente en Photoshop sin perder la perspectiva</a></li><li><a href="/es/blog/udemy/excel-pivot-table-monthly-sales-share/">Ventas y porcentaje mensual en una tabla dinámica de Excel</a></li><li><a href="/es/blog/udemy/ga4-landing-page-session-source/">¿Qué artículos atraen visitas? Lee las páginas de destino en GA4</a></li></ul>
+        </section>
+        <section class="article-resources"><h2>Referencias oficiales</h2>
+          <p class="affiliate-disclosure">ProductTally puede recibir una comisión si compras a través de estos enlaces.</p><ul><li><cite><a data-source-citation="true" href="https://trk.udemy.com/c/8189052/3193860/39854?u=https%3A%2F%2Fwww.udemy.com%2Fcourse%2Fgit-github-practical-guide%2F" data-affiliate-click="udemy" data-affiliate-link-type="citation" target="_blank" rel="noopener">Curso de Git y GitHub en Udemy</a></cite></li><li><cite><a data-source-citation="true" href="https://git-scm.com/docs/git-revert">Manual de git revert</a></cite></li></ul>
+        </section>
+        <nav class="article-sequence" aria-label="Navegación de artículos">
+    <div class="article-sequence-items"><a class="article-sequence-card article-sequence-previous" rel="prev" href="/es/blog/udemy/power-query-combine-monthly-csv-folder/">
+    <span class="article-sequence-direction"><svg class="icon " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12h16M13 5l7 7-7 7"/></svg><span>Artículo anterior</span></span>
+    <span class="article-sequence-title">Cómo combinar archivos CSV de una carpeta con Power Query</span>
+  </a><a class="article-sequence-card article-sequence-next" rel="next" href="/es/blog/udemy/premiere-pro-interview-b-roll-keep-audio/">
+    <span class="article-sequence-direction"><span>Artículo siguiente</span><svg class="icon " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12h16M13 5l7 7-7 7"/></svg></span>
+    <span class="article-sequence-title">Cómo poner planos de recurso en Premiere Pro sin perder la voz</span>
+  </a></div>
+    <a class="article-sequence-back" href="/es/products/udemy/#product-guides"><svg class="icon " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12h16M13 5l7 7-7 7"/></svg><span>Todos los artículos sobre Udemy</span></a>
+  </nav>
+      </div>
+    </div>
+  </article></main>
+  <footer class="site-footer">
+    <div class="wrap footer-inner">
+      <div><a class="brand" href="/es/" aria-label="ProductTally" translate="no">
+    <img src="/assets/producttally-icon.png" alt="" width="38" height="38">
+    <span>Product<span class="brand-light">Tally</span></span>
+  </a><p>Descubrimiento de productos y apoyo al crecimiento para creadores y equipos pequeños.</p>
+        <a class="footer-contact" data-contact-click="general" data-product-link-location="footer-contact" href="mailto:support@producttally.com">Escribir a Evan</a>
+      </div>
+      <nav aria-label="Navegación del pie de página">
+        <a href="/es/products/">Productos</a>
+        <a href="/es/blog/">Blog</a>
+        <a href="/es/news/">Novedades SaaS</a>
+        <a href="/es/about/">Sobre el proyecto</a>
+        <a href="/es/pricing/">Servicios</a>
+        <a href="/es/for-agents/">Sobre el sitio</a>
+        <a href="/es/privacy/">Privacidad</a>
+        <a href="/es/disclaimer/">Aviso legal</a>
+      </nav>
+    </div>
+    <div class="wrap footer-bottom"><span>© 2026 ProductTally</span><span>Una publicación independiente · Editada por Evan</span></div>
+  </footer>
+  <wa-toast data-action-toast placement="bottom-end"></wa-toast>
+</body>
+</html>
