@@ -18,7 +18,7 @@
       "lang": "en",
       "route": "products",
       "url": "/products/",
-      "lastmod": "2026-12-22"
+      "lastmod": "2026-12-26"
     },
     {
       "lang": "en",
@@ -36,7 +36,7 @@
       "lang": "en",
       "route": "news",
       "url": "/news/",
-      "lastmod": "2026-12-22"
+      "lastmod": "2026-12-26"
     },
     {
       "lang": "en",
@@ -375,7 +375,7 @@
       "lang": "en",
       "route": "blog",
       "url": "/blog/",
-      "lastmod": "2026-12-22"
+      "lastmod": "2026-12-26"
     },
     {
       "lang": "en",
@@ -2119,6 +2119,24 @@
     },
     {
       "lang": "en",
+      "route": "news/github-copilot-jetbrains-cron",
+      "url": "/news/github-copilot-jetbrains-cron/",
+      "lastmod": "2026-12-26"
+    },
+    {
+      "lang": "en",
+      "route": "news/shopify-product-sessions",
+      "url": "/news/shopify-product-sessions/",
+      "lastmod": "2026-12-26"
+    },
+    {
+      "lang": "en",
+      "route": "news/claude-project-messaging",
+      "url": "/news/claude-project-messaging/",
+      "lastmod": "2026-12-26"
+    },
+    {
+      "lang": "en",
       "route": "news/claude-3d-builds",
       "url": "/news/claude-3d-builds/",
       "lastmod": "2026-12-22"
@@ -2595,7 +2613,7 @@
       "lang": "zh",
       "route": "products",
       "url": "/zh/products/",
-      "lastmod": "2026-12-22"
+      "lastmod": "2026-12-26"
     },
     {
       "lang": "zh",
@@ -2613,7 +2631,7 @@
       "lang": "zh",
       "route": "news",
       "url": "/zh/news/",
-      "lastmod": "2026-12-22"
+      "lastmod": "2026-12-26"
     },
     {
       "lang": "zh",
@@ -2952,7 +2970,7 @@
       "lang": "zh",
       "route": "blog",
       "url": "/zh/blog/",
-      "lastmod": "2026-12-22"
+      "lastmod": "2026-12-26"
     },
     {
       "lang": "zh",
@@ -4696,6 +4714,24 @@
     },
     {
       "lang": "zh",
+      "route": "news/github-copilot-jetbrains-cron",
+      "url": "/zh/news/github-copilot-jetbrains-cron/",
+      "lastmod": "2026-12-26"
+    },
+    {
+      "lang": "zh",
+      "route": "news/shopify-product-sessions",
+      "url": "/zh/news/shopify-product-sessions/",
+      "lastmod": "2026-12-26"
+    },
+    {
+      "lang": "zh",
+      "route": "news/claude-project-messaging",
+      "url": "/zh/news/claude-project-messaging/",
+      "lastmod": "2026-12-26"
+    },
+    {
+      "lang": "zh",
       "route": "news/claude-3d-builds",
       "url": "/zh/news/claude-3d-builds/",
       "lastmod": "2026-12-22"
@@ -5172,7 +5208,7 @@
       "lang": "es",
       "route": "products",
       "url": "/es/products/",
-      "lastmod": "2026-12-22"
+      "lastmod": "2026-12-26"
     },
     {
       "lang": "es",
@@ -5190,7 +5226,7 @@
       "lang": "es",
       "route": "news",
       "url": "/es/news/",
-      "lastmod": "2026-12-22"
+      "lastmod": "2026-12-26"
     },
     {
       "lang": "es",
@@ -5529,7 +5565,7 @@
       "lang": "es",
       "route": "blog",
       "url": "/es/blog/",
-      "lastmod": "2026-12-22"
+      "lastmod": "2026-12-26"
     },
     {
       "lang": "es",
@@ -7273,6 +7309,24 @@
     },
     {
       "lang": "es",
+      "route": "news/github-copilot-jetbrains-cron",
+      "url": "/es/news/github-copilot-jetbrains-cron/",
+      "lastmod": "2026-12-26"
+    },
+    {
+      "lang": "es",
+      "route": "news/shopify-product-sessions",
+      "url": "/es/news/shopify-product-sessions/",
+      "lastmod": "2026-12-26"
+    },
+    {
+      "lang": "es",
+      "route": "news/claude-project-messaging",
+      "url": "/es/news/claude-project-messaging/",
+      "lastmod": "2026-12-26"
+    },
+    {
+      "lang": "es",
       "route": "news/claude-3d-builds",
       "url": "/es/news/claude-3d-builds/",
       "lastmod": "2026-12-22"
@@ -7749,7 +7803,7 @@
       "lang": "ja",
       "route": "products",
       "url": "/ja/products/",
-      "lastmod": "2026-12-22"
+      "lastmod": "2026-12-26"
     },
     {
       "lang": "ja",
@@ -7767,7 +7821,7 @@
       "lang": "ja",
       "route": "news",
       "url": "/ja/news/",
-      "lastmod": "2026-12-22"
+      "lastmod": "2026-12-26"
     },
     {
       "lang": "ja",
@@ -8106,7 +8160,7 @@
       "lang": "ja",
       "route": "blog",
       "url": "/ja/blog/",
-      "lastmod": "2026-12-22"
+      "lastmod": "2026-12-26"
     },
     {
       "lang": "ja",
@@ -9847,6 +9901,24 @@
       "route": "blog/printful/printful-first-sample-order",
       "url": "/ja/blog/printful/printful-first-sample-order/",
       "lastmod": "2026-11-17"
+    },
+    {
+      "lang": "ja",
+      "route": "news/github-copilot-jetbrains-cron",
+      "url": "/ja/news/github-copilot-jetbrains-cron/",
+      "lastmod": "2026-12-26"
+    },
+    {
+      "lang": "ja",
+      "route": "news/shopify-product-sessions",
+      "url": "/ja/news/shopify-product-sessions/",
+      "lastmod": "2026-12-26"
+    },
+    {
+      "lang": "ja",
+      "route": "news/claude-project-messaging",
+      "url": "/ja/news/claude-project-messaging/",
+      "lastmod": "2026-12-26"
     },
     {
       "lang": "ja",
