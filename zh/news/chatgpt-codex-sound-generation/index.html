@@ -1,0 +1,157 @@
+<!doctype html>
+<html lang="zh-CN" dir="ltr" class="wa-theme-default wa-palette-default wa-light">
+<head>
+  <meta charset="utf-8">
+
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>ChatGPT 和 Codex 生成视频音效，怎么控制出现时间？ — ProductTally</title>
+  <meta name="description" content="给短片铺上环境声，再让一声轻响落在开灯的瞬间。了解 ChatGPT 的推理设置、修改提示词的方法，以及哪些录音处理仍要另找工具。">
+  <meta name="theme-color" content="#FBF8F3">
+
+
+  <link rel="canonical" href="https://producttally.com/zh/news/chatgpt-codex-sound-generation/">
+  <link rel="alternate" hreflang="en" href="https://producttally.com/news/chatgpt-codex-sound-generation/">
+  <link rel="alternate" hreflang="zh-CN" href="https://producttally.com/zh/news/chatgpt-codex-sound-generation/">
+  <link rel="alternate" hreflang="es" href="https://producttally.com/es/news/chatgpt-codex-sound-generation/">
+  <link rel="alternate" hreflang="ja" href="https://producttally.com/ja/news/chatgpt-codex-sound-generation/">
+  <link rel="alternate" hreflang="x-default" href="https://producttally.com/news/chatgpt-codex-sound-generation/">
+  <meta property="og:type" content="article">
+  <meta property="og:site_name" content="ProductTally">
+  <meta property="og:title" content="ChatGPT 和 Codex 生成视频音效，怎么控制出现时间？ — ProductTally">
+  <meta property="og:description" content="给短片铺上环境声，再让一声轻响落在开灯的瞬间。了解 ChatGPT 的推理设置、修改提示词的方法，以及哪些录音处理仍要另找工具。">
+  <meta property="og:url" content="https://producttally.com/zh/news/chatgpt-codex-sound-generation/">
+  <meta property="og:image" content="https://producttally.com/assets/social/articles/chatgpt-codex-sound-generation-zh.jpg">
+  <meta property="og:image:alt" content="ChatGPT 和 Codex 生成视频音效，怎么控制出现时间？ — ProductTally">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:type" content="image/jpeg">
+  <meta property="og:locale" content="zh_CN">
+  <meta property="og:locale:alternate" content="en_US">
+  <meta property="og:locale:alternate" content="es_ES">
+  <meta property="og:locale:alternate" content="ja_JP">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="ChatGPT 和 Codex 生成视频音效，怎么控制出现时间？ — ProductTally">
+  <meta name="twitter:description" content="给短片铺上环境声，再让一声轻响落在开灯的瞬间。了解 ChatGPT 的推理设置、修改提示词的方法，以及哪些录音处理仍要另找工具。">
+  <meta name="twitter:image" content="https://producttally.com/assets/social/articles/chatgpt-codex-sound-generation-zh.jpg">
+  <meta name="twitter:image:alt" content="ChatGPT 和 Codex 生成视频音效，怎么控制出现时间？ — ProductTally">
+  <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Organization","@id":"https://producttally.com/#organization","name":"ProductTally","url":"https://producttally.com/","logo":"https://producttally.com/assets/producttally-icon.png"},{"@type":"WebSite","@id":"https://producttally.com/#website","name":"ProductTally","url":"https://producttally.com/","inLanguage":["en","zh-CN","es","ja"],"publisher":{"@id":"https://producttally.com/#organization"}},{"@type":"WebPage","@id":"https://producttally.com/zh/news/chatgpt-codex-sound-generation/#webpage","name":"ChatGPT 和 Codex 生成视频音效，怎么控制出现时间？","description":"给短片铺上环境声，再让一声轻响落在开灯的瞬间。了解 ChatGPT 的推理设置、修改提示词的方法，以及哪些录音处理仍要另找工具。","url":"https://producttally.com/zh/news/chatgpt-codex-sound-generation/","inLanguage":"zh-CN","isPartOf":{"@id":"https://producttally.com/#website"},"publisher":{"@id":"https://producttally.com/#organization"},"mainEntity":{"@id":"https://producttally.com/zh/news/chatgpt-codex-sound-generation/#article"},"primaryImageOfPage":{"@id":"https://producttally.com/zh/news/chatgpt-codex-sound-generation/#article-image"},"breadcrumb":{"@id":"https://producttally.com/zh/news/chatgpt-codex-sound-generation/#breadcrumbs"}},{"@type":"Person","@id":"https://producttally.com/about/#author","name":"Evan","url":"https://producttally.com/about/","worksFor":{"@id":"https://producttally.com/#organization"}},{"@type":"NewsArticle","@id":"https://producttally.com/zh/news/chatgpt-codex-sound-generation/#article","headline":"ChatGPT 和 Codex 能给视频加音效了，怎样让声音跟上画面？","description":"给短片铺上环境声，再让一声轻响落在开灯的瞬间。了解 ChatGPT 的推理设置、修改提示词的方法，以及哪些录音处理仍要另找工具。","url":"https://producttally.com/zh/news/chatgpt-codex-sound-generation/","inLanguage":"zh-CN","mainEntityOfPage":{"@id":"https://producttally.com/zh/news/chatgpt-codex-sound-generation/#webpage"},"author":{"@id":"https://producttally.com/about/#author"},"publisher":{"@id":"https://producttally.com/#organization"},"image":{"@type":"ImageObject","@id":"https://producttally.com/zh/news/chatgpt-codex-sound-generation/#article-image","url":"https://producttally.com/assets/articles/chatgpt-codex-sound-generation/cover.webp","contentUrl":"https://producttally.com/assets/articles/chatgpt-codex-sound-generation/cover.webp","width":1280,"height":720,"caption":"《The Manta Express》中，一条蝠鲼带着车厢穿过水下的光束"},"datePublished":"2026-12-29","dateModified":"2026-12-29","citation":["https://help.openai.com/en/articles/6825453-chatgpt-release-notes","https://help.openai.com/en/articles/20001764-generating-sound-in-chatgpt-and-codex","https://help.openai.com/en/articles/20001275-agentic-tools-in-chatgpt","https://help.openai.com/en/articles/20001733-bringing-chat-and-work-together-in-chatgpt","https://openai.com/index/animating-worlds/#manta-express"]},{"@type":"BreadcrumbList","@id":"https://producttally.com/zh/news/chatgpt-codex-sound-generation/#breadcrumbs","itemListElement":[{"@type":"ListItem","position":1,"name":"首页","item":"https://producttally.com/zh/"},{"@type":"ListItem","position":2,"name":"SaaS 产品动态","item":"https://producttally.com/zh/news/"},{"@type":"ListItem","position":3,"name":"ChatGPT 和 Codex 能给视频加音效了，怎样让声音跟上画面？","item":"https://producttally.com/zh/news/chatgpt-codex-sound-generation/"}]}]}</script>
+  <link rel="shortcut icon" href="/favicon.ico" type="image/x-icon">
+  <link rel="icon" href="/assets/producttally-icon.png" type="image/png" sizes="192x192">
+  <link rel="stylesheet" href="/assets/vendor/webawesome/styles/webawesome.css">
+  <link rel="stylesheet" href="/assets/style-24d4cc5a2a1e.css">
+  <noscript><style>.language-control .language-fallback { display: flex; }</style></noscript>
+
+  <script type="module" src="/assets/app.js"></script>
+  <script defer src="/assets/analytics.js" data-measurement-id="G-CKVBE9XLGY" data-site-origin="https://producttally.com" data-page-type="article" data-page-language="zh" data-article-id="chatgpt-codex-sound-generation" data-product-id=""></script>
+</head>
+<body data-lang="zh" data-save-label="收藏产品" data-unsave-label="取消收藏" data-save-toast="已加入收藏" data-unsave-toast="已取消收藏" data-storage-error="浏览器无法保存这次更改。">
+  <a class="skip-link" href="#main">跳到正文</a>
+    <header class="site-header">
+      <div class="wrap header-inner">
+        <a class="brand" href="/zh/" aria-label="ProductTally" translate="no">
+    <img src="/assets/producttally-icon.png" alt="" width="38" height="38">
+    <span>Product<span class="brand-light">Tally</span></span>
+  </a>
+        <nav class="primary-nav" aria-label="主导航">
+          <div class="primary-links"><a href="/zh/">首页</a><a href="/zh/products/">产品广场</a><a href="/zh/blog/">博客</a><a href="/zh/news/" aria-current="location">SaaS 产品动态</a><a href="/zh/pricing/">增长服务</a></div>
+        </nav>
+        <div class="language-control">
+          <wa-dropdown data-locale placement="bottom-end" distance="8" size="s">
+            <wa-button slot="trigger" class="language-trigger" appearance="plain" with-caret>
+              <svg class="icon " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c-5 5-5 13 0 18M12 3c5 5 5 13 0 18"/></svg> <span class="visually-hidden">语言 <span translate="no">简体中文</span></span>
+              <span class="language-label" aria-hidden="true" translate="no">简体中文</span>
+            </wa-button>
+            <wa-dropdown-item href="/news/chatgpt-codex-sound-generation/" lang="en" translate="no">
+      English
+    </wa-dropdown-item><wa-dropdown-item href="/es/news/chatgpt-codex-sound-generation/" lang="es" translate="no">
+      Español
+    </wa-dropdown-item><wa-dropdown-item href="/ja/news/chatgpt-codex-sound-generation/" lang="ja" translate="no">
+      日本語
+    </wa-dropdown-item><wa-dropdown-item href="/zh/news/chatgpt-codex-sound-generation/" lang="zh-CN" translate="no" aria-current="page">
+      简体中文
+      <span slot="details"><svg class="icon " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12 4 4L19 6"/></svg></span>
+    </wa-dropdown-item>
+          </wa-dropdown>
+          <nav class="language-fallback" aria-label="语言"><a href="/news/chatgpt-codex-sound-generation/" lang="en" hreflang="en" translate="no">English</a><a href="/es/news/chatgpt-codex-sound-generation/" lang="es" hreflang="es" translate="no">Español</a><a href="/ja/news/chatgpt-codex-sound-generation/" lang="ja" hreflang="ja" translate="no">日本語</a><a href="/zh/news/chatgpt-codex-sound-generation/" lang="zh-CN" hreflang="zh-CN" translate="no">简体中文</a></nav>
+        </div>
+      </div>
+    </header>
+  <main id="main" tabindex="-1"><nav class="wrap breadcrumbs" aria-label="当前位置">
+    <ol><li><a href="/zh/">首页</a></li><li><a href="/zh/news/">SaaS 产品动态</a></li><li><span aria-current="page">ChatGPT 和 Codex 能给视频加音效了，怎样让声音跟上画面？</span></li></ol>
+  </nav><article class="wrap detail guide-article guide-article-linear">
+    <header class="detail-header article-header">
+      <div class="article-intro">
+        <p class="eyebrow">SaaS 产品资讯 · 2 分钟阅读</p>
+        <h1>ChatGPT 和 Codex 能给视频加音效了，怎样让声音跟上画面？</h1>
+
+        <p class="byline">作者 <a href="/zh/about/">Evan</a>
+          · 发布于 <time datetime="2026-12-29">2026年12月29日</time>
+          · 更新于 <time datetime="2026-12-29">2026年12月29日</time></p>
+        <p class="byline">厂商公告 <time datetime="2026-12-23">2026年12月23日</time></p>
+        <div class="article-opening prose" id="quick-answer">
+    <p>OpenAI 在 2026 年 12 月 23 日宣布，ChatGPT 和 Codex 可以根据文字给项目生成并叠加立体声音效、环境声、器乐和人声。这项功能面向全球 ChatGPT 付费用户，支持网页端和桌面端。在 ChatGPT 里要使用较高的推理级别，Instant 模式无法生成声音。</p>
+    <div class="article-intro-sources"><a data-source-citation="true" href="https://help.openai.com/en/articles/6825453-chatgpt-release-notes">OpenAI 12 月 23 日的 ChatGPT 更新</a> · <a data-source-citation="true" href="https://help.openai.com/en/articles/20001764-generating-sound-in-chatgpt-and-codex">声音生成的使用方法与限制</a></div>
+  </div>
+      </div>
+      <figure class="article-hero-media">
+    <div class="article-cover"><img class="article-image article-image-contain"
+    src="/assets/articles/chatgpt-codex-sound-generation/cover.webp" srcset="/assets/articles/chatgpt-codex-sound-generation/cover-small.webp 640w, /assets/articles/chatgpt-codex-sound-generation/cover.webp 1280w" sizes="(max-width: 51rem) 100vw, 49rem"
+    width="1280" height="720" alt="《The Manta Express》中，一条蝠鲼带着车厢穿过水下的光束"
+    loading="eager" decoding="async"></div>
+    <figcaption>画面来自 OpenAI 的动画研究示例《The Manta Express》。在原页面可分轨试听。</figcaption>
+  </figure>
+    </header>
+    <div class="article-grid">
+
+      <div class="prose">
+
+        <section id="section-0">
+          <h2>找不到 Work，从哪里调推理级别？</h2><p>如果界面仍有单独的 Work 标签，先进入 Work，选择 Default 查看推理滑块。如果 Chat 和 Work 已经合并，点输入框里的模型名称就能调整推理级别。工作区权限和用量限制也会影响可用性。</p><ul class="article-section-sources"><li><a data-source-citation="true" href="https://help.openai.com/en/articles/20001764-generating-sound-in-chatgpt-and-codex">声音生成的使用方法与限制</a></li><li><a data-source-citation="true" href="https://help.openai.com/en/articles/20001275-agentic-tools-in-chatgpt">OpenAI 的 Work 推理设置示例</a></li><li><a data-source-citation="true" href="https://help.openai.com/en/articles/20001733-bringing-chat-and-work-together-in-chatgpt">Chat 和 Work 合并后如何选择推理级别</a></li></ul>
+        </section><figure class="article-figure article-figure-natural"><img src="/assets/articles/chatgpt-codex-sound-generation/reasoning.webp" width="430" height="247"
+          alt="OpenAI 展示的 Work 英文推理滑块。图中的 High 和模型名称只是设置示例，可用选项因账号而异。" loading="lazy" decoding="async"><figcaption>OpenAI 展示的 Work 英文推理滑块。图中的 High 和模型名称只是设置示例，可用选项因账号而异。</figcaption></figure><section id="section-1">
+          <h2>让开关声落在灯亮的那一帧</h2><p>假设你在剪一段夜间工作室的短片。可以先写“整段保留很轻的风扇声。台灯亮起时，加一声干脆的开关响”。回放发现声音偏早，再要求“风扇声保持不变，只把开关声往后移半秒”。想听清不同声音怎样配合，可以打开 OpenAI 的动画研究示例《The Manta Express》，用 Solo 分别听车轮声和海水声。</p><ul class="article-section-sources"><li><a data-source-citation="true" href="https://help.openai.com/en/articles/20001764-generating-sound-in-chatgpt-and-codex">声音生成的使用方法与限制</a></li><li><a data-source-citation="true" href="https://openai.com/index/animating-worlds/#manta-express">OpenAI 动画研究中的分轨试听示例</a></li></ul>
+        </section><section id="section-2">
+          <h2>已有的采访录音能顺手降噪吗？</h2><p>这项功能从文字生成新声音，无法接收音频片段做参考、清理录音底噪或克隆说话人的声音。给采访片头补一声提示音可以用文字描述。要保留受访者原声并消除风噪，仍需使用音频编辑工具。此次发布的声音生成功能暂未开放 API。</p><ul class="article-section-sources"><li><a data-source-citation="true" href="https://help.openai.com/en/articles/20001764-generating-sound-in-chatgpt-and-codex">声音生成的使用方法与限制</a></li></ul>
+        </section>
+
+
+        <section class="article-resources"><h2>官方参考资料</h2>
+          <ul><li><cite><a data-source-citation="true" href="https://help.openai.com/en/articles/6825453-chatgpt-release-notes">OpenAI 12 月 23 日的 ChatGPT 更新</a></cite></li><li><cite><a data-source-citation="true" href="https://help.openai.com/en/articles/20001764-generating-sound-in-chatgpt-and-codex">声音生成的使用方法与限制</a></cite></li><li><cite><a data-source-citation="true" href="https://help.openai.com/en/articles/20001275-agentic-tools-in-chatgpt">OpenAI 的 Work 推理设置示例</a></cite></li><li><cite><a data-source-citation="true" href="https://help.openai.com/en/articles/20001733-bringing-chat-and-work-together-in-chatgpt">Chat 和 Work 合并后如何选择推理级别</a></cite></li><li><cite><a data-source-citation="true" href="https://openai.com/index/animating-worlds/#manta-express">OpenAI 动画研究中的分轨试听示例</a></cite></li></ul>
+        </section>
+        <nav class="article-sequence" aria-label="文章导航">
+    <div class="article-sequence-items"><a class="article-sequence-card article-sequence-previous" rel="prev" href="/zh/news/github-copilot-jetbrains-cron/">
+    <span class="article-sequence-direction"><svg class="icon " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12h16M13 5l7 7-7 7"/></svg><span>上一篇文章</span></span>
+    <span class="article-sequence-title">JetBrains 版 GitHub Copilot 新增 cron 定时触发，关掉 IDE 还会运行吗？</span>
+  </a><a class="article-sequence-card article-sequence-next" rel="next" href="/zh/news/shopify-product-sessions/">
+    <span class="article-sequence-direction"><span>下一篇文章</span><svg class="icon " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12h16M13 5l7 7-7 7"/></svg></span>
+    <span class="article-sequence-title">Shopify 新增单品会话报表，为什么加购率能超过 100%？</span>
+  </a></div>
+    <a class="article-sequence-back" href="/zh/news/"><svg class="icon " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12h16M13 5l7 7-7 7"/></svg><span>全部动态</span></a>
+  </nav>
+      </div>
+    </div>
+  </article></main>
+  <footer class="site-footer">
+    <div class="wrap footer-inner">
+      <div><a class="brand" href="/zh/" aria-label="ProductTally" translate="no">
+    <img src="/assets/producttally-icon.png" alt="" width="38" height="38">
+    <span>Product<span class="brand-light">Tally</span></span>
+  </a><p>为创作者和小团队提供产品发现与增长支持。</p>
+        <a class="footer-contact" data-contact-click="general" data-product-link-location="footer-contact" href="mailto:support@producttally.com">邮件联系 Evan</a>
+      </div>
+      <nav aria-label="页脚导航">
+        <a href="/zh/products/">产品广场</a>
+        <a href="/zh/blog/">博客</a>
+        <a href="/zh/news/">SaaS 产品动态</a>
+        <a href="/zh/about/">关于这个项目</a>
+        <a href="/zh/pricing/">增长服务</a>
+        <a href="/zh/for-agents/">站点资料</a>
+        <a href="/zh/privacy/">隐私说明</a>
+        <a href="/zh/disclaimer/">免责声明</a>
+      </nav>
+    </div>
+    <div class="wrap footer-bottom"><span>© 2026 ProductTally</span><span>独立产品刊物 · Evan 编辑</span></div>
+  </footer>
+  <wa-toast data-action-toast placement="bottom-end"></wa-toast>
+</body>
+</html>
